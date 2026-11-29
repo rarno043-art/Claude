@@ -1,0 +1,302 @@
+[
+ {
+  "word": "Last",
+  "start": 0.0,
+  "end": 0.36
+ },
+ {
+  "word": "year",
+  "start": 0.36,
+  "end": 0.54
+ },
+ {
+  "word": "this",
+  "start": 0.54,
+  "end": 0.8
+ },
+ {
+  "word": "thirty",
+  "start": 0.8,
+  "end": 1.16
+ },
+ {
+  "word": "two",
+  "start": 1.16,
+  "end": 1.44
+ },
+ {
+  "word": "gigabyte",
+  "start": 1.44,
+  "end": 2.02
+ },
+ {
+  "word": "RAM",
+  "start": 2.02,
+  "end": 2.67
+ },
+ {
+  "word": "kit",
+  "start": 2.67,
+  "end": 2.88
+ },
+ {
+  "word": "cost",
+  "start": 2.88,
+  "end": 3.2
+ },
+ {
+  "word": "about",
+  "start": 3.2,
+  "end": 3.41
+ },
+ {
+  "word": "ninety",
+  "start": 3.41,
+  "end": 3.73
+ },
+ {
+  "word": "dollars",
+  "start": 3.73,
+  "end": 4.32
+ },
+ {
+  "word": "Today",
+  "start": 4.67,
+  "end": 5.13
+ },
+ {
+  "word": "More",
+  "start": 5.56,
+  "end": 5.71
+ },
+ {
+  "word": "than",
+  "start": 5.71,
+  "end": 5.89
+ },
+ {
+  "word": "double",
+  "start": 5.89,
+  "end": 6.34
+ },
+ {
+  "word": "So",
+  "start": 6.34,
+  "end": 6.48
+ },
+ {
+  "word": "what",
+  "start": 6.48,
+  "end": 6.66
+ },
+ {
+  "word": "happened",
+  "start": 6.66,
+  "end": 7.27
+ },
+ {
+  "word": "AI",
+  "start": 7.27,
+  "end": 7.57
+ },
+ {
+  "word": "happened",
+  "start": 7.57,
+  "end": 8.1
+ },
+ {
+  "word": "Samsung",
+  "start": 8.38,
+  "end": 8.96
+ },
+ {
+  "word": "SK",
+  "start": 8.96,
+  "end": 9.37
+ },
+ {
+  "word": "Hynix",
+  "start": 9.37,
+  "end": 9.82
+ },
+ {
+  "word": "and",
+  "start": 9.82,
+  "end": 9.92
+ },
+ {
+  "word": "Micron",
+  "start": 9.92,
+  "end": 10.45
+ },
+ {
+  "word": "shifted",
+  "start": 10.45,
+  "end": 10.8
+ },
+ {
+  "word": "their",
+  "start": 10.8,
+  "end": 10.92
+ },
+ {
+  "word": "factories",
+  "start": 10.92,
+  "end": 11.53
+ },
+ {
+  "word": "to",
+  "start": 11.53,
+  "end": 11.66
+ },
+ {
+  "word": "HBM",
+  "start": 11.66,
+  "end": 12.63
+ },
+ {
+  "word": "the",
+  "start": 12.91,
+  "end": 12.98
+ },
+ {
+  "word": "memory",
+  "start": 12.98,
+  "end": 13.43
+ },
+ {
+  "word": "that",
+  "start": 13.43,
+  "end": 13.6
+ },
+ {
+  "word": "feeds",
+  "start": 13.6,
+  "end": 14.07
+ },
+ {
+  "word": "AI",
+  "start": 14.07,
+  "end": 14.7
+ },
+ {
+  "word": "chips",
+  "start": 14.7,
+  "end": 15.25
+ },
+ {
+  "word": "Less",
+  "start": 15.64,
+  "end": 15.86
+ },
+ {
+  "word": "memory",
+  "start": 15.86,
+  "end": 16.3
+ },
+ {
+  "word": "left",
+  "start": 16.3,
+  "end": 16.56
+ },
+ {
+  "word": "for",
+  "start": 16.56,
+  "end": 16.72
+ },
+ {
+  "word": "your",
+  "start": 16.72,
+  "end": 16.87
+ },
+ {
+  "word": "PC",
+  "start": 16.87,
+  "end": 17.56
+ },
+ {
+  "word": "And",
+  "start": 17.98,
+  "end": 18.1
+ },
+ {
+  "word": "in",
+  "start": 18.1,
+  "end": 18.19
+ },
+ {
+  "word": "early",
+  "start": 18.19,
+  "end": 18.52
+ },
+ {
+  "word": "twenty",
+  "start": 18.52,
+  "end": 18.84
+ },
+ {
+  "word": "twenty",
+  "start": 18.84,
+  "end": 19.13
+ },
+ {
+  "word": "six",
+  "start": 19.13,
+  "end": 19.58
+ },
+ {
+  "word": "memory",
+  "start": 19.58,
+  "end": 19.99
+ },
+ {
+  "word": "prices",
+  "start": 19.99,
+  "end": 20.54
+ },
+ {
+  "word": "jumped",
+  "start": 20.54,
+  "end": 20.87
+ },
+ {
+  "word": "up",
+  "start": 20.87,
+  "end": 21.01
+ },
+ {
+  "word": "to",
+  "start": 21.01,
+  "end": 21.12
+ },
+ {
+  "word": "ninety",
+  "start": 21.12,
+  "end": 21.47
+ },
+ {
+  "word": "percent",
+  "start": 21.47,
+  "end": 21.93
+ },
+ {
+  "word": "in",
+  "start": 21.93,
+  "end": 22.02
+ },
+ {
+  "word": "a",
+  "start": 22.02,
+  "end": 22.05
+ },
+ {
+  "word": "single",
+  "start": 22.05,
+  "end": 22.42
+ },
+ {
+  "word": "quarter",
+  "start": 22.42,
+  "end": 22.98
+ }
+]

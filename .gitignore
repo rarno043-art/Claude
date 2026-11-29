@@ -1,0 +1,6 @@
+node_modules/
+01-assets/tts/
+01-assets/maps/
+99-exports/*.mp4
+00-setup/engine/public/sfx/
+00-setup/SETUP-OK
