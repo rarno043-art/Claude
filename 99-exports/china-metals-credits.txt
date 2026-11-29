@@ -1,0 +1,22 @@
+China's Secret Weapon: 17 Metals (Stick Story, 2026-11-29)
+
+Narration: viewer's own voiceover. Background art (factory, summit room, mine): supplied by the viewer.
+All characters, map, charts, icons, motion graphics and sound effects: made for this video (Stick Story engine).
+Characters of Donald Trump and Xi Jinping are caricatures; they appear only in factual beats (Busan truce, Oct 2025; China's warning of retaliation, Nov 2026).
+
+Map data: historical country borders basemap (world_2010.geojson, via the pack's fetch_basemap.sh).
+
+Sources (numbers and dates):
+- China's share of rare earth mining (~60%), refining (up to ~90%), magnets (~95%): IEA, Rare Earth Elements / Critical Minerals Outlook 2026 (via BOFIT, S&P Global, Reuters)
+- Gallium ~99% of primary output (2024): USGS
+- F-35 ~417 kg (920 lb) of rare earths: widely cited estimate (2012 Pentagon study; Australian defence minister, 2020)
+- 2010 Senkaku trawler collision, shipments to Japan, cerium oxide $4.7 -> $36/kg (Apr-Oct 2010): East Asia Forum (2013); embargo is disputed
+- 2023 gallium/germanium licences; Dec 2024 ban to the US; Apr 2025 licences for 7 rare earths + magnets: MOFCOM via Reuters, Fortune
+- Ford Explorer production halted in Chicago for a week (May 2025): Ford via Reuters/CTV; Bloomberg (Jun 27, 2025)
+- Pentagon $400M stake in MP Materials, Mountain Pass (Jul 2025): Mining Weekly, US Defense Dept.
+- Busan truce, Oct 30 2025; one-year pause: Mining.com, Bloomberg
+- New US chip rules, Nov 17 and Nov 19 2026; China warns of retaliation: The Next Web, The Standard HK, Taipei Times
+- Rare earth pause extended to Jan 10, 2027 (announced Nov 9): The National / Reuters
+- Gallium, germanium, antimony suspension extended to Jan 27, 2027 (announced Nov 24): Seoul Economic Daily, MOFCOM
+
+No satire. Disputed point (2010 embargo) is stated as disputed in the narration.

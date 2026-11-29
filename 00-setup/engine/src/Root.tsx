@@ -6,6 +6,9 @@ import { RamSample2, DURATION2 } from "./videos/example-ram/Ram2";
 import { PlateCity, PlateWall, PlateChair, PlateDesk, PlateFg } from "./videos/example-ram/RoomPlates";
 import { MapPlate } from "./videos/example-ram/MapPlate";
 import { ExThumb1, ExThumb2, ExThumb3 } from "./videos/example-ram/Thumbs";
+import { ChinaMetals } from "./videos/china-metals/ScenesB";
+import { CmMapPlate } from "./videos/china-metals/MapPlate";
+import { DUR as CM_DUR } from "./videos/china-metals/common";
 // VIDEO-REGISTRY: Claude adds per video: the video <Composition>, its plate compositions (1 frame, 2400x1400) and Thumb1..3 (1 frame, 1920x1080).
 export const Root: React.FC = () => <>
   <Composition id="SelfTest" component={SelfTest} width={1920} height={1080} fps={30} durationInFrames={120} />
@@ -16,4 +19,6 @@ export const Root: React.FC = () => <>
   <Composition id="ExThumb1" component={ExThumb1} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="ExThumb2" component={ExThumb2} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="ExThumb3" component={ExThumb3} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="ChinaMetals" component={ChinaMetals} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(CM_DUR * 30)} />
+  <Composition id="CmMapPlate" component={CmMapPlate} width={3840} height={2160} fps={30} durationInFrames={1} />
 </>;

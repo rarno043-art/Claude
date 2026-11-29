@@ -4,3 +4,6 @@ node_modules/
 99-exports/*.mp4
 00-setup/engine/public/sfx/
 00-setup/SETUP-OK
+00-setup/engine/public/china-metals/mix.wav
+00-setup/engine/public/china-metals/vo.wav
+02-videos/china-metals/vo/*.wav
