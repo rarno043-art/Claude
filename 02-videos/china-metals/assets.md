@@ -31,3 +31,8 @@ Zip name: china-metals.zip containing the files above (photos required; backgrou
 ## Viewer decision (2026-11-29): "You create everything you need"
 - No photos: Trump and Xi caricatures drawn from their well-known public look (Trump: swept blond hair, navy suit, long red tie; Xi: neat side-parted black hair, dark suit, plain tie). Used only in the factual truce/reaction beats.
 - No AI backgrounds: factory, summit room and mine painted as SVG plates by Claude.
+
+## Received after all (2026-11-29) → in/
+- bg_factory.jpg 1376x768 ✅ · bg_summit.jpg 1376x768 ✅ · bg_mine.jpg 1376x768 ✅ (below 1920: used blurred/with parallax depth; fine)
+- p_trump_1.jpg 896x1200 ✅ front-facing · p_xi_1.jpg 1792x2400 ✅ front-facing (1 photo each; enough for caricature)
+- Note: summit flags are generic (not US/China) → add US + China flag standees in front; factory grille badge stays small/blurred.
