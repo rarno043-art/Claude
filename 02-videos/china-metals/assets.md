@@ -27,3 +27,7 @@ Logos: none required (Ford, the Pentagon and MP Materials are shown as text tags
   `Huge open-pit rare earth mine at dusk, terraced rock walls, dusty trucks far below, orange sky, cartoon illustration style, rich painted detail, depth of field, no people, no text, 16:9`
 
 Zip name: china-metals.zip containing the files above (photos required; backgrounds optional).
+
+## Viewer decision (2026-11-29): "You create everything you need"
+- No photos: Trump and Xi caricatures drawn from their well-known public look (Trump: swept blond hair, navy suit, long red tie; Xi: neat side-parted black hair, dark suit, plain tie). Used only in the factual truce/reaction beats.
+- No AI backgrounds: factory, summit room and mine painted as SVG plates by Claude.
