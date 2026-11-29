@@ -78,3 +78,11 @@ Map region: Pacific-centred (US west coast to China/Taiwan) + inset Netherlands.
 - SCMP, Big Fund III: https://www.scmp.com/tech/tech-war/article/3264612/
 - 3DNews (TechInsights cost): https://3dnews.ru/1133816
 - St Andrews Economist (analysis): https://standrewseconomist.com/2026/09/08/the-great-wall-of-silicon-chinas-costly-march-to-chip-self-sufficiency/
+
+## Added for the script (Stage 5)
+- US goal: domestic factories to meet ~40% of US advanced-chip demand by end of Trump's term. Stimson 2026.
+- Big Fund III targets: equipment, materials, advanced packaging, possibly HBM. SCMP/Fortune 2024.
+- "Silicon shield" used by Tsai Ing-wen, Foreign Affairs 2021. MIT Tech Review/KCL.
+- Jan 2026: Beijing reportedly told customs to block H200; later case-by-case approvals (ByteDance, Tencent). Tom's Hardware (Reuters).
+- Taiwan ~21% of all foundry capacity by location ("about a fifth"). Yole.
+- General knowledge (not news claims): human hair ≈ 80,000 nm wide (commonly 50,000-100,000); Taiwan (≈36,000 km²) is smaller than the Netherlands (≈41,500 km²); Arizona to Taiwan > 10,000 km; fabs take years and billions to build.
