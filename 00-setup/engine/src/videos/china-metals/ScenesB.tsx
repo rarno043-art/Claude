@@ -116,7 +116,7 @@ export const Shot11: React.FC = () => {
         {hg > 0 && hgOut > 0 && <g transform={`translate(960,290) scale(${0.8 * hg * hgOut})`}><Hourglass fill={fill} rot={(1 - hg) * 180} /></g>}
       </svg>
       {s >= 93.1 && s < 95.1 && <Label x={1050} y={210} text="1 YEAR" t={93.1} t2={95.1} size={52} color={G} />}
-      {s >= 99.23 && <div style={{ position: "absolute", left: 1220, top: 330, fontFamily: S.hand, fontWeight: 700, fontSize: 40, color: "#fff", textShadow: "0 3px 10px #000", opacity: prog(s, 99.23, 0.15), whiteSpace: "nowrap" }}>WARNS OF<br />RETALIATION</div>}
+      {s >= 99.23 && <div style={{ position: "absolute", left: 1385, top: 600, fontFamily: S.hand, fontWeight: 700, fontSize: 40, color: "#fff", textShadow: "0 3px 10px #000", opacity: prog(s, 99.23, 0.15), whiteSpace: "nowrap" }}>WARNS OF<br />RETALIATION</div>}
     </Cam>
     {s < 92.8 && <Tag x={70} y={70} text="BUSAN · OCT 2025" sub="TRUMP–XI TRUCE" t={85.98} cps={20} color={G} size={42} />}
     {s >= 96.58 && <div style={{ position: "absolute", left: 460, width: 1000, top: 60, textAlign: "center" }}><Stamp text="NEW US CHIP RULES" sub="NOV 17–19, 2026" t={96.58} color={R} size={60} rot={-4} /></div>}
@@ -126,7 +126,7 @@ export const Shot11: React.FC = () => {
 // ================= 12. bought time: two deadlines =================
 const Card: React.FC<{ x: number; title: string; ann: string; tAnn: number; date: string; tDate: number; color: string }> = ({ x, title, ann, tAnn, date, tDate, color }) => {
   const { s } = useSec(); const inP = prog(s, 102.2, 0.5, Easing.out(Easing.back(1.2))); const flip = interpolate(s, [tDate - 0.2, tDate], [90, 0], clamp); const [mon, day] = date.split(" ");
-  return <div style={{ position: "absolute", left: x, top: 250, width: 740, height: 640, transform: `translateY(${(1 - inP) * 700}px)`, borderRadius: 30, background: "linear-gradient(165deg, #1b1836, #0b0a18)", border: `4px solid ${color}`, boxShadow: `0 0 50px ${color}55` }}>
+  return <div style={{ position: "absolute", left: x, top: 250, width: 740, height: 640, opacity: s < 102.2 ? 0 : 1, transform: `translateY(${(1 - inP) * 700}px)`, borderRadius: 30, background: "linear-gradient(165deg, #1b1836, #0b0a18)", border: `4px solid ${color}`, boxShadow: `0 0 50px ${color}55` }}>
     <div style={{ position: "absolute", left: 0, right: 0, top: 30, textAlign: "center", fontFamily: S.hand, fontWeight: 700, fontSize: title.length > 14 ? 40 : 58, color }}>{title}</div>
     <div style={{ position: "absolute", left: 0, right: 0, top: 104, textAlign: "center", fontFamily: S.bold, fontWeight: 800, fontSize: 26, color: "rgba(255,255,255,0.75)", opacity: prog(s, tAnn, 0.3) }}>{ann}</div>
     <div style={{ position: "absolute", left: 190, top: 170, width: 360, height: 400, perspective: 900 }}>

@@ -7,3 +7,4 @@ node_modules/
 00-setup/engine/public/china-metals/mix.wav
 00-setup/engine/public/china-metals/vo.wav
 02-videos/china-metals/vo/*.wav
+99-exports/.chunks_*/

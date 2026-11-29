@@ -1,5 +1,5 @@
 # STATUS: china-metals ("China's Secret Weapon: 17 Metals")
-- Category 5 → topic 2 → length 2 min → script done → viewer voiceover in/vo.mp3 (130.4 s)
-- Materials: in/ has bg_factory, bg_summit, bg_mine, p_trump_1, p_xi_1 (all OK)
-- Current stage: **Stage 7: Collect** complete 2026-11-29. Waiting for **start**.
-- Next: Stage 8: video build (story-pipeline)
+- Category 5 → topic 2 → length 2 min → script → viewer VO (trimmed 120.11 s) → viewer bgs + photos
+- Current stage: **Stage 8: Video** (final render in progress / delivered → see 99-exports/china-metals.mp4)
+- Code: 00-setup/engine/src/videos/china-metals/ (common, ScenesA, ScenesB, MapPlate, cues.json). Comp: ChinaMetals (3634 f).
+- Next: Stage 9: thumbnails (Thumb1-3)

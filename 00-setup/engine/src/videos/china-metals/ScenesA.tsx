@@ -84,7 +84,7 @@ export const Shot3: React.FC = () => {
             <text x={g.x} y={GY + 32} textAnchor="middle" fontFamily={S.bold} fontWeight={900} fontSize={88} fill={p > 0 ? "#fff" : "rgba(255,255,255,0.25)"}>{v}%</text>
             <text x={g.x} y={GY + 222} textAnchor="middle" fontFamily={S.hand} fontWeight={700} fontSize={48} fill={p > 0 ? col : "rgba(255,255,255,0.3)"}>{g.lab}</text>
           </g>; })}
-        <RingBox x={1590 - GR} y={GY - GR} w={2 * GR} h={2 * GR} t={24.98} pad={10} color="#fff" sw={7} />
+        <RingBox x={1590 - GR} y={GY - GR} w={2 * GR} h={2 * GR + 255} t={24.98} pad={10} color="#fff" sw={7} />
       </svg>
     </Cam>
     <FreezeLook t={24.95} t2={25.6} />
@@ -163,7 +163,7 @@ export const Shot6: React.FC = () => {
   const keys: MK[] = [{ t: 41.2, x: 1090, y: 660, z: 1.1, tilt: 38, rz: -3 }, { t: 43.3, x: 1030, y: 750, z: 1.9, tilt: 48, rz: -6 }, { t: 45.5, x: 1020, y: 765, z: 2.2, tilt: 50, rz: -6 }, { t: 47.6, x: 1022, y: 765, z: 2.24, tilt: 50, rz: -6 },
     { t: 48.4, x: 1100, y: 670, z: 1.45, tilt: 44, rz: -3 }, { t: 54.5, x: 1110, y: 660, z: 1.6, tilt: 46, rz: -3 }];
   const meet = interpolate(s, [42.6, TC], [0, 1], { ...clamp, easing: Easing.in(Easing.quad) }); const back = interpolate(s, [TC, TC + 0.5], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
-  const trX = SENK[0] - 130 + 106 * meet - 18 * back, gdX = SENK[0] + 130 - 106 * meet + 18 * back; const bob = (k: number) => Math.sin(s * 3 + k) * 3;
+  const trX = SENK[0] - 150 + 112 * meet - 22 * back, gdX = SENK[0] + 150 - 112 * meet + 22 * back; const bob = (k: number) => Math.sin(s * 3 + k) * 3;
   const CTRL = [1110, 720]; const dry = 50.48; const routeCol = s < dry ? G : R; const routeOp = s < 47.9 ? prog(s, 47.4, 0.5) : s < dry ? 1 : interpolate(s, [dry, dry + 0.9], [1, 0.25], clamp);
   const crates = Array.from({ length: 10 }, (_, i) => { const ti = 47.7 + i * 0.33; if (ti > dry) return null; const u = (s - ti) / 1.5; if (u < 0 || u > 1) return null; const p = q(SHANG, CTRL, OSAKA, u);
     return <g key={i} transform={`translate(${p[0]},${p[1]})`}><Crate w={20} /></g>; });
@@ -175,8 +175,8 @@ export const Shot6: React.FC = () => {
     <Shock x={SENK[0]} y={SENK[1]} t={TC} r={90} color={R} />
   </>;
   const stand = <>
-    <Standee x={trX} y={SENK[1] + 6 + bob(1)} scale={0.5}><svg width={240} height={160} style={{ position: "absolute", left: -120, top: -130, overflow: "visible" }}><g transform="translate(120,100)"><Boat kind="trawler" /></g></svg></Standee>
-    <Standee x={gdX} y={SENK[1] - 4 + bob(2)} scale={0.5}><svg width={240} height={160} style={{ position: "absolute", left: -120, top: -130, overflow: "visible" }}><g transform="translate(120,100) scale(-1,1)"><Boat kind="guard" /></g></svg></Standee>
+    <Standee x={trX} y={SENK[1] + 6 + bob(1)} scale={0.8}><svg width={240} height={160} style={{ position: "absolute", left: -120, top: -130, overflow: "visible" }}><g transform="translate(120,100)"><Boat kind="trawler" /></g></svg></Standee>
+    <Standee x={gdX} y={SENK[1] - 4 + bob(2)} scale={0.8}><svg width={240} height={160} style={{ position: "absolute", left: -120, top: -130, overflow: "visible" }}><g transform="translate(120,100) scale(-1,1)"><Boat kind="guard" /></g></svg></Standee>
   </>;
   return <AbsoluteFill>
     <MapView keys={keys} svg={svg} stand={stand} shake={s > TC && s < TC + 0.35 ? 8 * (TC + 0.35 - s) : 0} />
