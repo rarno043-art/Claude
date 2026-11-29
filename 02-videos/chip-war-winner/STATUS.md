@@ -1,3 +1,3 @@
 # chip-war-winner STATUS
 - Category 3 (Chip war 2.0), topic 8 "Who Wins the Chip War: US, China or Taiwan?"
-- Stage 3 research.md · Stage 4 length = 10 min · Stage 5 script.md + script_spoken.txt (1,469 words). Next: Stage 6 material list.
+- Stage 3 research.md · Stage 4 length = 10 min · Stage 5 script.md + script_spoken.txt (1,469 words). Stage 6 assets.md. Next: Stage 7 collect.
