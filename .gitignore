@@ -8,3 +8,6 @@ node_modules/
 00-setup/engine/public/china-metals/vo.wav
 02-videos/china-metals/vo/*.wav
 99-exports/.chunks_*/
+00-setup/engine/public/chip-war-winner/vo.wav
+00-setup/engine/public/chip-war-winner/mix.wav
+02-videos/chip-war-winner/vo/*.wav

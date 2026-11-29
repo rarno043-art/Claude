@@ -21,3 +21,21 @@ china-metals | 11 | gilded summit room (viewer bg) | two-shot handshake | handsh
 china-metals | 12 | violet card stage | clock + 2 calendar cards | spinning clock, calendar flips | glide card → card | - | -
 china-metals | 13 | split screen + black card | chip vs ingots | particles flow, handwritten end card | static push | - | -
 Topics already made: RAM prices 2026 (sample only) · China's critical metals as a chip-war weapon (Nov 2026)
+chip-war-winner | 1 | wide night world map (lon -15..300, violet fight-night palette) | Washington beam → red route to Taiwan | date tag + route draw | wide tilt 22° → glide to Taiwan 44° | - | map: route
+chip-war-winner | 2-3 | fab (viewer bg) + HK warehouse (viewer bg) | conveyor crates vs STOP gate; crate tug of war | gate slam + crate ring; 600,000 slam | push to gate + punch-in | - | -
+chip-war-winner | 5,13,14,22,23,35,36,47,48 | boxing arena (viewer bg) | 3 corner mascots + pennants | ROUND N slam, scorecard HUD with stars | push to the active corner | ACE swoop/blue hoodie, MEI bob/gold hoodie, WEI side/red hoodie | -
+chip-war-winner | 8,11 | Washington office plate (Capitol window) | official behind desk | two BLOCKED stamps; shock + papers | push in → punch-in | generic official: bald, moustache, suit | -
+chip-war-winner | 9 | card | 5-step stairs (GEN 1-5) | flags on steps + AI line | slow drift | - | stairs
+chip-war-winner | 10 | spotlight podium | phone x-ray split | chip freeze + ring | push in | - | -
+chip-war-winner | 16 | ASML hall plate | EUV machine | violet beam + ring on light slot | push → pull back | - | -
+chip-war-winner | 18,39 | blue / green chart floors | 2 tall 3D bars | 21-49x / 34% vs 28% slams | tilt change | - | 3D bars
+chip-war-winner | 20 | Arizona desert plate | Fab 1 + Fab 2 under construction | glide fab→fab, HUD progress bars 30%/40% | glides + dim HUD | - | progress bars
+chip-war-winner | 26 | gold floor | coin towers | 72.5% vs 5.9% | static push | - | coin towers
+chip-war-winner | 27 | card | 10x10 chip grid | 90%+ fill + ring | static | - | grid
+chip-war-winner | 28,44,49 | East Asia close map | shield standee / door+coin / wall + city beams | shield rise, routes into Taiwan | push/pull | - | map: shield, routes
+chip-war-winner | 33 | card | pie 8%→5% | slice shrink | slow push | - | pie
+chip-war-winner | 38 | keynote stage plate + crowd fg | presenter + big screen counter | 95%→0% | push to screen | Jensen Huang caricature (photos) | -
+chip-war-winner | 43 | customs border plate | barrier arm + crates | BLOCKED stamp, arm lifts for 2 | push | - | -
+chip-war-winner | 46 | card | vertical tube gauge | level wobble 14-33%, 2030 flag at 80% | push up | - | tube gauge
+chip-war-winner | 50 | split card | two shopping carts | before/after | static | - | -
+Topics already made: + Who wins the chip war: US, China or Taiwan? (Nov 2026)

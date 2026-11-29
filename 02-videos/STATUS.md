@@ -1,6 +1,6 @@
 # STATUS (project-level; per-video status goes in 02-videos/<slug>/STATUS.md)
-- Current stage: **Stage 7: Collect** complete for chip-war-winner (3 bgs, 2 Jensen photos, vo.mp3 10:16). Waiting for "start".
-- Next: Stage 8: build the video after "start"
+- Current stage: **Stage 8: Video** rendering for chip-war-winner (final render in progress).
+- Next: deliver MP4, then Stage 9 thumbnails
 - Video slug: chip-war-winner
 - Setup: SETUP OK on 2026-11-29 (4 cores, no GPU, ~0.07 s/frame simple, ~0.15-0.2 s/frame rich → 10-min video ≈ 40-80 min). Kokoro TTS OK (am_michael test). pocketsphinx OK. Web search OK.
 - Self-test: selftest.jpg, example.jpg (ExampleRam f150), ex_thumb2.png checked visually: clean.

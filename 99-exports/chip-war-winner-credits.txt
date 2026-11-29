@@ -1,0 +1,28 @@
+WHO WINS THE CHIP WAR: US, CHINA OR TAIWAN? (Stick Story, Nov 2026)
+
+Sources (every number in the video):
+- TrendForce, top-10 foundry revenue Q2 2026 (TSMC 72.5%, Samsung 5.9%): https://www.trendforce.com/presscenter/news/20260909-13225.html
+- Taipei Times / The Standard (Reuters), TSMC halts ≤16 nm orders for Chinese designers; China ≈5% of TSMC revenue Q3 2026: https://www.taipeitimes.com/News/biz/archives/2026/11/20/2003868041 · https://www.thestandard.com.hk/innovation/article/349047/
+- Tribune (Reuters), ~600,000 Nvidia chips waiting in Hong Kong: https://tribune.com.pk/story/2638831/
+- Bloomberg Law, US official: zero H200s sold in China: https://news.bloomberglaw.com/antitrust/nvidia-has-sold-zero-h200s-to-china-top-us-export-enforcer-says
+- Tom's Hardware (Reuters), Beijing tells customs to block H200 (Jan 2026); case-by-case approvals
+- Digit / TechRadar, Jensen Huang: Nvidia China share "95% to zero": https://www.digit.in/features/general/from-95-to-zero-jensen-huang-admits-nvidia-has-lost-chinas-ai-chip-market-to-huawei.html
+- The Standard (IDC), Nvidia 34% / Huawei 28% of China data-centre AI chips, H1 2026: https://www.thestandard.com.hk/innovation/article/345296/
+- The Star, Huawei passes 100 million Kirin chips (Oct 13, 2026)
+- CSIS, Huawei Mate 60 Pro / SMIC 7 nm: https://www.csis.org/analysis/chip-race-china-gives-huawei-steering-wheel-huaweis-new-smartphone-and-future
+- US BIS, Oct 7 2022 export controls: https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples
+- SCMP / Fortune, Big Fund III ≈ 344B yuan (~$47.5B), May 2024
+- NL Times / Bloomberg Law, proposed MATCH Act (ASML DUV sales & servicing)
+- CSIS-linked estimate, US AI compute ≈ 21-49x China (2026, estimate)
+- Tom's Hardware / The Register, TSMC Arizona (fab 1 4 nm-class since end 2024; fab 2 3 nm ~2027; ~30% of ≤2 nm capacity eventually)
+- Stimson Center 2026, US goal ~40% of US advanced-chip demand made domestically by end of term
+- MIT Technology Review / KCL, "silicon shield", Tsai Ing-wen 2021; >90% of most advanced chips
+- Yole Group, Taiwan ≈ 1/5 of all foundry capacity by location
+- TechInsights via 3DNews, SMIC cost 20-50% higher
+- Goldman Sachs (14%) / Nikkei (33%) China self-sufficiency 2024; 80% target by 2030 (Nikkei / TrendForce)
+
+Map data: historical basemaps (world_2010 geojson) via the Stick Story pack's fetch_basemap.sh; night-map styling original.
+Painted backgrounds (arena, warehouse, fab): supplied by the channel owner (AI-generated).
+Characters: USA / Taiwan / China mascots are fictional. Jensen Huang appears as a caricature only to report his own public statement.
+Disputed numbers are shown with their source (e.g. Huang's 0% vs IDC's 34%). Estimates are labelled as estimates.
+No satire. Voice: channel owner. Sound effects: synthesized (Stick Story pack). No music.
