@@ -14,6 +14,7 @@ import { CwMapWorld, CwMapAsia } from "./videos/chip-war-winner/MapPlate";
 import { CwPlateArizona, CwPlateHall, CwPlateOffice, CwPlateStage, CwPlateCrowd, CwPlateBorder } from "./videos/chip-war-winner/Plates";
 import { ChipWarWinner } from "./videos/chip-war-winner/Video";
 import { DUR as CW_DUR } from "./videos/chip-war-winner/common";
+import { CwThumb1, CwThumb2, CwThumb3 } from "./videos/chip-war-winner/Thumbs";
 // VIDEO-REGISTRY: Claude adds per video: the video <Composition>, its plate compositions (1 frame, 2400x1400) and Thumb1..3 (1 frame, 1920x1080).
 export const Root: React.FC = () => <>
   <Composition id="SelfTest" component={SelfTest} width={1920} height={1080} fps={30} durationInFrames={120} />
@@ -34,4 +35,7 @@ export const Root: React.FC = () => <>
   {([["CwPlateArizona", CwPlateArizona], ["CwPlateHall", CwPlateHall], ["CwPlateOffice", CwPlateOffice], ["CwPlateStage", CwPlateStage], ["CwPlateCrowd", CwPlateCrowd], ["CwPlateBorder", CwPlateBorder]] as const).map(([id, C]) =>
     <Composition key={id} id={id} component={C} width={2400} height={1400} fps={30} durationInFrames={1} />)}
   <Composition id="ChipWarWinner" component={ChipWarWinner} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(CW_DUR * 30)} />
+  <Composition id="CwThumb1" component={CwThumb1} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="CwThumb2" component={CwThumb2} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="CwThumb3" component={CwThumb3} width={1920} height={1080} fps={30} durationInFrames={1} />
 </>;
