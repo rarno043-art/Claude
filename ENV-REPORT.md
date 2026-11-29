@@ -1,8 +1,8 @@
-# ENV REPORT (2026-11-29T19:46:38Z)
+# ENV REPORT (2026-11-29T21:12:56Z)
 ## System
 cores: 4
-Mem:           16087         613       14691          12        1020       15473
-/dev/vda        252G  9.3G   60G  14% /
+Mem:           16087         698       14328          12        1308       15388
+/dev/vda        252G  9.5G   60G  14% /
 Linux 6.18.44-fc-v880
 ## GPU
 no NVIDIA GPU detected -> assume CPU-only rendering
@@ -35,4 +35,4 @@ huggingface.co -> 000
 /opt/pw-browsers/ffmpeg-1011
 /opt/pw-browsers/headless_shell_as_downloaded
 /opt/pw-browsers/network-process-on-tmp.sh
-render_s_per_frame=0.1
+render_s_per_frame=0.067
