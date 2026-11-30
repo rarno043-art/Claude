@@ -39,3 +39,16 @@ chip-war-winner | 43 | customs border plate | barrier arm + crates | BLOCKED sta
 chip-war-winner | 46 | card | vertical tube gauge | level wobble 14-33%, 2030 flag at 80% | push up | - | tube gauge
 chip-war-winner | 50 | split card | two shopping carts | before/after | static | - | -
 Topics already made: + Who wins the chip war: US, China or Taiwan? (Nov 2026)
+gadget-prices | 1,2,17,18,37,50 | electronics store (viewer bg) | shopper + price tag HUD | price counter jump + recoil; spotlights; tips checklist | push to product table | Leo: auburn swoop, round glasses, teal jacket | -
+gadget-prices | 6,10,33,46 | receipt card | growing paper receipt (4 lines + total) | line typed in, ring on line 1, TOTAL slam | slow push | - | receipt
+gadget-prices | 9,12,51 | AI data centre (viewer bg) | server + chips flow | memory flows to AI, trickle to phone | push/pull | - | -
+gadget-prices | 14 | card | seesaw supply/demand | tilt + price tag | static | - | seesaw
+gadget-prices | 15,40 | gold / striped chart floors | 2 bars (stacked add-on) | +90% slam, model stamp | tilt change | - | 3D bars
+gadget-prices | 19-23 | cards | arrow flip, scale, pie, spinning phone, price slider, quote card | forecasts, +30%, x4 ring | small pushes | - | slider, pie
+gadget-prices | 24,27 | office (viewer bg) | 4 letters + stamps; empty RAM slots | stamps, freeze + ring on slots | push into PC case | - | -
+gadget-prices | 28,30 | living room (viewer bg) | console lifetime price line; 2 price tags | line bends up; $599/$529 | push | Leo with controller | line
+gadget-prices | 32 | violet floor | 6-year bars, last one red | 13-year low | static | - | 3D bars
+gadget-prices | 34,35,38,39 | container port (viewer bg) | gate on chip crates, net, border tax, stamps | PAUSED gate, net drop, coin taken, 25% / MORE? stamps | push | - | -
+gadget-prices | 42-45 | cards | element tiles, exploded phone, vial price tag, export line | tile flips, magnet/motor highlight, $2,300/kg | static | - | line
+gadget-prices | 47-49 | cards | 4 icon row; calendar to 2028; flame + fuel can | pour → flame grows | static | - | -
+Topics already made: + The hidden cost: will your gadgets get more expensive? (Nov 2026)

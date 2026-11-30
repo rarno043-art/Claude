@@ -15,6 +15,8 @@ import { CwPlateArizona, CwPlateHall, CwPlateOffice, CwPlateStage, CwPlateCrowd,
 import { ChipWarWinner } from "./videos/chip-war-winner/Video";
 import { DUR as CW_DUR } from "./videos/chip-war-winner/common";
 import { CwThumb1, CwThumb2, CwThumb3 } from "./videos/chip-war-winner/Thumbs";
+import { GadgetPrices } from "./videos/gadget-prices/Video";
+import { DUR as GP_DUR } from "./videos/gadget-prices/common";
 // VIDEO-REGISTRY: Claude adds per video: the video <Composition>, its plate compositions (1 frame, 2400x1400) and Thumb1..3 (1 frame, 1920x1080).
 export const Root: React.FC = () => <>
   <Composition id="SelfTest" component={SelfTest} width={1920} height={1080} fps={30} durationInFrames={120} />
@@ -38,4 +40,5 @@ export const Root: React.FC = () => <>
   <Composition id="CwThumb1" component={CwThumb1} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="CwThumb2" component={CwThumb2} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="CwThumb3" component={CwThumb3} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="GadgetPrices" component={GadgetPrices} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(GP_DUR * 30)} />
 </>;

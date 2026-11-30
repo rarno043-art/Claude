@@ -1,0 +1,22 @@
+THE HIDDEN COST: WILL YOUR GADGETS GET MORE EXPENSIVE? (Stick Story, Nov 2026)
+
+Sources (every number in the video):
+- ITIF (Q1 2026 memory prices ~+90%; modelled +22.6% ICT prices under 25% chip tariffs — advocacy group, model not observed prices): https://itif.org/publications/2026/06/24/economic-consequences-of-section-232-tariffs-on-semiconductor-imports/
+- TrendForce (4Q26 DRAM contract +10-15%, NAND +15-20%): https://www.trendforce.com/presscenter/news/20260930-13258.html
+- TrendForce via CryptoBriefing (Korean makers plan >20% PC DRAM cut in 2027, reported): https://cryptobriefing.com/trendforce-pc-dram-prices-rise-4q26/
+- Counterpoint via Android Authority (phone ASP +6.9%; <$200 phones build cost up to +30%)
+- IDC via AOL/CNET (phone ASP forecast to +2%); TrendForce via GSMArena (2026 shipments ~-10%)
+- TrendForce via HotHardware / The Standard (iPhone 18 Pro 256GB build cost +38%, memory ~4x); retail forecasts +$50 to +$300 (various reports)
+- Android Central (Nothing CEO: prices will rise in 2026, paraphrased)
+- Tom's Hardware / IDC (PC makers warned 15-20%; average PC +6-8%; some desktops sold without RAM)
+- PCWorld / Tom's Guide (HP CEO: memory 15-18% of PC cost, ~double)
+- Gulf News (some laptops +15-30%, analyst estimates)
+- Washington Times / SlashGear (PS5 digital from $599, reported); Quartz / Inside Retail (Nintendo ~¥100B memory + tariffs); Yahoo Finance (Sony ~¥30B, ~$192M); Game Developer (Xbox +$100/+$150 from Aug 1, 2026); Circana via Tech-Insider (avg Xbox $529, +26%; US hardware sales 13-year low)
+- Financial Times via StockAnalysis / Stocktwits (TSMC & Samsung pause some China shipments; in-transit OK until Dec 21; US likely to approve phone chips per FT sources)
+- White & Case / KPMG / EY (25% Section 232 tariff on certain advanced chips since Jan 15, 2026); Player.One (IEEPA tariffs struck down Feb 20, 2026; console prices kept rising)
+- S&P Global Platts factbox, Sep 2026 (dysprosium oxide ~$2,300/kg Aug 2026; rare earth + magnet exports down)
+- Intel CEO "no relief until 2028" (reported)
+
+Map data: historical basemaps (world_2010) via the Stick Story pack. Painted backgrounds (store, office, living room, data centre, port): supplied by the channel owner (AI-generated).
+Character "Leo" is fictional. No real people are depicted. Prices in the cold open are illustrative. Tips are general, not financial advice.
+Voice: channel owner. Sound effects: synthesized (Stick Story pack). No music.
