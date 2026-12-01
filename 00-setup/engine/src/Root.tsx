@@ -10,6 +10,10 @@ import { ChinaMetals } from "./videos/china-metals/ScenesB";
 import { CmMapPlate } from "./videos/china-metals/MapPlate";
 import { DUR as CM_DUR } from "./videos/china-metals/common";
 import { CmThumb1, CmThumb2, CmThumb3 } from "./videos/china-metals/Thumbs";
+import { SsdVideo } from "./videos/ssd-prices/ShotsC";
+import { SsdMapPlate } from "./videos/ssd-prices/MapPlate";
+import { DUR as SSD_DUR } from "./videos/ssd-prices/kit";
+import { SsdQA } from "./videos/ssd-prices/QA";
 // VIDEO-REGISTRY: Claude adds per video: the video <Composition>, its plate compositions (1 frame, 2400x1400) and Thumb1..3 (1 frame, 1920x1080).
 export const Root: React.FC = () => <>
   <Composition id="SelfTest" component={SelfTest} width={1920} height={1080} fps={30} durationInFrames={120} />
@@ -25,4 +29,7 @@ export const Root: React.FC = () => <>
   <Composition id="CmThumb1" component={CmThumb1} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="CmThumb2" component={CmThumb2} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="CmThumb3" component={CmThumb3} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="SsdVideo" component={SsdVideo} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(SSD_DUR * 30)} />
+  <Composition id="SsdMapPlate" component={SsdMapPlate} width={3840} height={2160} fps={30} durationInFrames={1} />
+  <Composition id="SsdQA" component={SsdQA} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(SSD_DUR * 30)} />
 </>;

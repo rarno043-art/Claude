@@ -8,3 +8,6 @@ node_modules/
 00-setup/engine/public/china-metals/vo.wav
 02-videos/china-metals/vo/*.wav
 99-exports/.chunks_*/
+00-setup/engine/public/ssd-prices/mix.wav
+00-setup/engine/public/ssd-prices/vo.wav
+02-videos/ssd-prices/vo/*.wav
