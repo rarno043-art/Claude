@@ -11,3 +11,8 @@ node_modules/
 00-setup/engine/public/ssd-prices/mix.wav
 00-setup/engine/public/ssd-prices/vo.wav
 02-videos/ssd-prices/vo/*.wav
+99-exports/channel/*.mp4
+00-setup/engine/public/chip-war-winner/mix.wav
+00-setup/engine/public/chip-war-winner/vo.wav
+00-setup/engine/public/gadget-prices/mix.wav
+00-setup/engine/public/gadget-prices/vo.wav

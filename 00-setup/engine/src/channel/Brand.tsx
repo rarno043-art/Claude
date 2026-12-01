@@ -11,7 +11,7 @@ export const BRAND = { name: "SILICON SKETCH", a: "SILICON", b: "SKETCH", taglin
 const GOLD = "#ffc23d", CYAN = "#47d7ff", INK = "#0a0f1e";
 
 /** gold chip with pencil-stroke "S" mark (scalable, centred at 0,0, size = chip width) */
-const ChipMark: React.FC<{ w: number }> = ({ w }) => { const pins = Array.from({ length: 6 }, (_, i) => -w * 0.36 + i * w * 0.144);
+export const ChipMark: React.FC<{ w: number }> = ({ w }) => { const pins = Array.from({ length: 6 }, (_, i) => -w * 0.36 + i * w * 0.144);
   return <g style={{ filter: `drop-shadow(0 0 ${w * 0.08}px ${GOLD})` }}>
     {pins.map((p, i) => <g key={i} fill="#e9b949" stroke="#000" strokeWidth={w * 0.012}><rect x={p - w * 0.035} y={-w * 0.62} width={w * 0.07} height={w * 0.13} rx={w * 0.015} /><rect x={p - w * 0.035} y={w * 0.49} width={w * 0.07} height={w * 0.13} rx={w * 0.015} />
       <rect x={-w * 0.62} y={p - w * 0.035} width={w * 0.13} height={w * 0.07} rx={w * 0.015} /><rect x={w * 0.49} y={p - w * 0.035} width={w * 0.13} height={w * 0.07} rx={w * 0.015} /></g>)}

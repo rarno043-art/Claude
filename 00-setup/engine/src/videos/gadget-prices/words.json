@@ -1,0 +1,7447 @@
+[
+ {
+  "word": "Picture",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "this",
+  "start": 0.34,
+  "end": 0.82
+ },
+ {
+  "word": "You",
+  "start": 0.97,
+  "end": 1.1
+ },
+ {
+  "word": "walk",
+  "start": 1.1,
+  "end": 1.38
+ },
+ {
+  "word": "into",
+  "start": 1.38,
+  "end": 1.64
+ },
+ {
+  "word": "a",
+  "start": 1.64,
+  "end": 1.68
+ },
+ {
+  "word": "store",
+  "start": 1.68,
+  "end": 2.1
+ },
+ {
+  "word": "to",
+  "start": 2.1,
+  "end": 2.23
+ },
+ {
+  "word": "buy",
+  "start": 2.23,
+  "end": 2.47
+ },
+ {
+  "word": "a",
+  "start": 2.47,
+  "end": 2.5
+ },
+ {
+  "word": "new",
+  "start": 2.5,
+  "end": 2.81
+ },
+ {
+  "word": "phone",
+  "start": 2.81,
+  "end": 3.45
+ },
+ {
+  "word": "Same",
+  "start": 3.45,
+  "end": 3.73
+ },
+ {
+  "word": "size",
+  "start": 3.73,
+  "end": 4.34
+ },
+ {
+  "word": "Same",
+  "start": 4.34,
+  "end": 4.71
+ },
+ {
+  "word": "camera",
+  "start": 4.71,
+  "end": 5.21
+ },
+ {
+  "word": "Almost",
+  "start": 5.34,
+  "end": 5.9
+ },
+ {
+  "word": "the",
+  "start": 5.9,
+  "end": 5.98
+ },
+ {
+  "word": "same",
+  "start": 5.98,
+  "end": 6.31
+ },
+ {
+  "word": "phone",
+  "start": 6.31,
+  "end": 6.62
+ },
+ {
+  "word": "as",
+  "start": 6.62,
+  "end": 6.75
+ },
+ {
+  "word": "last",
+  "start": 6.75,
+  "end": 7.08
+ },
+ {
+  "word": "year",
+  "start": 7.08,
+  "end": 7.32
+ },
+ {
+  "word": "But",
+  "start": 7.47,
+  "end": 7.63
+ },
+ {
+  "word": "the",
+  "start": 7.63,
+  "end": 7.71
+ },
+ {
+  "word": "price",
+  "start": 7.71,
+  "end": 8.11
+ },
+ {
+  "word": "tag",
+  "start": 8.11,
+  "end": 8.55
+ },
+ {
+  "word": "Higher",
+  "start": 8.55,
+  "end": 9.04
+ },
+ {
+  "word": "And",
+  "start": 9.25,
+  "end": 9.36
+ },
+ {
+  "word": "it's",
+  "start": 9.36,
+  "end": 9.5
+ },
+ {
+  "word": "not",
+  "start": 9.5,
+  "end": 9.72
+ },
+ {
+  "word": "just",
+  "start": 9.72,
+  "end": 10.06
+ },
+ {
+  "word": "phones",
+  "start": 10.06,
+  "end": 10.74
+ },
+ {
+  "word": "Laptops",
+  "start": 10.74,
+  "end": 11.51
+ },
+ {
+  "word": "Game",
+  "start": 11.51,
+  "end": 11.83
+ },
+ {
+  "word": "consoles",
+  "start": 11.83,
+  "end": 12.47
+ },
+ {
+  "word": "Even",
+  "start": 12.6,
+  "end": 12.9
+ },
+ {
+  "word": "the",
+  "start": 12.9,
+  "end": 12.98
+ },
+ {
+  "word": "memory",
+  "start": 12.98,
+  "end": 13.45
+ },
+ {
+  "word": "inside",
+  "start": 13.45,
+  "end": 13.85
+ },
+ {
+  "word": "your",
+  "start": 13.85,
+  "end": 13.97
+ },
+ {
+  "word": "P",
+  "start": 13.97,
+  "end": 14.21
+ },
+ {
+  "word": "C",
+  "start": 14.21,
+  "end": 14.62
+ },
+ {
+  "word": "In",
+  "start": 14.83,
+  "end": 14.97
+ },
+ {
+  "word": "twenty",
+  "start": 14.97,
+  "end": 15.33
+ },
+ {
+  "word": "twenty-six",
+  "start": 15.33,
+  "end": 16.07
+ },
+ {
+  "word": "this",
+  "start": 16.07,
+  "end": 16.35
+ },
+ {
+  "word": "happened",
+  "start": 16.35,
+  "end": 16.81
+ },
+ {
+  "word": "again",
+  "start": 16.81,
+  "end": 17.31
+ },
+ {
+  "word": "and",
+  "start": 17.31,
+  "end": 17.54
+ },
+ {
+  "word": "again",
+  "start": 17.54,
+  "end": 18.05
+ },
+ {
+  "word": "all",
+  "start": 18.17,
+  "end": 18.5
+ },
+ {
+  "word": "over",
+  "start": 18.5,
+  "end": 18.72
+ },
+ {
+  "word": "the",
+  "start": 18.72,
+  "end": 18.8
+ },
+ {
+  "word": "world",
+  "start": 18.8,
+  "end": 19.3
+ },
+ {
+  "word": "So",
+  "start": 19.47,
+  "end": 19.68
+ },
+ {
+  "word": "who",
+  "start": 19.68,
+  "end": 20.0
+ },
+ {
+  "word": "is",
+  "start": 20.0,
+  "end": 20.15
+ },
+ {
+  "word": "charging",
+  "start": 20.15,
+  "end": 20.61
+ },
+ {
+  "word": "you",
+  "start": 20.61,
+  "end": 20.75
+ },
+ {
+  "word": "more",
+  "start": 20.75,
+  "end": 21.13
+ },
+ {
+  "word": "Is",
+  "start": 21.32,
+  "end": 21.47
+ },
+ {
+  "word": "it",
+  "start": 21.47,
+  "end": 21.57
+ },
+ {
+  "word": "the",
+  "start": 21.57,
+  "end": 21.66
+ },
+ {
+  "word": "chip",
+  "start": 21.66,
+  "end": 22.01
+ },
+ {
+  "word": "war",
+  "start": 22.01,
+  "end": 22.25
+ },
+ {
+  "word": "between",
+  "start": 22.25,
+  "end": 22.6
+ },
+ {
+  "word": "America",
+  "start": 22.6,
+  "end": 23.07
+ },
+ {
+  "word": "and",
+  "start": 23.07,
+  "end": 23.23
+ },
+ {
+  "word": "China",
+  "start": 23.23,
+  "end": 23.69
+ },
+ {
+  "word": "Or",
+  "start": 23.83,
+  "end": 23.93
+ },
+ {
+  "word": "something",
+  "start": 23.93,
+  "end": 24.33
+ },
+ {
+  "word": "else",
+  "start": 24.33,
+  "end": 24.73
+ },
+ {
+  "word": "The",
+  "start": 24.93,
+  "end": 25.07
+ },
+ {
+  "word": "answer",
+  "start": 25.07,
+  "end": 25.47
+ },
+ {
+  "word": "is",
+  "start": 25.47,
+  "end": 25.71
+ },
+ {
+  "word": "more",
+  "start": 25.71,
+  "end": 26.04
+ },
+ {
+  "word": "surprising",
+  "start": 26.04,
+  "end": 26.65
+ },
+ {
+  "word": "than",
+  "start": 26.65,
+  "end": 26.78
+ },
+ {
+  "word": "you",
+  "start": 26.78,
+  "end": 26.89
+ },
+ {
+  "word": "think",
+  "start": 26.89,
+  "end": 27.47
+ },
+ {
+  "word": "Today",
+  "start": 27.47,
+  "end": 27.98
+ },
+ {
+  "word": "we",
+  "start": 28.1,
+  "end": 28.3
+ },
+ {
+  "word": "follow",
+  "start": 28.3,
+  "end": 28.73
+ },
+ {
+  "word": "the",
+  "start": 28.73,
+  "end": 28.83
+ },
+ {
+  "word": "money",
+  "start": 28.83,
+  "end": 29.25
+ },
+ {
+  "word": "Line",
+  "start": 29.34,
+  "end": 29.75
+ },
+ {
+  "word": "by",
+  "start": 29.75,
+  "end": 29.96
+ },
+ {
+  "word": "line",
+  "start": 29.96,
+  "end": 30.4
+ },
+ {
+  "word": "Let's",
+  "start": 30.54,
+  "end": 30.78
+ },
+ {
+  "word": "read",
+  "start": 30.78,
+  "end": 31.06
+ },
+ {
+  "word": "the",
+  "start": 31.06,
+  "end": 31.15
+ },
+ {
+  "word": "receipt",
+  "start": 31.15,
+  "end": 31.72
+ },
+ {
+  "word": "Every",
+  "start": 31.95,
+  "end": 32.3
+ },
+ {
+  "word": "gadget",
+  "start": 32.3,
+  "end": 32.68
+ },
+ {
+  "word": "you",
+  "start": 32.68,
+  "end": 32.9
+ },
+ {
+  "word": "own",
+  "start": 32.9,
+  "end": 33.13
+ },
+ {
+  "word": "runs",
+  "start": 33.13,
+  "end": 33.52
+ },
+ {
+  "word": "on",
+  "start": 33.52,
+  "end": 33.67
+ },
+ {
+  "word": "chips",
+  "start": 33.67,
+  "end": 34.23
+ },
+ {
+  "word": "A",
+  "start": 34.39,
+  "end": 34.45
+ },
+ {
+  "word": "brain",
+  "start": 34.45,
+  "end": 34.8
+ },
+ {
+  "word": "chip",
+  "start": 34.8,
+  "end": 35.12
+ },
+ {
+  "word": "called",
+  "start": 35.12,
+  "end": 35.47
+ },
+ {
+  "word": "the",
+  "start": 35.47,
+  "end": 35.55
+ },
+ {
+  "word": "processor",
+  "start": 35.55,
+  "end": 36.21
+ },
+ {
+  "word": "And",
+  "start": 36.41,
+  "end": 36.57
+ },
+ {
+  "word": "memory",
+  "start": 36.57,
+  "end": 36.97
+ },
+ {
+  "word": "chips",
+  "start": 36.97,
+  "end": 37.37
+ },
+ {
+  "word": "which",
+  "start": 37.37,
+  "end": 37.63
+ },
+ {
+  "word": "hold",
+  "start": 37.63,
+  "end": 37.93
+ },
+ {
+  "word": "everything",
+  "start": 37.93,
+  "end": 38.45
+ },
+ {
+  "word": "the",
+  "start": 38.45,
+  "end": 38.54
+ },
+ {
+  "word": "brain",
+  "start": 38.54,
+  "end": 38.83
+ },
+ {
+  "word": "is",
+  "start": 38.83,
+  "end": 38.97
+ },
+ {
+  "word": "working",
+  "start": 38.97,
+  "end": 39.36
+ },
+ {
+  "word": "on",
+  "start": 39.36,
+  "end": 39.56
+ },
+ {
+  "word": "In",
+  "start": 39.74,
+  "end": 39.87
+ },
+ {
+  "word": "twenty",
+  "start": 39.87,
+  "end": 40.21
+ },
+ {
+  "word": "twenty-six",
+  "start": 40.21,
+  "end": 40.93
+ },
+ {
+  "word": "both",
+  "start": 41.07,
+  "end": 41.42
+ },
+ {
+  "word": "of",
+  "start": 41.42,
+  "end": 41.54
+ },
+ {
+  "word": "those",
+  "start": 41.54,
+  "end": 41.8
+ },
+ {
+  "word": "got",
+  "start": 41.8,
+  "end": 42.0
+ },
+ {
+  "word": "dragged",
+  "start": 42.0,
+  "end": 42.46
+ },
+ {
+  "word": "into",
+  "start": 42.46,
+  "end": 42.73
+ },
+ {
+  "word": "a",
+  "start": 42.73,
+  "end": 42.76
+ },
+ {
+  "word": "fight",
+  "start": 42.76,
+  "end": 43.39
+ },
+ {
+  "word": "On",
+  "start": 43.39,
+  "end": 43.59
+ },
+ {
+  "word": "one",
+  "start": 43.59,
+  "end": 43.82
+ },
+ {
+  "word": "side",
+  "start": 43.82,
+  "end": 44.23
+ },
+ {
+  "word": "the",
+  "start": 44.33,
+  "end": 44.43
+ },
+ {
+  "word": "chip",
+  "start": 44.43,
+  "end": 44.82
+ },
+ {
+  "word": "war",
+  "start": 44.82,
+  "end": 45.08
+ },
+ {
+  "word": "America",
+  "start": 45.31,
+  "end": 45.77
+ },
+ {
+  "word": "and",
+  "start": 45.77,
+  "end": 45.96
+ },
+ {
+  "word": "China",
+  "start": 45.96,
+  "end": 46.38
+ },
+ {
+  "word": "are",
+  "start": 46.38,
+  "end": 46.51
+ },
+ {
+  "word": "blocking",
+  "start": 46.51,
+  "end": 47.05
+ },
+ {
+  "word": "each",
+  "start": 47.05,
+  "end": 47.25
+ },
+ {
+  "word": "other's",
+  "start": 47.25,
+  "end": 47.48
+ },
+ {
+  "word": "technology",
+  "start": 47.48,
+  "end": 48.26
+ },
+ {
+  "word": "with",
+  "start": 48.26,
+  "end": 48.38
+ },
+ {
+  "word": "export",
+  "start": 48.38,
+  "end": 48.95
+ },
+ {
+  "word": "rules",
+  "start": 48.95,
+  "end": 49.38
+ },
+ {
+  "word": "tariffs",
+  "start": 49.38,
+  "end": 50.01
+ },
+ {
+  "word": "and",
+  "start": 50.13,
+  "end": 50.28
+ },
+ {
+  "word": "bans",
+  "start": 50.28,
+  "end": 50.77
+ },
+ {
+  "word": "on",
+  "start": 50.77,
+  "end": 50.86
+ },
+ {
+  "word": "rare",
+  "start": 50.86,
+  "end": 51.19
+ },
+ {
+  "word": "metals",
+  "start": 51.19,
+  "end": 51.75
+ },
+ {
+  "word": "Those",
+  "start": 51.91,
+  "end": 52.22
+ },
+ {
+  "word": "rules",
+  "start": 52.22,
+  "end": 52.56
+ },
+ {
+  "word": "decide",
+  "start": 52.56,
+  "end": 53.0
+ },
+ {
+  "word": "who",
+  "start": 53.0,
+  "end": 53.27
+ },
+ {
+  "word": "can",
+  "start": 53.27,
+  "end": 53.47
+ },
+ {
+  "word": "buy",
+  "start": 53.47,
+  "end": 53.72
+ },
+ {
+  "word": "which",
+  "start": 53.72,
+  "end": 54.08
+ },
+ {
+  "word": "chips",
+  "start": 54.08,
+  "end": 54.5
+ },
+ {
+  "word": "and",
+  "start": 54.5,
+  "end": 54.72
+ },
+ {
+  "word": "who",
+  "start": 54.72,
+  "end": 54.96
+ },
+ {
+  "word": "is",
+  "start": 54.96,
+  "end": 55.06
+ },
+ {
+  "word": "allowed",
+  "start": 55.06,
+  "end": 55.34
+ },
+ {
+  "word": "to",
+  "start": 55.34,
+  "end": 55.45
+ },
+ {
+  "word": "make",
+  "start": 55.45,
+  "end": 55.74
+ },
+ {
+  "word": "them",
+  "start": 55.74,
+  "end": 55.94
+ },
+ {
+  "word": "On",
+  "start": 56.11,
+  "end": 56.25
+ },
+ {
+  "word": "the",
+  "start": 56.25,
+  "end": 56.38
+ },
+ {
+  "word": "other",
+  "start": 56.38,
+  "end": 56.54
+ },
+ {
+  "word": "side",
+  "start": 56.54,
+  "end": 56.94
+ },
+ {
+  "word": "a",
+  "start": 57.06,
+  "end": 57.12
+ },
+ {
+  "word": "hungry",
+  "start": 57.12,
+  "end": 57.7
+ },
+ {
+  "word": "new",
+  "start": 57.7,
+  "end": 58.02
+ },
+ {
+  "word": "customer",
+  "start": 58.02,
+  "end": 58.56
+ },
+ {
+  "word": "Artificial",
+  "start": 58.71,
+  "end": 59.37
+ },
+ {
+  "word": "intelligence",
+  "start": 59.37,
+  "end": 60.16
+ },
+ {
+  "word": "And",
+  "start": 60.33,
+  "end": 60.47
+ },
+ {
+  "word": "here's",
+  "start": 60.47,
+  "end": 60.78
+ },
+ {
+  "word": "the",
+  "start": 60.78,
+  "end": 60.88
+ },
+ {
+  "word": "twist",
+  "start": 60.88,
+  "end": 61.55
+ },
+ {
+  "word": "The",
+  "start": 61.55,
+  "end": 61.66
+ },
+ {
+  "word": "biggest",
+  "start": 61.66,
+  "end": 62.13
+ },
+ {
+  "word": "line",
+  "start": 62.13,
+  "end": 62.42
+ },
+ {
+  "word": "on",
+  "start": 62.42,
+  "end": 62.52
+ },
+ {
+  "word": "your",
+  "start": 62.52,
+  "end": 62.68
+ },
+ {
+  "word": "receipt",
+  "start": 62.68,
+  "end": 63.23
+ },
+ {
+  "word": "doesn't",
+  "start": 63.23,
+  "end": 63.58
+ },
+ {
+  "word": "come",
+  "start": 63.58,
+  "end": 63.82
+ },
+ {
+  "word": "from",
+  "start": 63.82,
+  "end": 63.99
+ },
+ {
+  "word": "the",
+  "start": 63.99,
+  "end": 64.07
+ },
+ {
+  "word": "chip",
+  "start": 64.07,
+  "end": 64.41
+ },
+ {
+  "word": "war",
+  "start": 64.41,
+  "end": 64.63
+ },
+ {
+  "word": "at",
+  "start": 64.63,
+  "end": 64.78
+ },
+ {
+  "word": "all",
+  "start": 64.78,
+  "end": 65.1
+ },
+ {
+  "word": "It",
+  "start": 65.27,
+  "end": 65.4
+ },
+ {
+  "word": "comes",
+  "start": 65.4,
+  "end": 65.86
+ },
+ {
+  "word": "from",
+  "start": 65.86,
+  "end": 66.09
+ },
+ {
+  "word": "A",
+  "start": 66.18,
+  "end": 66.43
+ },
+ {
+  "word": "I",
+  "start": 66.43,
+  "end": 66.88
+ },
+ {
+  "word": "Line",
+  "start": 67.09,
+  "end": 67.39
+ },
+ {
+  "word": "one",
+  "start": 67.39,
+  "end": 67.82
+ },
+ {
+  "word": "Memory",
+  "start": 67.93,
+  "end": 68.51
+ },
+ {
+  "word": "Only",
+  "start": 68.73,
+  "end": 69.04
+ },
+ {
+  "word": "a",
+  "start": 69.04,
+  "end": 69.09
+ },
+ {
+  "word": "few",
+  "start": 69.09,
+  "end": 69.44
+ },
+ {
+  "word": "companies",
+  "start": 69.44,
+  "end": 70.0
+ },
+ {
+  "word": "make",
+  "start": 70.0,
+  "end": 70.19
+ },
+ {
+  "word": "most",
+  "start": 70.19,
+  "end": 70.61
+ },
+ {
+  "word": "of",
+  "start": 70.61,
+  "end": 70.71
+ },
+ {
+  "word": "the",
+  "start": 70.71,
+  "end": 70.78
+ },
+ {
+  "word": "world's",
+  "start": 70.78,
+  "end": 71.14
+ },
+ {
+  "word": "memory",
+  "start": 71.14,
+  "end": 71.49
+ },
+ {
+  "word": "chips",
+  "start": 71.49,
+  "end": 71.9
+ },
+ {
+  "word": "Samsung",
+  "start": 72.04,
+  "end": 72.66
+ },
+ {
+  "word": "and",
+  "start": 72.66,
+  "end": 72.84
+ },
+ {
+  "word": "S",
+  "start": 72.84,
+  "end": 73.1
+ },
+ {
+  "word": "K",
+  "start": 73.1,
+  "end": 73.3
+ },
+ {
+  "word": "Hynix",
+  "start": 73.3,
+  "end": 73.83
+ },
+ {
+  "word": "in",
+  "start": 73.83,
+  "end": 73.92
+ },
+ {
+  "word": "South",
+  "start": 73.92,
+  "end": 74.2
+ },
+ {
+  "word": "Korea",
+  "start": 74.2,
+  "end": 74.65
+ },
+ {
+  "word": "Micron",
+  "start": 74.79,
+  "end": 75.38
+ },
+ {
+  "word": "in",
+  "start": 75.38,
+  "end": 75.53
+ },
+ {
+  "word": "the",
+  "start": 75.53,
+  "end": 75.61
+ },
+ {
+  "word": "United",
+  "start": 75.61,
+  "end": 76.03
+ },
+ {
+  "word": "States",
+  "start": 76.03,
+  "end": 76.56
+ },
+ {
+  "word": "And",
+  "start": 76.72,
+  "end": 76.84
+ },
+ {
+  "word": "right",
+  "start": 76.84,
+  "end": 77.13
+ },
+ {
+  "word": "now",
+  "start": 77.13,
+  "end": 77.48
+ },
+ {
+  "word": "they",
+  "start": 77.66,
+  "end": 77.8
+ },
+ {
+  "word": "have",
+  "start": 77.8,
+  "end": 78.03
+ },
+ {
+  "word": "one",
+  "start": 78.03,
+  "end": 78.43
+ },
+ {
+  "word": "favourite",
+  "start": 78.43,
+  "end": 79.0
+ },
+ {
+  "word": "customer",
+  "start": 79.0,
+  "end": 79.51
+ },
+ {
+  "word": "A",
+  "start": 79.72,
+  "end": 79.95
+ },
+ {
+  "word": "I",
+  "start": 79.95,
+  "end": 80.24
+ },
+ {
+  "word": "data",
+  "start": 80.24,
+  "end": 80.64
+ },
+ {
+  "word": "centres",
+  "start": 80.64,
+  "end": 81.22
+ },
+ {
+  "word": "A",
+  "start": 81.45,
+  "end": 81.62
+ },
+ {
+  "word": "I",
+  "start": 81.62,
+  "end": 81.78
+ },
+ {
+  "word": "servers",
+  "start": 81.78,
+  "end": 82.3
+ },
+ {
+  "word": "need",
+  "start": 82.3,
+  "end": 82.5
+ },
+ {
+  "word": "huge",
+  "start": 82.5,
+  "end": 83.05
+ },
+ {
+  "word": "amounts",
+  "start": 83.05,
+  "end": 83.46
+ },
+ {
+  "word": "of",
+  "start": 83.46,
+  "end": 83.54
+ },
+ {
+  "word": "special",
+  "start": 83.54,
+  "end": 84.18
+ },
+ {
+  "word": "stacked",
+  "start": 84.18,
+  "end": 84.79
+ },
+ {
+  "word": "memory",
+  "start": 84.79,
+  "end": 85.26
+ },
+ {
+  "word": "It's",
+  "start": 85.4,
+  "end": 85.54
+ },
+ {
+  "word": "more",
+  "start": 85.54,
+  "end": 85.72
+ },
+ {
+  "word": "profitable",
+  "start": 85.72,
+  "end": 86.47
+ },
+ {
+  "word": "so",
+  "start": 86.47,
+  "end": 86.63
+ },
+ {
+  "word": "factories",
+  "start": 86.63,
+  "end": 87.19
+ },
+ {
+  "word": "are",
+  "start": 87.19,
+  "end": 87.22
+ },
+ {
+  "word": "switching",
+  "start": 87.22,
+  "end": 87.67
+ },
+ {
+  "word": "over",
+  "start": 87.67,
+  "end": 87.89
+ },
+ {
+  "word": "to",
+  "start": 87.89,
+  "end": 88.09
+ },
+ {
+  "word": "it",
+  "start": 88.09,
+  "end": 88.43
+ },
+ {
+  "word": "It's",
+  "start": 88.43,
+  "end": 88.62
+ },
+ {
+  "word": "called",
+  "start": 88.62,
+  "end": 89.17
+ },
+ {
+  "word": "H",
+  "start": 89.17,
+  "end": 89.47
+ },
+ {
+  "word": "B",
+  "start": 89.47,
+  "end": 89.74
+ },
+ {
+  "word": "M",
+  "start": 89.74,
+  "end": 90.11
+ },
+ {
+  "word": "high",
+  "start": 90.2,
+  "end": 90.53
+ },
+ {
+  "word": "bandwidth",
+  "start": 90.53,
+  "end": 91.11
+ },
+ {
+  "word": "memory",
+  "start": 91.11,
+  "end": 91.55
+ },
+ {
+  "word": "Chips",
+  "start": 91.72,
+  "end": 92.21
+ },
+ {
+  "word": "stacked",
+  "start": 92.21,
+  "end": 92.71
+ },
+ {
+  "word": "on",
+  "start": 92.71,
+  "end": 92.83
+ },
+ {
+  "word": "top",
+  "start": 92.83,
+  "end": 93.07
+ },
+ {
+  "word": "of",
+  "start": 93.07,
+  "end": 93.19
+ },
+ {
+  "word": "each",
+  "start": 93.19,
+  "end": 93.4
+ },
+ {
+  "word": "other",
+  "start": 93.4,
+  "end": 93.57
+ },
+ {
+  "word": "like",
+  "start": 93.57,
+  "end": 93.82
+ },
+ {
+  "word": "a",
+  "start": 93.82,
+  "end": 93.88
+ },
+ {
+  "word": "tiny",
+  "start": 93.88,
+  "end": 94.41
+ },
+ {
+  "word": "skyscraper",
+  "start": 94.41,
+  "end": 95.25
+ },
+ {
+  "word": "sitting",
+  "start": 95.51,
+  "end": 95.9
+ },
+ {
+  "word": "right",
+  "start": 95.9,
+  "end": 96.18
+ },
+ {
+  "word": "next",
+  "start": 96.18,
+  "end": 96.5
+ },
+ {
+  "word": "to",
+  "start": 96.5,
+  "end": 96.62
+ },
+ {
+  "word": "the",
+  "start": 96.62,
+  "end": 96.84
+ },
+ {
+  "word": "A",
+  "start": 96.84,
+  "end": 96.99
+ },
+ {
+  "word": "I",
+  "start": 96.99,
+  "end": 97.17
+ },
+ {
+  "word": "processor",
+  "start": 97.17,
+  "end": 97.84
+ },
+ {
+  "word": "And",
+  "start": 98.07,
+  "end": 98.2
+ },
+ {
+  "word": "building",
+  "start": 98.2,
+  "end": 98.63
+ },
+ {
+  "word": "brand",
+  "start": 98.63,
+  "end": 99.01
+ },
+ {
+  "word": "new",
+  "start": 99.01,
+  "end": 99.23
+ },
+ {
+  "word": "memory",
+  "start": 99.23,
+  "end": 99.57
+ },
+ {
+  "word": "factories",
+  "start": 99.57,
+  "end": 100.13
+ },
+ {
+  "word": "takes",
+  "start": 100.13,
+  "end": 100.46
+ },
+ {
+  "word": "years",
+  "start": 100.46,
+  "end": 101.11
+ },
+ {
+  "word": "That",
+  "start": 101.25,
+  "end": 101.46
+ },
+ {
+  "word": "leaves",
+  "start": 101.46,
+  "end": 101.76
+ },
+ {
+  "word": "less",
+  "start": 101.76,
+  "end": 102.1
+ },
+ {
+  "word": "ordinary",
+  "start": 102.1,
+  "end": 102.63
+ },
+ {
+  "word": "memory",
+  "start": 102.63,
+  "end": 103.02
+ },
+ {
+  "word": "for",
+  "start": 103.02,
+  "end": 103.18
+ },
+ {
+  "word": "phones",
+  "start": 103.18,
+  "end": 103.77
+ },
+ {
+  "word": "laptops",
+  "start": 103.77,
+  "end": 104.4
+ },
+ {
+  "word": "and",
+  "start": 104.4,
+  "end": 104.53
+ },
+ {
+  "word": "consoles",
+  "start": 104.53,
+  "end": 105.24
+ },
+ {
+  "word": "And",
+  "start": 105.36,
+  "end": 105.48
+ },
+ {
+  "word": "when",
+  "start": 105.48,
+  "end": 105.62
+ },
+ {
+  "word": "there",
+  "start": 105.62,
+  "end": 105.79
+ },
+ {
+  "word": "isn't",
+  "start": 105.79,
+  "end": 106.05
+ },
+ {
+  "word": "enough",
+  "start": 106.05,
+  "end": 106.33
+ },
+ {
+  "word": "of",
+  "start": 106.33,
+  "end": 106.44
+ },
+ {
+  "word": "something",
+  "start": 106.44,
+  "end": 106.92
+ },
+ {
+  "word": "the",
+  "start": 107.03,
+  "end": 107.11
+ },
+ {
+  "word": "price",
+  "start": 107.11,
+  "end": 107.56
+ },
+ {
+  "word": "goes",
+  "start": 107.56,
+  "end": 107.89
+ },
+ {
+  "word": "up",
+  "start": 107.89,
+  "end": 108.14
+ },
+ {
+  "word": "In",
+  "start": 108.39,
+  "end": 108.5
+ },
+ {
+  "word": "the",
+  "start": 108.5,
+  "end": 108.58
+ },
+ {
+  "word": "first",
+  "start": 108.58,
+  "end": 109.0
+ },
+ {
+  "word": "quarter",
+  "start": 109.0,
+  "end": 109.38
+ },
+ {
+  "word": "of",
+  "start": 109.38,
+  "end": 109.47
+ },
+ {
+  "word": "twenty",
+  "start": 109.47,
+  "end": 109.83
+ },
+ {
+  "word": "twenty-six",
+  "start": 109.83,
+  "end": 110.43
+ },
+ {
+  "word": "alone",
+  "start": 110.43,
+  "end": 110.9
+ },
+ {
+  "word": "memory",
+  "start": 111.16,
+  "end": 111.54
+ },
+ {
+  "word": "chip",
+  "start": 111.54,
+  "end": 111.8
+ },
+ {
+  "word": "prices",
+  "start": 111.8,
+  "end": 112.28
+ },
+ {
+  "word": "jumped",
+  "start": 112.28,
+  "end": 112.61
+ },
+ {
+  "word": "about",
+  "start": 112.61,
+  "end": 112.87
+ },
+ {
+  "word": "ninety",
+  "start": 112.87,
+  "end": 113.44
+ },
+ {
+  "word": "percent",
+  "start": 113.44,
+  "end": 114.15
+ },
+ {
+  "word": "And",
+  "start": 114.15,
+  "end": 114.29
+ },
+ {
+  "word": "it",
+  "start": 114.29,
+  "end": 114.36
+ },
+ {
+  "word": "hasn't",
+  "start": 114.36,
+  "end": 114.76
+ },
+ {
+  "word": "stopped",
+  "start": 114.76,
+  "end": 115.43
+ },
+ {
+  "word": "Market",
+  "start": 115.43,
+  "end": 115.84
+ },
+ {
+  "word": "tracker",
+  "start": 115.84,
+  "end": 116.19
+ },
+ {
+  "word": "TrendForce",
+  "start": 116.19,
+  "end": 116.95
+ },
+ {
+  "word": "expects",
+  "start": 116.95,
+  "end": 117.44
+ },
+ {
+  "word": "contract",
+  "start": 117.44,
+  "end": 117.97
+ },
+ {
+  "word": "memory",
+  "start": 117.97,
+  "end": 118.29
+ },
+ {
+  "word": "prices",
+  "start": 118.29,
+  "end": 118.77
+ },
+ {
+  "word": "to",
+  "start": 118.77,
+  "end": 118.89
+ },
+ {
+  "word": "rise",
+  "start": 118.89,
+  "end": 119.27
+ },
+ {
+  "word": "another",
+  "start": 119.27,
+  "end": 119.75
+ },
+ {
+  "word": "ten",
+  "start": 119.75,
+  "end": 120.1
+ },
+ {
+  "word": "to",
+  "start": 120.1,
+  "end": 120.22
+ },
+ {
+  "word": "fifteen",
+  "start": 120.22,
+  "end": 120.83
+ },
+ {
+  "word": "percent",
+  "start": 120.83,
+  "end": 121.25
+ },
+ {
+  "word": "this",
+  "start": 121.25,
+  "end": 121.47
+ },
+ {
+  "word": "quarter",
+  "start": 121.47,
+  "end": 121.97
+ },
+ {
+  "word": "There's",
+  "start": 122.2,
+  "end": 122.4
+ },
+ {
+  "word": "more",
+  "start": 122.4,
+  "end": 122.79
+ },
+ {
+  "word": "TrendForce",
+  "start": 122.97,
+  "end": 123.59
+ },
+ {
+  "word": "reports",
+  "start": 123.59,
+  "end": 124.05
+ },
+ {
+  "word": "that",
+  "start": 124.05,
+  "end": 124.18
+ },
+ {
+  "word": "the",
+  "start": 124.18,
+  "end": 124.28
+ },
+ {
+  "word": "big",
+  "start": 124.28,
+  "end": 124.58
+ },
+ {
+  "word": "Korean",
+  "start": 124.58,
+  "end": 125.02
+ },
+ {
+  "word": "makers",
+  "start": 125.02,
+  "end": 125.48
+ },
+ {
+  "word": "plan",
+  "start": 125.48,
+  "end": 125.78
+ },
+ {
+  "word": "to",
+  "start": 125.78,
+  "end": 125.9
+ },
+ {
+  "word": "cut",
+  "start": 125.9,
+  "end": 126.27
+ },
+ {
+  "word": "memory",
+  "start": 126.27,
+  "end": 126.62
+ },
+ {
+  "word": "for",
+  "start": 126.62,
+  "end": 126.77
+ },
+ {
+  "word": "P",
+  "start": 126.77,
+  "end": 127.02
+ },
+ {
+  "word": "Cs",
+  "start": 127.02,
+  "end": 127.57
+ },
+ {
+  "word": "by",
+  "start": 127.57,
+  "end": 127.73
+ },
+ {
+  "word": "more",
+  "start": 127.73,
+  "end": 127.94
+ },
+ {
+  "word": "than",
+  "start": 127.94,
+  "end": 128.09
+ },
+ {
+  "word": "twenty",
+  "start": 128.09,
+  "end": 128.59
+ },
+ {
+  "word": "percent",
+  "start": 128.59,
+  "end": 129.05
+ },
+ {
+  "word": "next",
+  "start": 129.05,
+  "end": 129.37
+ },
+ {
+  "word": "year",
+  "start": 129.37,
+  "end": 129.59
+ },
+ {
+  "word": "to",
+  "start": 129.59,
+  "end": 129.8
+ },
+ {
+  "word": "make",
+  "start": 129.8,
+  "end": 130.02
+ },
+ {
+  "word": "even",
+  "start": 130.02,
+  "end": 130.38
+ },
+ {
+  "word": "more",
+  "start": 130.38,
+  "end": 130.77
+ },
+ {
+  "word": "for",
+  "start": 130.77,
+  "end": 130.91
+ },
+ {
+  "word": "servers",
+  "start": 130.91,
+  "end": 131.57
+ },
+ {
+  "word": "That's",
+  "start": 131.75,
+  "end": 132.13
+ },
+ {
+  "word": "the",
+  "start": 132.13,
+  "end": 132.25
+ },
+ {
+  "word": "root",
+  "start": 132.25,
+  "end": 132.59
+ },
+ {
+  "word": "of",
+  "start": 132.59,
+  "end": 132.75
+ },
+ {
+  "word": "almost",
+  "start": 132.75,
+  "end": 133.38
+ },
+ {
+  "word": "everything",
+  "start": 133.38,
+  "end": 133.93
+ },
+ {
+  "word": "on",
+  "start": 133.93,
+  "end": 134.07
+ },
+ {
+  "word": "this",
+  "start": 134.07,
+  "end": 134.25
+ },
+ {
+  "word": "receipt",
+  "start": 134.25,
+  "end": 134.92
+ },
+ {
+  "word": "So",
+  "start": 134.92,
+  "end": 135.23
+ },
+ {
+  "word": "how",
+  "start": 135.23,
+  "end": 135.49
+ },
+ {
+  "word": "does",
+  "start": 135.49,
+  "end": 135.65
+ },
+ {
+  "word": "it",
+  "start": 135.65,
+  "end": 135.75
+ },
+ {
+  "word": "reach",
+  "start": 135.75,
+  "end": 136.03
+ },
+ {
+  "word": "your",
+  "start": 136.03,
+  "end": 136.15
+ },
+ {
+  "word": "wallet",
+  "start": 136.15,
+  "end": 136.82
+ },
+ {
+  "word": "Let's",
+  "start": 136.82,
+  "end": 137.07
+ },
+ {
+  "word": "look",
+  "start": 137.07,
+  "end": 137.28
+ },
+ {
+  "word": "at",
+  "start": 137.28,
+  "end": 137.38
+ },
+ {
+  "word": "three",
+  "start": 137.38,
+  "end": 137.77
+ },
+ {
+  "word": "gadgets",
+  "start": 137.77,
+  "end": 138.39
+ },
+ {
+  "word": "First",
+  "start": 138.52,
+  "end": 139.07
+ },
+ {
+  "word": "phones",
+  "start": 139.07,
+  "end": 139.7
+ },
+ {
+  "word": "Research",
+  "start": 139.89,
+  "end": 140.4
+ },
+ {
+  "word": "firm",
+  "start": 140.4,
+  "end": 140.69
+ },
+ {
+  "word": "Counterpoint",
+  "start": 140.69,
+  "end": 141.45
+ },
+ {
+  "word": "estimates",
+  "start": 141.45,
+  "end": 141.94
+ },
+ {
+  "word": "the",
+  "start": 141.94,
+  "end": 142.09
+ },
+ {
+  "word": "average",
+  "start": 142.09,
+  "end": 142.55
+ },
+ {
+  "word": "smartphone",
+  "start": 142.55,
+  "end": 143.17
+ },
+ {
+  "word": "price",
+  "start": 143.17,
+  "end": 143.51
+ },
+ {
+  "word": "will",
+  "start": 143.51,
+  "end": 143.68
+ },
+ {
+  "word": "rise",
+  "start": 143.68,
+  "end": 144.05
+ },
+ {
+  "word": "about",
+  "start": 144.05,
+  "end": 144.33
+ },
+ {
+  "word": "six",
+  "start": 144.33,
+  "end": 144.69
+ },
+ {
+  "word": "point",
+  "start": 144.69,
+  "end": 144.97
+ },
+ {
+  "word": "nine",
+  "start": 144.97,
+  "end": 145.3
+ },
+ {
+  "word": "percent",
+  "start": 145.3,
+  "end": 145.76
+ },
+ {
+  "word": "this",
+  "start": 145.76,
+  "end": 145.98
+ },
+ {
+  "word": "year",
+  "start": 145.98,
+  "end": 146.27
+ },
+ {
+  "word": "Another",
+  "start": 146.48,
+  "end": 146.79
+ },
+ {
+  "word": "firm",
+  "start": 146.79,
+  "end": 147.31
+ },
+ {
+  "word": "I",
+  "start": 147.31,
+  "end": 147.49
+ },
+ {
+  "word": "D",
+  "start": 147.49,
+  "end": 147.66
+ },
+ {
+  "word": "C",
+  "start": 147.66,
+  "end": 148.02
+ },
+ {
+  "word": "changed",
+  "start": 148.02,
+  "end": 148.55
+ },
+ {
+  "word": "its",
+  "start": 148.55,
+  "end": 148.73
+ },
+ {
+  "word": "forecast",
+  "start": 148.73,
+  "end": 149.29
+ },
+ {
+  "word": "from",
+  "start": 149.29,
+  "end": 149.48
+ },
+ {
+  "word": "slightly",
+  "start": 149.48,
+  "end": 149.97
+ },
+ {
+  "word": "cheaper",
+  "start": 149.97,
+  "end": 150.34
+ },
+ {
+  "word": "phones",
+  "start": 150.34,
+  "end": 150.77
+ },
+ {
+  "word": "to",
+  "start": 150.77,
+  "end": 150.98
+ },
+ {
+  "word": "phones",
+  "start": 150.98,
+  "end": 151.37
+ },
+ {
+  "word": "that",
+  "start": 151.37,
+  "end": 151.51
+ },
+ {
+  "word": "cost",
+  "start": 151.51,
+  "end": 151.82
+ },
+ {
+  "word": "about",
+  "start": 151.82,
+  "end": 152.1
+ },
+ {
+  "word": "two",
+  "start": 152.1,
+  "end": 152.39
+ },
+ {
+  "word": "percent",
+  "start": 152.39,
+  "end": 152.81
+ },
+ {
+  "word": "more",
+  "start": 152.81,
+  "end": 153.18
+ },
+ {
+  "word": "And",
+  "start": 153.37,
+  "end": 153.53
+ },
+ {
+  "word": "TrendForce",
+  "start": 153.53,
+  "end": 154.2
+ },
+ {
+  "word": "expects",
+  "start": 154.2,
+  "end": 154.68
+ },
+ {
+  "word": "about",
+  "start": 154.68,
+  "end": 154.96
+ },
+ {
+  "word": "ten",
+  "start": 154.96,
+  "end": 155.26
+ },
+ {
+  "word": "percent",
+  "start": 155.26,
+  "end": 155.67
+ },
+ {
+  "word": "fewer",
+  "start": 155.67,
+  "end": 156.06
+ },
+ {
+  "word": "phones",
+  "start": 156.06,
+  "end": 156.46
+ },
+ {
+  "word": "to",
+  "start": 156.46,
+  "end": 156.56
+ },
+ {
+  "word": "be",
+  "start": 156.56,
+  "end": 156.68
+ },
+ {
+  "word": "shipped",
+  "start": 156.68,
+  "end": 157.02
+ },
+ {
+  "word": "this",
+  "start": 157.02,
+  "end": 157.26
+ },
+ {
+  "word": "year",
+  "start": 157.26,
+  "end": 157.44
+ },
+ {
+  "word": "That",
+  "start": 157.71,
+  "end": 157.87
+ },
+ {
+  "word": "might",
+  "start": 157.87,
+  "end": 158.09
+ },
+ {
+  "word": "not",
+  "start": 158.09,
+  "end": 158.26
+ },
+ {
+  "word": "sound",
+  "start": 158.26,
+  "end": 158.68
+ },
+ {
+  "word": "like",
+  "start": 158.68,
+  "end": 158.88
+ },
+ {
+  "word": "much",
+  "start": 158.88,
+  "end": 159.37
+ },
+ {
+  "word": "But",
+  "start": 159.37,
+  "end": 159.52
+ },
+ {
+  "word": "the",
+  "start": 159.52,
+  "end": 159.6
+ },
+ {
+  "word": "cheapest",
+  "start": 159.6,
+  "end": 160.17
+ },
+ {
+  "word": "phones",
+  "start": 160.17,
+  "end": 160.61
+ },
+ {
+  "word": "are",
+  "start": 160.61,
+  "end": 160.67
+ },
+ {
+  "word": "hit",
+  "start": 160.67,
+  "end": 160.95
+ },
+ {
+  "word": "the",
+  "start": 160.95,
+  "end": 161.05
+ },
+ {
+  "word": "hardest",
+  "start": 161.05,
+  "end": 161.9
+ },
+ {
+  "word": "For",
+  "start": 161.9,
+  "end": 162.03
+ },
+ {
+  "word": "phones",
+  "start": 162.03,
+  "end": 162.47
+ },
+ {
+  "word": "under",
+  "start": 162.47,
+  "end": 162.69
+ },
+ {
+  "word": "two",
+  "start": 162.69,
+  "end": 163.01
+ },
+ {
+  "word": "hundred",
+  "start": 163.01,
+  "end": 163.39
+ },
+ {
+  "word": "dollars",
+  "start": 163.39,
+  "end": 163.86
+ },
+ {
+  "word": "Counterpoint",
+  "start": 163.86,
+  "end": 164.64
+ },
+ {
+  "word": "says",
+  "start": 164.64,
+  "end": 164.94
+ },
+ {
+  "word": "the",
+  "start": 164.94,
+  "end": 165.03
+ },
+ {
+  "word": "cost",
+  "start": 165.03,
+  "end": 165.39
+ },
+ {
+  "word": "to",
+  "start": 165.39,
+  "end": 165.48
+ },
+ {
+  "word": "build",
+  "start": 165.48,
+  "end": 165.78
+ },
+ {
+  "word": "them",
+  "start": 165.78,
+  "end": 165.97
+ },
+ {
+  "word": "could",
+  "start": 165.97,
+  "end": 166.22
+ },
+ {
+  "word": "jump",
+  "start": 166.22,
+  "end": 166.63
+ },
+ {
+  "word": "by",
+  "start": 166.63,
+  "end": 166.85
+ },
+ {
+  "word": "up",
+  "start": 166.85,
+  "end": 166.95
+ },
+ {
+  "word": "to",
+  "start": 166.95,
+  "end": 167.08
+ },
+ {
+  "word": "thirty",
+  "start": 167.08,
+  "end": 167.64
+ },
+ {
+  "word": "percent",
+  "start": 167.64,
+  "end": 168.38
+ },
+ {
+  "word": "Why",
+  "start": 168.38,
+  "end": 168.74
+ },
+ {
+  "word": "Because",
+  "start": 168.91,
+  "end": 169.2
+ },
+ {
+  "word": "in",
+  "start": 169.2,
+  "end": 169.29
+ },
+ {
+  "word": "a",
+  "start": 169.29,
+  "end": 169.35
+ },
+ {
+  "word": "cheap",
+  "start": 169.35,
+  "end": 169.7
+ },
+ {
+  "word": "phone",
+  "start": 169.7,
+  "end": 170.24
+ },
+ {
+  "word": "memory",
+  "start": 170.24,
+  "end": 170.84
+ },
+ {
+  "word": "is",
+  "start": 170.84,
+  "end": 170.98
+ },
+ {
+  "word": "a",
+  "start": 170.98,
+  "end": 171.02
+ },
+ {
+  "word": "bigger",
+  "start": 171.02,
+  "end": 171.38
+ },
+ {
+  "word": "slice",
+  "start": 171.38,
+  "end": 171.8
+ },
+ {
+  "word": "of",
+  "start": 171.8,
+  "end": 171.88
+ },
+ {
+  "word": "the",
+  "start": 171.88,
+  "end": 171.98
+ },
+ {
+  "word": "total",
+  "start": 171.98,
+  "end": 172.39
+ },
+ {
+  "word": "cost",
+  "start": 172.39,
+  "end": 172.87
+ },
+ {
+  "word": "When",
+  "start": 173.04,
+  "end": 173.19
+ },
+ {
+  "word": "memory",
+  "start": 173.19,
+  "end": 173.56
+ },
+ {
+  "word": "doubles",
+  "start": 173.56,
+  "end": 174.23
+ },
+ {
+  "word": "there's",
+  "start": 174.23,
+  "end": 174.44
+ },
+ {
+  "word": "no",
+  "start": 174.44,
+  "end": 174.74
+ },
+ {
+  "word": "room",
+  "start": 174.74,
+  "end": 175.02
+ },
+ {
+  "word": "left",
+  "start": 175.02,
+  "end": 175.26
+ },
+ {
+  "word": "to",
+  "start": 175.26,
+  "end": 175.38
+ },
+ {
+  "word": "hide",
+  "start": 175.38,
+  "end": 175.71
+ },
+ {
+  "word": "it",
+  "start": 175.71,
+  "end": 176.02
+ },
+ {
+  "word": "And",
+  "start": 176.02,
+  "end": 176.15
+ },
+ {
+  "word": "at",
+  "start": 176.15,
+  "end": 176.24
+ },
+ {
+  "word": "the",
+  "start": 176.24,
+  "end": 176.32
+ },
+ {
+  "word": "top",
+  "start": 176.32,
+  "end": 176.61
+ },
+ {
+  "word": "end",
+  "start": 176.61,
+  "end": 177.07
+ },
+ {
+  "word": "TrendForce",
+  "start": 177.07,
+  "end": 177.63
+ },
+ {
+  "word": "estimates",
+  "start": 177.63,
+  "end": 178.19
+ },
+ {
+  "word": "the",
+  "start": 178.19,
+  "end": 178.3
+ },
+ {
+  "word": "new",
+  "start": 178.3,
+  "end": 178.62
+ },
+ {
+  "word": "iPhone",
+  "start": 178.62,
+  "end": 179.15
+ },
+ {
+  "word": "eighteen",
+  "start": 179.15,
+  "end": 179.58
+ },
+ {
+  "word": "Pro",
+  "start": 179.58,
+  "end": 179.97
+ },
+ {
+  "word": "costs",
+  "start": 179.97,
+  "end": 180.55
+ },
+ {
+  "word": "about",
+  "start": 180.55,
+  "end": 180.84
+ },
+ {
+  "word": "thirty-eight",
+  "start": 180.84,
+  "end": 181.51
+ },
+ {
+  "word": "percent",
+  "start": 181.51,
+  "end": 181.88
+ },
+ {
+  "word": "more",
+  "start": 181.88,
+  "end": 182.22
+ },
+ {
+  "word": "to",
+  "start": 182.22,
+  "end": 182.37
+ },
+ {
+  "word": "build",
+  "start": 182.37,
+  "end": 182.7
+ },
+ {
+  "word": "than",
+  "start": 182.7,
+  "end": 182.88
+ },
+ {
+  "word": "last",
+  "start": 182.88,
+  "end": 183.26
+ },
+ {
+  "word": "year's",
+  "start": 183.26,
+  "end": 183.49
+ },
+ {
+  "word": "model",
+  "start": 183.49,
+  "end": 183.84
+ },
+ {
+  "word": "Its",
+  "start": 184.01,
+  "end": 184.18
+ },
+ {
+  "word": "memory",
+  "start": 184.18,
+  "end": 184.59
+ },
+ {
+  "word": "alone",
+  "start": 184.59,
+  "end": 185.1
+ },
+ {
+  "word": "costs",
+  "start": 185.1,
+  "end": 185.46
+ },
+ {
+  "word": "roughly",
+  "start": 185.46,
+  "end": 185.83
+ },
+ {
+  "word": "four",
+  "start": 185.83,
+  "end": 186.27
+ },
+ {
+  "word": "times",
+  "start": 186.27,
+  "end": 186.78
+ },
+ {
+  "word": "what",
+  "start": 186.78,
+  "end": 186.93
+ },
+ {
+  "word": "it",
+  "start": 186.93,
+  "end": 187.02
+ },
+ {
+  "word": "did",
+  "start": 187.02,
+  "end": 187.19
+ },
+ {
+  "word": "a",
+  "start": 187.19,
+  "end": 187.28
+ },
+ {
+  "word": "year",
+  "start": 187.28,
+  "end": 187.61
+ },
+ {
+  "word": "earlier",
+  "start": 187.61,
+  "end": 187.97
+ },
+ {
+  "word": "Will",
+  "start": 188.16,
+  "end": 188.28
+ },
+ {
+  "word": "that",
+  "start": 188.28,
+  "end": 188.46
+ },
+ {
+  "word": "land",
+  "start": 188.46,
+  "end": 188.72
+ },
+ {
+  "word": "on",
+  "start": 188.72,
+  "end": 188.81
+ },
+ {
+  "word": "the",
+  "start": 188.81,
+  "end": 188.89
+ },
+ {
+  "word": "price",
+  "start": 188.89,
+  "end": 189.24
+ },
+ {
+  "word": "tag",
+  "start": 189.24,
+  "end": 189.53
+ },
+ {
+  "word": "Forecasts",
+  "start": 189.7,
+  "end": 190.37
+ },
+ {
+  "word": "range",
+  "start": 190.37,
+  "end": 190.72
+ },
+ {
+  "word": "from",
+  "start": 190.72,
+  "end": 190.89
+ },
+ {
+  "word": "about",
+  "start": 190.89,
+  "end": 191.18
+ },
+ {
+  "word": "fifty",
+  "start": 191.18,
+  "end": 191.64
+ },
+ {
+  "word": "dollars",
+  "start": 191.64,
+  "end": 191.98
+ },
+ {
+  "word": "more",
+  "start": 191.98,
+  "end": 192.43
+ },
+ {
+  "word": "to",
+  "start": 192.43,
+  "end": 192.58
+ },
+ {
+  "word": "three",
+  "start": 192.58,
+  "end": 192.98
+ },
+ {
+  "word": "hundred",
+  "start": 192.98,
+  "end": 193.46
+ },
+ {
+  "word": "dollars",
+  "start": 193.46,
+  "end": 193.81
+ },
+ {
+  "word": "more",
+  "start": 193.81,
+  "end": 194.06
+ },
+ {
+  "word": "Reports",
+  "start": 194.24,
+  "end": 194.72
+ },
+ {
+  "word": "say",
+  "start": 194.72,
+  "end": 194.93
+ },
+ {
+  "word": "Apple",
+  "start": 194.93,
+  "end": 195.4
+ },
+ {
+  "word": "is",
+  "start": 195.4,
+  "end": 195.57
+ },
+ {
+  "word": "absorbing",
+  "start": 195.57,
+  "end": 196.2
+ },
+ {
+  "word": "part",
+  "start": 196.2,
+  "end": 196.52
+ },
+ {
+  "word": "of",
+  "start": 196.52,
+  "end": 196.6
+ },
+ {
+  "word": "the",
+  "start": 196.6,
+  "end": 196.67
+ },
+ {
+  "word": "cost",
+  "start": 196.67,
+  "end": 197.32
+ },
+ {
+  "word": "Some",
+  "start": 197.32,
+  "end": 197.65
+ },
+ {
+  "word": "brands",
+  "start": 197.65,
+  "end": 198.1
+ },
+ {
+  "word": "are",
+  "start": 198.1,
+  "end": 198.13
+ },
+ {
+  "word": "swallowing",
+  "start": 198.13,
+  "end": 198.72
+ },
+ {
+  "word": "part",
+  "start": 198.72,
+  "end": 199.01
+ },
+ {
+  "word": "of",
+  "start": 199.01,
+  "end": 199.09
+ },
+ {
+  "word": "that",
+  "start": 199.09,
+  "end": 199.26
+ },
+ {
+  "word": "cost",
+  "start": 199.26,
+  "end": 199.71
+ },
+ {
+  "word": "Others",
+  "start": 199.85,
+  "end": 200.27
+ },
+ {
+  "word": "aren't",
+  "start": 200.27,
+  "end": 200.88
+ },
+ {
+  "word": "Nothing's",
+  "start": 200.88,
+  "end": 201.36
+ },
+ {
+  "word": "boss",
+  "start": 201.36,
+  "end": 201.77
+ },
+ {
+  "word": "already",
+  "start": 201.77,
+  "end": 202.33
+ },
+ {
+  "word": "said",
+  "start": 202.33,
+  "end": 202.57
+ },
+ {
+  "word": "its",
+  "start": 202.57,
+  "end": 202.74
+ },
+ {
+  "word": "phones",
+  "start": 202.74,
+  "end": 203.08
+ },
+ {
+  "word": "will",
+  "start": 203.08,
+  "end": 203.2
+ },
+ {
+  "word": "cost",
+  "start": 203.2,
+  "end": 203.52
+ },
+ {
+  "word": "more",
+  "start": 203.52,
+  "end": 203.82
+ },
+ {
+  "word": "this",
+  "start": 203.82,
+  "end": 204.05
+ },
+ {
+  "word": "year",
+  "start": 204.05,
+  "end": 204.24
+ },
+ {
+  "word": "Next",
+  "start": 204.51,
+  "end": 205.08
+ },
+ {
+  "word": "laptops",
+  "start": 205.08,
+  "end": 205.81
+ },
+ {
+  "word": "Late",
+  "start": 205.96,
+  "end": 206.18
+ },
+ {
+  "word": "last",
+  "start": 206.18,
+  "end": 206.53
+ },
+ {
+  "word": "year",
+  "start": 206.53,
+  "end": 206.83
+ },
+ {
+  "word": "Dell",
+  "start": 206.99,
+  "end": 207.57
+ },
+ {
+  "word": "Lenovo",
+  "start": 207.57,
+  "end": 208.28
+ },
+ {
+  "word": "H",
+  "start": 208.39,
+  "end": 208.66
+ },
+ {
+  "word": "P",
+  "start": 208.66,
+  "end": 208.97
+ },
+ {
+  "word": "and",
+  "start": 208.97,
+  "end": 209.2
+ },
+ {
+  "word": "Asus",
+  "start": 209.2,
+  "end": 209.76
+ },
+ {
+  "word": "warned",
+  "start": 209.76,
+  "end": 210.17
+ },
+ {
+  "word": "customers",
+  "start": 210.17,
+  "end": 210.74
+ },
+ {
+  "word": "about",
+  "start": 210.74,
+  "end": 210.97
+ },
+ {
+  "word": "price",
+  "start": 210.97,
+  "end": 211.38
+ },
+ {
+  "word": "increases",
+  "start": 211.38,
+  "end": 212.0
+ },
+ {
+  "word": "of",
+  "start": 212.0,
+  "end": 212.1
+ },
+ {
+  "word": "fifteen",
+  "start": 212.1,
+  "end": 212.74
+ },
+ {
+  "word": "to",
+  "start": 212.74,
+  "end": 212.87
+ },
+ {
+  "word": "twenty",
+  "start": 212.87,
+  "end": 213.33
+ },
+ {
+  "word": "percent",
+  "start": 213.33,
+  "end": 213.94
+ },
+ {
+  "word": "H",
+  "start": 214.07,
+  "end": 214.33
+ },
+ {
+  "word": "P's",
+  "start": 214.33,
+  "end": 214.64
+ },
+ {
+  "word": "chief",
+  "start": 214.64,
+  "end": 214.9
+ },
+ {
+  "word": "executive",
+  "start": 214.9,
+  "end": 215.58
+ },
+ {
+  "word": "said",
+  "start": 215.58,
+  "end": 215.84
+ },
+ {
+  "word": "memory",
+  "start": 215.84,
+  "end": 216.35
+ },
+ {
+  "word": "now",
+  "start": 216.35,
+  "end": 216.59
+ },
+ {
+  "word": "makes",
+  "start": 216.59,
+  "end": 216.92
+ },
+ {
+  "word": "up",
+  "start": 216.92,
+  "end": 217.07
+ },
+ {
+  "word": "fifteen",
+  "start": 217.07,
+  "end": 217.71
+ },
+ {
+  "word": "to",
+  "start": 217.71,
+  "end": 217.83
+ },
+ {
+  "word": "eighteen",
+  "start": 217.97,
+  "end": 218.43
+ },
+ {
+  "word": "percent",
+  "start": 218.43,
+  "end": 218.95
+ },
+ {
+  "word": "of",
+  "start": 218.95,
+  "end": 219.03
+ },
+ {
+  "word": "the",
+  "start": 219.03,
+  "end": 219.12
+ },
+ {
+  "word": "cost",
+  "start": 219.12,
+  "end": 219.53
+ },
+ {
+  "word": "of",
+  "start": 219.53,
+  "end": 219.61
+ },
+ {
+  "word": "a",
+  "start": 219.61,
+  "end": 219.67
+ },
+ {
+  "word": "typical",
+  "start": 219.67,
+  "end": 220.12
+ },
+ {
+  "word": "P",
+  "start": 220.12,
+  "end": 220.34
+ },
+ {
+  "word": "C",
+  "start": 220.34,
+  "end": 220.72
+ },
+ {
+  "word": "That's",
+  "start": 220.88,
+  "end": 221.11
+ },
+ {
+  "word": "roughly",
+  "start": 221.11,
+  "end": 221.51
+ },
+ {
+  "word": "double",
+  "start": 221.51,
+  "end": 222.06
+ },
+ {
+  "word": "what",
+  "start": 222.06,
+  "end": 222.22
+ },
+ {
+  "word": "it",
+  "start": 222.22,
+  "end": 222.31
+ },
+ {
+  "word": "was",
+  "start": 222.31,
+  "end": 222.55
+ },
+ {
+  "word": "a",
+  "start": 222.55,
+  "end": 222.6
+ },
+ {
+  "word": "year",
+  "start": 222.6,
+  "end": 222.84
+ },
+ {
+  "word": "before",
+  "start": 222.84,
+  "end": 223.32
+ },
+ {
+  "word": "Research",
+  "start": 223.53,
+  "end": 224.03
+ },
+ {
+  "word": "firm",
+  "start": 224.03,
+  "end": 224.32
+ },
+ {
+  "word": "I",
+  "start": 224.32,
+  "end": 224.54
+ },
+ {
+  "word": "D",
+  "start": 224.54,
+  "end": 224.73
+ },
+ {
+  "word": "C",
+  "start": 224.73,
+  "end": 225.17
+ },
+ {
+  "word": "expects",
+  "start": 225.17,
+  "end": 225.67
+ },
+ {
+  "word": "the",
+  "start": 225.67,
+  "end": 225.81
+ },
+ {
+  "word": "average",
+  "start": 225.81,
+  "end": 226.26
+ },
+ {
+  "word": "P",
+  "start": 226.26,
+  "end": 226.47
+ },
+ {
+  "word": "C",
+  "start": 226.47,
+  "end": 226.77
+ },
+ {
+  "word": "to",
+  "start": 226.77,
+  "end": 226.88
+ },
+ {
+  "word": "cost",
+  "start": 226.88,
+  "end": 227.21
+ },
+ {
+  "word": "six",
+  "start": 227.21,
+  "end": 227.61
+ },
+ {
+  "word": "to",
+  "start": 227.61,
+  "end": 227.72
+ },
+ {
+  "word": "eight",
+  "start": 227.85,
+  "end": 228.04
+ },
+ {
+  "word": "percent",
+  "start": 228.04,
+  "end": 228.44
+ },
+ {
+  "word": "more",
+  "start": 228.44,
+  "end": 228.86
+ },
+ {
+  "word": "in",
+  "start": 228.86,
+  "end": 228.97
+ },
+ {
+  "word": "twenty",
+  "start": 228.97,
+  "end": 229.31
+ },
+ {
+  "word": "twenty-six",
+  "start": 229.31,
+  "end": 230.09
+ },
+ {
+  "word": "And",
+  "start": 230.25,
+  "end": 230.37
+ },
+ {
+  "word": "that's",
+  "start": 230.37,
+  "end": 230.6
+ },
+ {
+  "word": "the",
+  "start": 230.6,
+  "end": 230.76
+ },
+ {
+  "word": "average",
+  "start": 230.76,
+  "end": 231.39
+ },
+ {
+  "word": "Some",
+  "start": 231.55,
+  "end": 231.8
+ },
+ {
+  "word": "analysts",
+  "start": 231.8,
+  "end": 232.37
+ },
+ {
+  "word": "say",
+  "start": 232.37,
+  "end": 232.56
+ },
+ {
+  "word": "certain",
+  "start": 232.56,
+  "end": 233.02
+ },
+ {
+  "word": "laptops",
+  "start": 233.02,
+  "end": 233.58
+ },
+ {
+  "word": "from",
+  "start": 233.58,
+  "end": 233.77
+ },
+ {
+  "word": "big",
+  "start": 233.77,
+  "end": 234.02
+ },
+ {
+  "word": "brands",
+  "start": 234.02,
+  "end": 234.41
+ },
+ {
+  "word": "have",
+  "start": 234.57,
+  "end": 234.69
+ },
+ {
+  "word": "gone",
+  "start": 234.69,
+  "end": 234.9
+ },
+ {
+  "word": "up",
+  "start": 234.9,
+  "end": 235.04
+ },
+ {
+  "word": "by",
+  "start": 235.04,
+  "end": 235.2
+ },
+ {
+  "word": "fifteen",
+  "start": 235.2,
+  "end": 235.81
+ },
+ {
+  "word": "to",
+  "start": 235.81,
+  "end": 235.95
+ },
+ {
+  "word": "thirty",
+  "start": 235.95,
+  "end": 236.47
+ },
+ {
+  "word": "percent",
+  "start": 236.47,
+  "end": 236.9
+ },
+ {
+  "word": "this",
+  "start": 236.9,
+  "end": 237.18
+ },
+ {
+  "word": "year",
+  "start": 237.18,
+  "end": 237.42
+ },
+ {
+  "word": "Some",
+  "start": 237.62,
+  "end": 237.91
+ },
+ {
+  "word": "P",
+  "start": 237.91,
+  "end": 238.1
+ },
+ {
+  "word": "C",
+  "start": 238.1,
+  "end": 238.31
+ },
+ {
+  "word": "makers",
+  "start": 238.31,
+  "end": 238.74
+ },
+ {
+  "word": "have",
+  "start": 238.74,
+  "end": 238.86
+ },
+ {
+  "word": "even",
+  "start": 238.86,
+  "end": 239.22
+ },
+ {
+  "word": "started",
+  "start": 239.22,
+  "end": 239.67
+ },
+ {
+  "word": "selling",
+  "start": 239.67,
+  "end": 240.03
+ },
+ {
+  "word": "desktop",
+  "start": 240.03,
+  "end": 240.58
+ },
+ {
+  "word": "computers",
+  "start": 240.58,
+  "end": 241.18
+ },
+ {
+  "word": "without",
+  "start": 241.18,
+  "end": 241.68
+ },
+ {
+  "word": "any",
+  "start": 241.68,
+  "end": 242.0
+ },
+ {
+  "word": "memory",
+  "start": 242.0,
+  "end": 242.42
+ },
+ {
+  "word": "inside",
+  "start": 242.42,
+  "end": 242.97
+ },
+ {
+  "word": "You",
+  "start": 243.09,
+  "end": 243.26
+ },
+ {
+  "word": "buy",
+  "start": 243.26,
+  "end": 243.45
+ },
+ {
+  "word": "the",
+  "start": 243.45,
+  "end": 243.55
+ },
+ {
+  "word": "memory",
+  "start": 243.55,
+  "end": 243.91
+ },
+ {
+  "word": "yourself",
+  "start": 243.91,
+  "end": 244.56
+ },
+ {
+  "word": "Now",
+  "start": 244.73,
+  "end": 245.15
+ },
+ {
+  "word": "the",
+  "start": 245.33,
+  "end": 245.43
+ },
+ {
+  "word": "one",
+  "start": 245.43,
+  "end": 245.76
+ },
+ {
+  "word": "that",
+  "start": 245.76,
+  "end": 245.9
+ },
+ {
+  "word": "hurts",
+  "start": 245.9,
+  "end": 246.26
+ },
+ {
+  "word": "gamers",
+  "start": 246.26,
+  "end": 246.91
+ },
+ {
+  "word": "Game",
+  "start": 247.09,
+  "end": 247.36
+ },
+ {
+  "word": "consoles",
+  "start": 247.36,
+  "end": 247.96
+ },
+ {
+  "word": "usually",
+  "start": 247.96,
+  "end": 248.42
+ },
+ {
+  "word": "get",
+  "start": 248.42,
+  "end": 248.64
+ },
+ {
+  "word": "cheaper",
+  "start": 248.64,
+  "end": 249.08
+ },
+ {
+  "word": "with",
+  "start": 249.08,
+  "end": 249.28
+ },
+ {
+  "word": "age",
+  "start": 249.28,
+  "end": 249.69
+ },
+ {
+  "word": "Not",
+  "start": 249.84,
+  "end": 250.15
+ },
+ {
+  "word": "this",
+  "start": 250.15,
+  "end": 250.42
+ },
+ {
+  "word": "time",
+  "start": 250.42,
+  "end": 250.75
+ },
+ {
+  "word": "In",
+  "start": 250.93,
+  "end": 251.05
+ },
+ {
+  "word": "twenty",
+  "start": 251.05,
+  "end": 251.39
+ },
+ {
+  "word": "twenty-six",
+  "start": 251.39,
+  "end": 252.21
+ },
+ {
+  "word": "Sony",
+  "start": 252.21,
+  "end": 252.73
+ },
+ {
+  "word": "raised",
+  "start": 252.73,
+  "end": 253.15
+ },
+ {
+  "word": "PlayStation",
+  "start": 253.15,
+  "end": 253.82
+ },
+ {
+  "word": "five",
+  "start": 253.82,
+  "end": 254.18
+ },
+ {
+  "word": "prices",
+  "start": 254.18,
+  "end": 254.77
+ },
+ {
+  "word": "Nintendo",
+  "start": 254.9,
+  "end": 255.57
+ },
+ {
+  "word": "raised",
+  "start": 255.57,
+  "end": 255.85
+ },
+ {
+  "word": "the",
+  "start": 255.85,
+  "end": 255.93
+ },
+ {
+  "word": "price",
+  "start": 255.93,
+  "end": 256.27
+ },
+ {
+  "word": "of",
+  "start": 256.27,
+  "end": 256.35
+ },
+ {
+  "word": "the",
+  "start": 256.35,
+  "end": 256.45
+ },
+ {
+  "word": "Switch",
+  "start": 256.45,
+  "end": 256.91
+ },
+ {
+  "word": "two",
+  "start": 256.91,
+  "end": 257.26
+ },
+ {
+  "word": "in",
+  "start": 257.26,
+  "end": 257.34
+ },
+ {
+  "word": "America",
+  "start": 257.34,
+  "end": 257.9
+ },
+ {
+  "word": "And",
+  "start": 258.07,
+  "end": 258.21
+ },
+ {
+  "word": "Microsoft",
+  "start": 258.21,
+  "end": 258.88
+ },
+ {
+  "word": "raised",
+  "start": 258.88,
+  "end": 259.21
+ },
+ {
+  "word": "Xbox",
+  "start": 259.21,
+  "end": 259.75
+ },
+ {
+  "word": "prices",
+  "start": 259.75,
+  "end": 260.26
+ },
+ {
+  "word": "again",
+  "start": 260.26,
+  "end": 260.79
+ },
+ {
+  "word": "in",
+  "start": 260.79,
+  "end": 260.99
+ },
+ {
+  "word": "August",
+  "start": 260.99,
+  "end": 261.68
+ },
+ {
+  "word": "by",
+  "start": 261.68,
+  "end": 261.88
+ },
+ {
+  "word": "up",
+  "start": 261.88,
+  "end": 261.98
+ },
+ {
+  "word": "to",
+  "start": 261.98,
+  "end": 262.1
+ },
+ {
+  "word": "one",
+  "start": 262.1,
+  "end": 262.44
+ },
+ {
+  "word": "hundred",
+  "start": 262.44,
+  "end": 262.83
+ },
+ {
+  "word": "fifty",
+  "start": 262.83,
+  "end": 263.32
+ },
+ {
+  "word": "dollars",
+  "start": 263.32,
+  "end": 263.83
+ },
+ {
+  "word": "The",
+  "start": 263.97,
+  "end": 264.06
+ },
+ {
+  "word": "cheapest",
+  "start": 264.06,
+  "end": 264.58
+ },
+ {
+  "word": "PlayStation",
+  "start": 264.58,
+  "end": 265.22
+ },
+ {
+  "word": "five",
+  "start": 265.22,
+  "end": 265.76
+ },
+ {
+  "word": "the",
+  "start": 265.76,
+  "end": 265.9
+ },
+ {
+  "word": "digital",
+  "start": 265.9,
+  "end": 266.38
+ },
+ {
+  "word": "edition",
+  "start": 266.38,
+  "end": 266.82
+ },
+ {
+  "word": "now",
+  "start": 266.99,
+  "end": 267.22
+ },
+ {
+  "word": "reportedly",
+  "start": 267.22,
+  "end": 267.85
+ },
+ {
+  "word": "starts",
+  "start": 267.85,
+  "end": 268.29
+ },
+ {
+  "word": "at",
+  "start": 268.29,
+  "end": 268.46
+ },
+ {
+  "word": "five",
+  "start": 268.46,
+  "end": 268.9
+ },
+ {
+  "word": "hundred",
+  "start": 268.9,
+  "end": 269.28
+ },
+ {
+  "word": "ninety-nine",
+  "start": 269.28,
+  "end": 269.98
+ },
+ {
+  "word": "dollars",
+  "start": 269.98,
+  "end": 270.42
+ },
+ {
+  "word": "And",
+  "start": 270.56,
+  "end": 270.68
+ },
+ {
+  "word": "the",
+  "start": 270.68,
+  "end": 270.8
+ },
+ {
+  "word": "average",
+  "start": 270.8,
+  "end": 271.22
+ },
+ {
+  "word": "price",
+  "start": 271.22,
+  "end": 271.53
+ },
+ {
+  "word": "people",
+  "start": 271.53,
+  "end": 271.86
+ },
+ {
+  "word": "paid",
+  "start": 271.86,
+  "end": 272.12
+ },
+ {
+  "word": "for",
+  "start": 272.12,
+  "end": 272.27
+ },
+ {
+  "word": "an",
+  "start": 272.27,
+  "end": 272.34
+ },
+ {
+  "word": "Xbox",
+  "start": 272.34,
+  "end": 272.94
+ },
+ {
+  "word": "this",
+  "start": 272.94,
+  "end": 273.18
+ },
+ {
+  "word": "year",
+  "start": 273.18,
+  "end": 273.39
+ },
+ {
+  "word": "was",
+  "start": 273.54,
+  "end": 273.77
+ },
+ {
+  "word": "five",
+  "start": 273.77,
+  "end": 274.12
+ },
+ {
+  "word": "hundred",
+  "start": 274.12,
+  "end": 274.47
+ },
+ {
+  "word": "twenty-nine",
+  "start": 274.47,
+  "end": 275.18
+ },
+ {
+  "word": "dollars",
+  "start": 275.18,
+  "end": 275.62
+ },
+ {
+  "word": "That's",
+  "start": 275.74,
+  "end": 275.98
+ },
+ {
+  "word": "twenty-six",
+  "start": 275.98,
+  "end": 276.75
+ },
+ {
+  "word": "percent",
+  "start": 276.75,
+  "end": 277.15
+ },
+ {
+  "word": "more",
+  "start": 277.15,
+  "end": 277.57
+ },
+ {
+  "word": "than",
+  "start": 277.57,
+  "end": 277.72
+ },
+ {
+  "word": "a",
+  "start": 277.72,
+  "end": 277.77
+ },
+ {
+  "word": "year",
+  "start": 277.77,
+  "end": 278.08
+ },
+ {
+  "word": "ago",
+  "start": 278.08,
+  "end": 278.4
+ },
+ {
+  "word": "Nintendo",
+  "start": 278.57,
+  "end": 279.12
+ },
+ {
+  "word": "says",
+  "start": 279.12,
+  "end": 279.53
+ },
+ {
+  "word": "extra",
+  "start": 279.53,
+  "end": 279.9
+ },
+ {
+  "word": "costs",
+  "start": 279.9,
+  "end": 280.34
+ },
+ {
+  "word": "from",
+  "start": 280.34,
+  "end": 280.56
+ },
+ {
+  "word": "memory",
+  "start": 280.56,
+  "end": 281.04
+ },
+ {
+  "word": "and",
+  "start": 281.04,
+  "end": 281.2
+ },
+ {
+  "word": "tariffs",
+  "start": 281.2,
+  "end": 281.7
+ },
+ {
+  "word": "could",
+  "start": 281.7,
+  "end": 282.07
+ },
+ {
+  "word": "add",
+  "start": 282.07,
+  "end": 282.23
+ },
+ {
+  "word": "up",
+  "start": 282.23,
+  "end": 282.41
+ },
+ {
+  "word": "to",
+  "start": 282.41,
+  "end": 282.61
+ },
+ {
+  "word": "around",
+  "start": 282.61,
+  "end": 282.95
+ },
+ {
+  "word": "one",
+  "start": 282.95,
+  "end": 283.21
+ },
+ {
+  "word": "hundred",
+  "start": 283.21,
+  "end": 283.65
+ },
+ {
+  "word": "billion",
+  "start": 283.65,
+  "end": 284.17
+ },
+ {
+  "word": "yen",
+  "start": 284.17,
+  "end": 284.53
+ },
+ {
+  "word": "in",
+  "start": 284.53,
+  "end": 284.64
+ },
+ {
+  "word": "a",
+  "start": 284.64,
+  "end": 284.72
+ },
+ {
+  "word": "year",
+  "start": 284.72,
+  "end": 285.11
+ },
+ {
+  "word": "Sony",
+  "start": 285.32,
+  "end": 285.75
+ },
+ {
+  "word": "says",
+  "start": 285.75,
+  "end": 286.03
+ },
+ {
+  "word": "higher",
+  "start": 286.03,
+  "end": 286.37
+ },
+ {
+  "word": "memory",
+  "start": 286.37,
+  "end": 286.77
+ },
+ {
+  "word": "prices",
+  "start": 286.77,
+  "end": 287.3
+ },
+ {
+  "word": "will",
+  "start": 287.3,
+  "end": 287.44
+ },
+ {
+  "word": "cost",
+  "start": 287.44,
+  "end": 287.75
+ },
+ {
+  "word": "it",
+  "start": 287.75,
+  "end": 287.84
+ },
+ {
+  "word": "about",
+  "start": 287.84,
+  "end": 288.16
+ },
+ {
+  "word": "thirty",
+  "start": 288.16,
+  "end": 288.66
+ },
+ {
+  "word": "billion",
+  "start": 288.66,
+  "end": 289.07
+ },
+ {
+  "word": "yen",
+  "start": 289.07,
+  "end": 289.32
+ },
+ {
+  "word": "this",
+  "start": 289.32,
+  "end": 289.51
+ },
+ {
+  "word": "financial",
+  "start": 289.51,
+  "end": 290.04
+ },
+ {
+  "word": "year",
+  "start": 290.04,
+  "end": 290.31
+ },
+ {
+  "word": "That's",
+  "start": 290.48,
+  "end": 290.74
+ },
+ {
+  "word": "around",
+  "start": 290.74,
+  "end": 291.04
+ },
+ {
+  "word": "one",
+  "start": 291.04,
+  "end": 291.3
+ },
+ {
+  "word": "hundred",
+  "start": 291.3,
+  "end": 291.7
+ },
+ {
+  "word": "ninety",
+  "start": 291.7,
+  "end": 292.16
+ },
+ {
+  "word": "million",
+  "start": 292.16,
+  "end": 292.67
+ },
+ {
+  "word": "dollars",
+  "start": 292.67,
+  "end": 293.17
+ },
+ {
+  "word": "The",
+  "start": 293.29,
+  "end": 293.39
+ },
+ {
+  "word": "result",
+  "start": 293.39,
+  "end": 293.88
+ },
+ {
+  "word": "According",
+  "start": 294.02,
+  "end": 294.44
+ },
+ {
+  "word": "to",
+  "start": 294.44,
+  "end": 294.57
+ },
+ {
+  "word": "market",
+  "start": 294.57,
+  "end": 294.96
+ },
+ {
+  "word": "tracker",
+  "start": 294.96,
+  "end": 295.29
+ },
+ {
+  "word": "Circana",
+  "start": 295.29,
+  "end": 295.99
+ },
+ {
+  "word": "video",
+  "start": 296.19,
+  "end": 296.57
+ },
+ {
+  "word": "game",
+  "start": 296.57,
+  "end": 296.83
+ },
+ {
+  "word": "hardware",
+  "start": 296.83,
+  "end": 297.3
+ },
+ {
+  "word": "sales",
+  "start": 297.3,
+  "end": 297.74
+ },
+ {
+  "word": "in",
+  "start": 297.74,
+  "end": 297.81
+ },
+ {
+  "word": "the",
+  "start": 297.81,
+  "end": 297.91
+ },
+ {
+  "word": "United",
+  "start": 297.91,
+  "end": 298.36
+ },
+ {
+  "word": "States",
+  "start": 298.36,
+  "end": 298.84
+ },
+ {
+  "word": "fell",
+  "start": 299.02,
+  "end": 299.36
+ },
+ {
+  "word": "to",
+  "start": 299.36,
+  "end": 299.48
+ },
+ {
+  "word": "their",
+  "start": 299.48,
+  "end": 299.64
+ },
+ {
+  "word": "lowest",
+  "start": 299.64,
+  "end": 300.16
+ },
+ {
+  "word": "level",
+  "start": 300.16,
+  "end": 300.52
+ },
+ {
+  "word": "in",
+  "start": 300.52,
+  "end": 300.7
+ },
+ {
+  "word": "thirteen",
+  "start": 300.7,
+  "end": 301.42
+ },
+ {
+  "word": "years",
+  "start": 301.42,
+  "end": 301.96
+ },
+ {
+  "word": "But",
+  "start": 302.12,
+  "end": 302.23
+ },
+ {
+  "word": "wait",
+  "start": 302.23,
+  "end": 302.85
+ },
+ {
+  "word": "If",
+  "start": 302.85,
+  "end": 303.05
+ },
+ {
+  "word": "A",
+  "start": 303.05,
+  "end": 303.13
+ },
+ {
+  "word": "I",
+  "start": 303.13,
+  "end": 303.59
+ },
+ {
+  "word": "is",
+  "start": 303.59,
+  "end": 303.82
+ },
+ {
+  "word": "line",
+  "start": 303.82,
+  "end": 304.1
+ },
+ {
+  "word": "one",
+  "start": 304.1,
+  "end": 304.45
+ },
+ {
+  "word": "on",
+  "start": 304.45,
+  "end": 304.58
+ },
+ {
+  "word": "the",
+  "start": 304.58,
+  "end": 304.67
+ },
+ {
+  "word": "receipt",
+  "start": 304.67,
+  "end": 305.32
+ },
+ {
+  "word": "where",
+  "start": 305.32,
+  "end": 305.58
+ },
+ {
+  "word": "does",
+  "start": 305.58,
+  "end": 305.78
+ },
+ {
+  "word": "the",
+  "start": 305.78,
+  "end": 305.88
+ },
+ {
+  "word": "chip",
+  "start": 305.88,
+  "end": 306.27
+ },
+ {
+  "word": "war",
+  "start": 306.27,
+  "end": 306.49
+ },
+ {
+  "word": "come",
+  "start": 306.49,
+  "end": 306.71
+ },
+ {
+  "word": "in",
+  "start": 306.71,
+  "end": 306.93
+ },
+ {
+  "word": "Line",
+  "start": 307.16,
+  "end": 307.49
+ },
+ {
+  "word": "two",
+  "start": 307.49,
+  "end": 307.93
+ },
+ {
+  "word": "The",
+  "start": 308.05,
+  "end": 308.21
+ },
+ {
+  "word": "pause",
+  "start": 308.21,
+  "end": 308.91
+ },
+ {
+  "word": "On",
+  "start": 309.04,
+  "end": 309.19
+ },
+ {
+  "word": "November",
+  "start": 309.19,
+  "end": 309.61
+ },
+ {
+  "word": "nineteenth",
+  "start": 309.61,
+  "end": 310.45
+ },
+ {
+  "word": "a",
+  "start": 310.45,
+  "end": 310.5
+ },
+ {
+  "word": "new",
+  "start": 310.5,
+  "end": 310.88
+ },
+ {
+  "word": "American",
+  "start": 310.88,
+  "end": 311.39
+ },
+ {
+  "word": "export",
+  "start": 311.39,
+  "end": 311.97
+ },
+ {
+  "word": "rule",
+  "start": 311.97,
+  "end": 312.22
+ },
+ {
+  "word": "kicked",
+  "start": 312.22,
+  "end": 312.55
+ },
+ {
+  "word": "in",
+  "start": 312.55,
+  "end": 312.79
+ },
+ {
+  "word": "According",
+  "start": 312.97,
+  "end": 313.37
+ },
+ {
+  "word": "to",
+  "start": 313.37,
+  "end": 313.49
+ },
+ {
+  "word": "the",
+  "start": 313.49,
+  "end": 313.58
+ },
+ {
+  "word": "Financial",
+  "start": 313.58,
+  "end": 314.12
+ },
+ {
+  "word": "Times",
+  "start": 314.12,
+  "end": 314.63
+ },
+ {
+  "word": "T",
+  "start": 314.63,
+  "end": 314.96
+ },
+ {
+  "word": "S",
+  "start": 314.96,
+  "end": 315.14
+ },
+ {
+  "word": "M",
+  "start": 315.14,
+  "end": 315.28
+ },
+ {
+  "word": "C",
+  "start": 315.28,
+  "end": 315.69
+ },
+ {
+  "word": "and",
+  "start": 315.69,
+  "end": 315.83
+ },
+ {
+  "word": "Samsung",
+  "start": 315.83,
+  "end": 316.49
+ },
+ {
+  "word": "then",
+  "start": 316.49,
+  "end": 316.8
+ },
+ {
+  "word": "paused",
+  "start": 316.8,
+  "end": 317.36
+ },
+ {
+  "word": "some",
+  "start": 317.36,
+  "end": 317.61
+ },
+ {
+  "word": "chip",
+  "start": 317.61,
+  "end": 317.88
+ },
+ {
+  "word": "shipments",
+  "start": 317.88,
+  "end": 318.4
+ },
+ {
+  "word": "to",
+  "start": 318.4,
+  "end": 318.52
+ },
+ {
+  "word": "Chinese",
+  "start": 318.52,
+  "end": 318.99
+ },
+ {
+  "word": "customers",
+  "start": 318.99,
+  "end": 319.58
+ },
+ {
+  "word": "until",
+  "start": 319.68,
+  "end": 320.06
+ },
+ {
+  "word": "they",
+  "start": 320.06,
+  "end": 320.19
+ },
+ {
+  "word": "get",
+  "start": 320.19,
+  "end": 320.45
+ },
+ {
+  "word": "American",
+  "start": 320.45,
+  "end": 320.97
+ },
+ {
+  "word": "licenses",
+  "start": 320.97,
+  "end": 321.73
+ },
+ {
+  "word": "That",
+  "start": 321.86,
+  "end": 322.11
+ },
+ {
+  "word": "includes",
+  "start": 322.11,
+  "end": 322.55
+ },
+ {
+  "word": "chips",
+  "start": 322.55,
+  "end": 322.93
+ },
+ {
+  "word": "for",
+  "start": 322.93,
+  "end": 323.04
+ },
+ {
+  "word": "consumer",
+  "start": 323.04,
+  "end": 323.65
+ },
+ {
+  "word": "electronics",
+  "start": 323.65,
+  "end": 324.48
+ },
+ {
+  "word": "T",
+  "start": 324.65,
+  "end": 324.82
+ },
+ {
+  "word": "S",
+  "start": 324.82,
+  "end": 324.99
+ },
+ {
+  "word": "M",
+  "start": 324.99,
+  "end": 325.13
+ },
+ {
+  "word": "C",
+  "start": 325.13,
+  "end": 325.48
+ },
+ {
+  "word": "makes",
+  "start": 325.48,
+  "end": 325.76
+ },
+ {
+  "word": "processors",
+  "start": 325.76,
+  "end": 326.5
+ },
+ {
+  "word": "for",
+  "start": 326.5,
+  "end": 326.6
+ },
+ {
+  "word": "Chinese",
+  "start": 326.6,
+  "end": 327.16
+ },
+ {
+  "word": "phone",
+  "start": 327.16,
+  "end": 327.46
+ },
+ {
+  "word": "brands",
+  "start": 327.46,
+  "end": 327.82
+ },
+ {
+  "word": "like",
+  "start": 327.82,
+  "end": 328.05
+ },
+ {
+  "word": "Xiaomi",
+  "start": 328.05,
+  "end": 328.63
+ },
+ {
+  "word": "Oppo",
+  "start": 328.73,
+  "end": 329.24
+ },
+ {
+  "word": "and",
+  "start": 329.24,
+  "end": 329.46
+ },
+ {
+  "word": "Vivo",
+  "start": 329.46,
+  "end": 330.01
+ },
+ {
+  "word": "It's",
+  "start": 330.18,
+  "end": 330.36
+ },
+ {
+  "word": "the",
+  "start": 330.36,
+  "end": 330.46
+ },
+ {
+  "word": "same",
+  "start": 330.46,
+  "end": 330.85
+ },
+ {
+  "word": "rule",
+  "start": 330.85,
+  "end": 331.12
+ },
+ {
+  "word": "that",
+  "start": 331.12,
+  "end": 331.29
+ },
+ {
+  "word": "cut",
+  "start": 331.29,
+  "end": 331.59
+ },
+ {
+  "word": "Chinese",
+  "start": 331.59,
+  "end": 332.15
+ },
+ {
+  "word": "chip",
+  "start": 332.15,
+  "end": 332.39
+ },
+ {
+  "word": "designers",
+  "start": 332.39,
+  "end": 332.94
+ },
+ {
+  "word": "off",
+  "start": 332.94,
+  "end": 333.09
+ },
+ {
+  "word": "from",
+  "start": 333.09,
+  "end": 333.32
+ },
+ {
+  "word": "the",
+  "start": 333.32,
+  "end": 333.4
+ },
+ {
+  "word": "most",
+  "start": 333.4,
+  "end": 333.76
+ },
+ {
+  "word": "advanced",
+  "start": 333.76,
+  "end": 334.23
+ },
+ {
+  "word": "factories",
+  "start": 334.23,
+  "end": 334.87
+ },
+ {
+  "word": "But",
+  "start": 335.01,
+  "end": 335.17
+ },
+ {
+  "word": "this",
+  "start": 335.17,
+  "end": 335.41
+ },
+ {
+  "word": "time",
+  "start": 335.41,
+  "end": 335.78
+ },
+ {
+  "word": "everyday",
+  "start": 335.91,
+  "end": 336.59
+ },
+ {
+  "word": "phone",
+  "start": 336.59,
+  "end": 336.91
+ },
+ {
+  "word": "chips",
+  "start": 336.91,
+  "end": 337.24
+ },
+ {
+  "word": "got",
+  "start": 337.24,
+  "end": 337.44
+ },
+ {
+  "word": "caught",
+  "start": 337.44,
+  "end": 337.77
+ },
+ {
+  "word": "in",
+  "start": 337.77,
+  "end": 337.85
+ },
+ {
+  "word": "the",
+  "start": 337.85,
+  "end": 337.94
+ },
+ {
+  "word": "net",
+  "start": 337.94,
+  "end": 338.21
+ },
+ {
+  "word": "too",
+  "start": 338.21,
+  "end": 338.64
+ },
+ {
+  "word": "The",
+  "start": 338.8,
+  "end": 338.9
+ },
+ {
+  "word": "good",
+  "start": 338.9,
+  "end": 339.13
+ },
+ {
+  "word": "news",
+  "start": 339.13,
+  "end": 339.64
+ },
+ {
+  "word": "Sources",
+  "start": 339.64,
+  "end": 340.16
+ },
+ {
+  "word": "told",
+  "start": 340.16,
+  "end": 340.43
+ },
+ {
+  "word": "the",
+  "start": 340.43,
+  "end": 340.57
+ },
+ {
+  "word": "F",
+  "start": 340.57,
+  "end": 340.72
+ },
+ {
+  "word": "T",
+  "start": 340.72,
+  "end": 341.06
+ },
+ {
+  "word": "that",
+  "start": 341.06,
+  "end": 341.19
+ },
+ {
+  "word": "Washington",
+  "start": 341.19,
+  "end": 341.83
+ },
+ {
+  "word": "will",
+  "start": 341.83,
+  "end": 342.1
+ },
+ {
+  "word": "likely",
+  "start": 342.1,
+  "end": 342.5
+ },
+ {
+  "word": "approve",
+  "start": 342.5,
+  "end": 342.97
+ },
+ {
+  "word": "chips",
+  "start": 342.97,
+  "end": 343.35
+ },
+ {
+  "word": "for",
+  "start": 343.35,
+  "end": 343.46
+ },
+ {
+  "word": "smartphones",
+  "start": 343.46,
+  "end": 344.27
+ },
+ {
+  "word": "Shipments",
+  "start": 344.42,
+  "end": 344.92
+ },
+ {
+  "word": "already",
+  "start": 344.92,
+  "end": 345.43
+ },
+ {
+  "word": "on",
+  "start": 345.43,
+  "end": 345.56
+ },
+ {
+  "word": "the",
+  "start": 345.56,
+  "end": 345.63
+ },
+ {
+  "word": "way",
+  "start": 345.63,
+  "end": 345.99
+ },
+ {
+  "word": "can",
+  "start": 345.99,
+  "end": 346.19
+ },
+ {
+  "word": "continue",
+  "start": 346.19,
+  "end": 346.84
+ },
+ {
+  "word": "until",
+  "start": 346.84,
+  "end": 347.14
+ },
+ {
+  "word": "December",
+  "start": 347.14,
+  "end": 347.6
+ },
+ {
+  "word": "twenty-first",
+  "start": 347.6,
+  "end": 348.49
+ },
+ {
+  "word": "The",
+  "start": 348.64,
+  "end": 348.75
+ },
+ {
+  "word": "bad",
+  "start": 348.75,
+  "end": 349.04
+ },
+ {
+  "word": "news",
+  "start": 349.04,
+  "end": 349.46
+ },
+ {
+  "word": "Approvals",
+  "start": 349.61,
+  "end": 350.31
+ },
+ {
+  "word": "take",
+  "start": 350.31,
+  "end": 350.6
+ },
+ {
+  "word": "time",
+  "start": 350.6,
+  "end": 351.13
+ },
+ {
+  "word": "And",
+  "start": 351.13,
+  "end": 351.53
+ },
+ {
+  "word": "in",
+  "start": 351.53,
+  "end": 351.66
+ },
+ {
+  "word": "electronics",
+  "start": 351.66,
+  "end": 352.4
+ },
+ {
+  "word": "delays",
+  "start": 352.4,
+  "end": 353.1
+ },
+ {
+  "word": "mean",
+  "start": 353.1,
+  "end": 353.34
+ },
+ {
+  "word": "fewer",
+  "start": 353.34,
+  "end": 353.75
+ },
+ {
+  "word": "phones",
+  "start": 353.75,
+  "end": 354.37
+ },
+ {
+  "word": "and",
+  "start": 354.48,
+  "end": 354.61
+ },
+ {
+  "word": "fewer",
+  "start": 354.61,
+  "end": 354.9
+ },
+ {
+  "word": "phones",
+  "start": 354.9,
+  "end": 355.48
+ },
+ {
+  "word": "can",
+  "start": 355.48,
+  "end": 355.7
+ },
+ {
+  "word": "mean",
+  "start": 355.7,
+  "end": 355.92
+ },
+ {
+  "word": "higher",
+  "start": 355.92,
+  "end": 356.28
+ },
+ {
+  "word": "prices",
+  "start": 356.28,
+  "end": 356.94
+ },
+ {
+  "word": "For",
+  "start": 357.09,
+  "end": 357.23
+ },
+ {
+  "word": "now",
+  "start": 357.23,
+  "end": 357.63
+ },
+ {
+  "word": "nobody",
+  "start": 357.78,
+  "end": 358.17
+ },
+ {
+  "word": "knows",
+  "start": 358.17,
+  "end": 358.49
+ },
+ {
+  "word": "exactly",
+  "start": 358.49,
+  "end": 359.16
+ },
+ {
+  "word": "how",
+  "start": 359.16,
+  "end": 359.44
+ },
+ {
+  "word": "long",
+  "start": 359.44,
+  "end": 359.86
+ },
+ {
+  "word": "those",
+  "start": 359.86,
+  "end": 360.1
+ },
+ {
+  "word": "reviews",
+  "start": 360.1,
+  "end": 360.53
+ },
+ {
+  "word": "will",
+  "start": 360.53,
+  "end": 360.69
+ },
+ {
+  "word": "take",
+  "start": 360.69,
+  "end": 361.16
+ },
+ {
+  "word": "Line",
+  "start": 361.31,
+  "end": 361.64
+ },
+ {
+  "word": "three",
+  "start": 361.64,
+  "end": 362.13
+ },
+ {
+  "word": "Tariffs",
+  "start": 362.24,
+  "end": 362.9
+ },
+ {
+  "word": "A",
+  "start": 363.09,
+  "end": 363.16
+ },
+ {
+  "word": "tariff",
+  "start": 363.16,
+  "end": 363.74
+ },
+ {
+  "word": "is",
+  "start": 363.74,
+  "end": 363.95
+ },
+ {
+  "word": "a",
+  "start": 363.95,
+  "end": 364.02
+ },
+ {
+  "word": "tax",
+  "start": 364.02,
+  "end": 364.53
+ },
+ {
+  "word": "on",
+  "start": 364.53,
+  "end": 364.73
+ },
+ {
+  "word": "imports",
+  "start": 364.73,
+  "end": 365.41
+ },
+ {
+  "word": "The",
+  "start": 365.55,
+  "end": 365.68
+ },
+ {
+  "word": "importer",
+  "start": 365.68,
+  "end": 366.18
+ },
+ {
+  "word": "pays",
+  "start": 366.18,
+  "end": 366.47
+ },
+ {
+  "word": "it",
+  "start": 366.47,
+  "end": 366.57
+ },
+ {
+  "word": "first",
+  "start": 366.57,
+  "end": 367.19
+ },
+ {
+  "word": "and",
+  "start": 367.19,
+  "end": 367.3
+ },
+ {
+  "word": "the",
+  "start": 367.3,
+  "end": 367.36
+ },
+ {
+  "word": "cost",
+  "start": 367.36,
+  "end": 367.82
+ },
+ {
+  "word": "usually",
+  "start": 367.82,
+  "end": 368.31
+ },
+ {
+  "word": "travels",
+  "start": 368.31,
+  "end": 368.74
+ },
+ {
+  "word": "down",
+  "start": 368.74,
+  "end": 369.02
+ },
+ {
+  "word": "to",
+  "start": 369.02,
+  "end": 369.15
+ },
+ {
+  "word": "you",
+  "start": 369.15,
+  "end": 369.5
+ },
+ {
+  "word": "Since",
+  "start": 369.7,
+  "end": 370.03
+ },
+ {
+  "word": "January",
+  "start": 370.03,
+  "end": 370.46
+ },
+ {
+  "word": "fifteenth",
+  "start": 370.46,
+  "end": 371.09
+ },
+ {
+  "word": "twenty",
+  "start": 371.09,
+  "end": 371.43
+ },
+ {
+  "word": "twenty-six",
+  "start": 371.43,
+  "end": 372.19
+ },
+ {
+  "word": "America",
+  "start": 372.35,
+  "end": 372.81
+ },
+ {
+  "word": "has",
+  "start": 372.81,
+  "end": 373.01
+ },
+ {
+  "word": "charged",
+  "start": 373.01,
+  "end": 373.51
+ },
+ {
+  "word": "a",
+  "start": 373.51,
+  "end": 373.57
+ },
+ {
+  "word": "twenty-five",
+  "start": 373.57,
+  "end": 374.34
+ },
+ {
+  "word": "percent",
+  "start": 374.34,
+  "end": 374.73
+ },
+ {
+  "word": "tariff",
+  "start": 374.73,
+  "end": 375.19
+ },
+ {
+  "word": "on",
+  "start": 375.19,
+  "end": 375.37
+ },
+ {
+  "word": "certain",
+  "start": 375.37,
+  "end": 375.89
+ },
+ {
+  "word": "advanced",
+  "start": 375.89,
+  "end": 376.42
+ },
+ {
+  "word": "imported",
+  "start": 376.42,
+  "end": 376.98
+ },
+ {
+  "word": "chips",
+  "start": 376.98,
+  "end": 377.48
+ },
+ {
+  "word": "And",
+  "start": 377.63,
+  "end": 377.74
+ },
+ {
+  "word": "the",
+  "start": 377.74,
+  "end": 377.81
+ },
+ {
+  "word": "government",
+  "start": 377.81,
+  "end": 378.31
+ },
+ {
+  "word": "has",
+  "start": 378.31,
+  "end": 378.48
+ },
+ {
+  "word": "been",
+  "start": 378.48,
+  "end": 378.62
+ },
+ {
+  "word": "weighing",
+  "start": 378.62,
+  "end": 379.02
+ },
+ {
+  "word": "a",
+  "start": 379.02,
+  "end": 379.13
+ },
+ {
+  "word": "bigger",
+  "start": 379.13,
+  "end": 379.52
+ },
+ {
+  "word": "round",
+  "start": 379.52,
+  "end": 379.92
+ },
+ {
+  "word": "that",
+  "start": 379.92,
+  "end": 380.11
+ },
+ {
+  "word": "could",
+  "start": 380.11,
+  "end": 380.38
+ },
+ {
+  "word": "reach",
+  "start": 380.38,
+  "end": 380.67
+ },
+ {
+  "word": "laptops",
+  "start": 380.67,
+  "end": 381.31
+ },
+ {
+  "word": "and",
+  "start": 381.31,
+  "end": 381.52
+ },
+ {
+  "word": "game",
+  "start": 381.52,
+  "end": 381.83
+ },
+ {
+  "word": "hardware",
+  "start": 381.83,
+  "end": 382.36
+ },
+ {
+  "word": "How",
+  "start": 382.54,
+  "end": 382.69
+ },
+ {
+  "word": "much",
+  "start": 382.69,
+  "end": 382.94
+ },
+ {
+  "word": "could",
+  "start": 382.94,
+  "end": 383.09
+ },
+ {
+  "word": "that",
+  "start": 383.09,
+  "end": 383.26
+ },
+ {
+  "word": "cost",
+  "start": 383.26,
+  "end": 383.58
+ },
+ {
+  "word": "you",
+  "start": 383.58,
+  "end": 383.87
+ },
+ {
+  "word": "One",
+  "start": 384.06,
+  "end": 384.32
+ },
+ {
+  "word": "think",
+  "start": 384.32,
+  "end": 384.63
+ },
+ {
+  "word": "tank",
+  "start": 384.63,
+  "end": 385.02
+ },
+ {
+  "word": "which",
+  "start": 385.02,
+  "end": 385.3
+ },
+ {
+  "word": "opposes",
+  "start": 385.3,
+  "end": 385.84
+ },
+ {
+  "word": "these",
+  "start": 385.84,
+  "end": 386.05
+ },
+ {
+  "word": "tariffs",
+  "start": 386.05,
+  "end": 386.52
+ },
+ {
+  "word": "modelled",
+  "start": 386.65,
+  "end": 387.17
+ },
+ {
+  "word": "that",
+  "start": 387.17,
+  "end": 387.29
+ },
+ {
+  "word": "a",
+  "start": 387.29,
+  "end": 387.35
+ },
+ {
+  "word": "twenty-five",
+  "start": 387.35,
+  "end": 388.06
+ },
+ {
+  "word": "percent",
+  "start": 388.06,
+  "end": 388.46
+ },
+ {
+  "word": "chip",
+  "start": 388.46,
+  "end": 388.75
+ },
+ {
+  "word": "tariff",
+  "start": 388.75,
+  "end": 389.13
+ },
+ {
+  "word": "could",
+  "start": 389.13,
+  "end": 389.43
+ },
+ {
+  "word": "raise",
+  "start": 389.43,
+  "end": 389.75
+ },
+ {
+  "word": "tech",
+  "start": 389.75,
+  "end": 390.0
+ },
+ {
+  "word": "prices",
+  "start": 390.0,
+  "end": 390.52
+ },
+ {
+  "word": "by",
+  "start": 390.52,
+  "end": 390.68
+ },
+ {
+  "word": "more",
+  "start": 390.68,
+  "end": 391.03
+ },
+ {
+  "word": "than",
+  "start": 391.03,
+  "end": 391.19
+ },
+ {
+  "word": "twenty",
+  "start": 391.19,
+  "end": 391.69
+ },
+ {
+  "word": "percent",
+  "start": 391.69,
+  "end": 392.41
+ },
+ {
+  "word": "But",
+  "start": 392.41,
+  "end": 392.56
+ },
+ {
+  "word": "here's",
+  "start": 392.56,
+  "end": 392.82
+ },
+ {
+  "word": "a",
+  "start": 392.82,
+  "end": 392.86
+ },
+ {
+  "word": "clue",
+  "start": 392.86,
+  "end": 393.26
+ },
+ {
+  "word": "In",
+  "start": 393.44,
+  "end": 393.59
+ },
+ {
+  "word": "February",
+  "start": 393.59,
+  "end": 394.26
+ },
+ {
+  "word": "the",
+  "start": 394.26,
+  "end": 394.4
+ },
+ {
+  "word": "Supreme",
+  "start": 394.4,
+  "end": 394.93
+ },
+ {
+  "word": "Court",
+  "start": 394.93,
+  "end": 395.27
+ },
+ {
+  "word": "struck",
+  "start": 395.27,
+  "end": 395.72
+ },
+ {
+  "word": "down",
+  "start": 395.72,
+  "end": 396.08
+ },
+ {
+  "word": "the",
+  "start": 396.08,
+  "end": 396.16
+ },
+ {
+  "word": "legal",
+  "start": 396.16,
+  "end": 396.56
+ },
+ {
+  "word": "basis",
+  "start": 396.56,
+  "end": 397.05
+ },
+ {
+  "word": "for",
+  "start": 397.05,
+  "end": 397.24
+ },
+ {
+  "word": "one",
+  "start": 397.24,
+  "end": 397.56
+ },
+ {
+  "word": "big",
+  "start": 397.56,
+  "end": 397.83
+ },
+ {
+  "word": "set",
+  "start": 397.83,
+  "end": 398.14
+ },
+ {
+  "word": "of",
+  "start": 398.14,
+  "end": 398.23
+ },
+ {
+  "word": "tariffs",
+  "start": 398.23,
+  "end": 398.79
+ },
+ {
+  "word": "Console",
+  "start": 398.94,
+  "end": 399.39
+ },
+ {
+  "word": "prices",
+  "start": 399.39,
+  "end": 399.88
+ },
+ {
+  "word": "kept",
+  "start": 399.88,
+  "end": 400.19
+ },
+ {
+  "word": "rising",
+  "start": 400.19,
+  "end": 400.63
+ },
+ {
+  "word": "anyway",
+  "start": 400.63,
+  "end": 401.24
+ },
+ {
+  "word": "That",
+  "start": 401.39,
+  "end": 401.6
+ },
+ {
+  "word": "tells",
+  "start": 401.6,
+  "end": 401.94
+ },
+ {
+  "word": "you",
+  "start": 401.94,
+  "end": 402.11
+ },
+ {
+  "word": "tariffs",
+  "start": 402.11,
+  "end": 402.68
+ },
+ {
+  "word": "are",
+  "start": 402.68,
+  "end": 402.88
+ },
+ {
+  "word": "only",
+  "start": 402.88,
+  "end": 403.11
+ },
+ {
+  "word": "part",
+  "start": 403.11,
+  "end": 403.56
+ },
+ {
+  "word": "of",
+  "start": 403.56,
+  "end": 403.65
+ },
+ {
+  "word": "the",
+  "start": 403.65,
+  "end": 403.73
+ },
+ {
+  "word": "story",
+  "start": 403.73,
+  "end": 404.29
+ },
+ {
+  "word": "They",
+  "start": 404.37,
+  "end": 404.51
+ },
+ {
+  "word": "add",
+  "start": 404.51,
+  "end": 404.84
+ },
+ {
+  "word": "to",
+  "start": 404.84,
+  "end": 404.97
+ },
+ {
+  "word": "the",
+  "start": 404.97,
+  "end": 405.08
+ },
+ {
+  "word": "bill",
+  "start": 405.08,
+  "end": 405.62
+ },
+ {
+  "word": "But",
+  "start": 405.62,
+  "end": 405.77
+ },
+ {
+  "word": "they",
+  "start": 405.77,
+  "end": 405.93
+ },
+ {
+  "word": "are",
+  "start": 405.93,
+  "end": 406.01
+ },
+ {
+  "word": "not",
+  "start": 406.01,
+  "end": 406.42
+ },
+ {
+  "word": "what",
+  "start": 406.42,
+  "end": 406.64
+ },
+ {
+  "word": "started",
+  "start": 406.64,
+  "end": 407.16
+ },
+ {
+  "word": "the",
+  "start": 407.16,
+  "end": 407.24
+ },
+ {
+  "word": "fire",
+  "start": 407.24,
+  "end": 407.65
+ },
+ {
+  "word": "Line",
+  "start": 407.99,
+  "end": 408.29
+ },
+ {
+  "word": "four",
+  "start": 408.29,
+  "end": 408.72
+ },
+ {
+  "word": "The",
+  "start": 408.89,
+  "end": 409.04
+ },
+ {
+  "word": "metals",
+  "start": 409.04,
+  "end": 409.76
+ },
+ {
+  "word": "China",
+  "start": 409.88,
+  "end": 410.38
+ },
+ {
+  "word": "controls",
+  "start": 410.38,
+  "end": 411.02
+ },
+ {
+  "word": "exports",
+  "start": 411.02,
+  "end": 411.56
+ },
+ {
+  "word": "of",
+  "start": 411.56,
+  "end": 411.74
+ },
+ {
+  "word": "rare",
+  "start": 411.74,
+  "end": 412.13
+ },
+ {
+  "word": "earths",
+  "start": 412.13,
+  "end": 412.5
+ },
+ {
+  "word": "and",
+  "start": 412.5,
+  "end": 412.65
+ },
+ {
+  "word": "metals",
+  "start": 412.65,
+  "end": 413.19
+ },
+ {
+  "word": "like",
+  "start": 413.19,
+  "end": 413.42
+ },
+ {
+  "word": "gallium",
+  "start": 413.42,
+  "end": 414.0
+ },
+ {
+  "word": "and",
+  "start": 414.0,
+  "end": 414.15
+ },
+ {
+  "word": "germanium",
+  "start": 414.15,
+  "end": 414.78
+ },
+ {
+  "word": "Your",
+  "start": 414.98,
+  "end": 415.14
+ },
+ {
+  "word": "phone",
+  "start": 415.14,
+  "end": 415.6
+ },
+ {
+  "word": "uses",
+  "start": 415.6,
+  "end": 416.0
+ },
+ {
+  "word": "rare",
+  "start": 416.0,
+  "end": 416.32
+ },
+ {
+  "word": "earth",
+  "start": 416.32,
+  "end": 416.57
+ },
+ {
+  "word": "magnets",
+  "start": 416.57,
+  "end": 417.1
+ },
+ {
+  "word": "in",
+  "start": 417.1,
+  "end": 417.18
+ },
+ {
+  "word": "its",
+  "start": 417.18,
+  "end": 417.38
+ },
+ {
+  "word": "speakers",
+  "start": 417.38,
+  "end": 417.95
+ },
+ {
+  "word": "and",
+  "start": 417.95,
+  "end": 418.32
+ },
+ {
+  "word": "in",
+  "start": 418.32,
+  "end": 418.47
+ },
+ {
+  "word": "the",
+  "start": 418.47,
+  "end": 418.56
+ },
+ {
+  "word": "tiny",
+  "start": 418.56,
+  "end": 419.0
+ },
+ {
+  "word": "motor",
+  "start": 419.0,
+  "end": 419.45
+ },
+ {
+  "word": "that",
+  "start": 419.45,
+  "end": 419.61
+ },
+ {
+  "word": "makes",
+  "start": 419.61,
+  "end": 419.89
+ },
+ {
+  "word": "it",
+  "start": 419.89,
+  "end": 419.99
+ },
+ {
+  "word": "vibrate",
+  "start": 419.99,
+  "end": 420.83
+ },
+ {
+  "word": "Gallium",
+  "start": 420.83,
+  "end": 421.3
+ },
+ {
+  "word": "shows",
+  "start": 421.3,
+  "end": 421.67
+ },
+ {
+  "word": "up",
+  "start": 421.67,
+  "end": 421.84
+ },
+ {
+  "word": "in",
+  "start": 421.84,
+  "end": 421.96
+ },
+ {
+  "word": "power",
+  "start": 421.96,
+  "end": 422.38
+ },
+ {
+  "word": "and",
+  "start": 422.38,
+  "end": 422.57
+ },
+ {
+  "word": "radio",
+  "start": 422.57,
+  "end": 423.03
+ },
+ {
+  "word": "chips",
+  "start": 423.03,
+  "end": 423.48
+ },
+ {
+  "word": "Buyers",
+  "start": 423.63,
+  "end": 424.03
+ },
+ {
+  "word": "in",
+  "start": 424.03,
+  "end": 424.12
+ },
+ {
+  "word": "the",
+  "start": 424.12,
+  "end": 424.22
+ },
+ {
+  "word": "U",
+  "start": 424.22,
+  "end": 424.48
+ },
+ {
+  "word": "S",
+  "start": 424.48,
+  "end": 424.69
+ },
+ {
+  "word": "and",
+  "start": 424.69,
+  "end": 424.84
+ },
+ {
+  "word": "Europe",
+  "start": 424.84,
+  "end": 425.37
+ },
+ {
+  "word": "report",
+  "start": 425.37,
+  "end": 425.78
+ },
+ {
+  "word": "delays",
+  "start": 425.78,
+  "end": 426.4
+ },
+ {
+  "word": "and",
+  "start": 426.4,
+  "end": 426.58
+ },
+ {
+  "word": "extra",
+  "start": 426.58,
+  "end": 426.94
+ },
+ {
+  "word": "paperwork",
+  "start": 426.94,
+  "end": 427.63
+ },
+ {
+  "word": "In",
+  "start": 427.74,
+  "end": 427.88
+ },
+ {
+  "word": "August",
+  "start": 427.88,
+  "end": 428.48
+ },
+ {
+  "word": "one",
+  "start": 428.48,
+  "end": 428.78
+ },
+ {
+  "word": "rare",
+  "start": 428.78,
+  "end": 429.15
+ },
+ {
+  "word": "earth",
+  "start": 429.15,
+  "end": 429.39
+ },
+ {
+  "word": "used",
+  "start": 429.39,
+  "end": 429.66
+ },
+ {
+  "word": "in",
+  "start": 429.66,
+  "end": 429.79
+ },
+ {
+  "word": "magnets",
+  "start": 429.79,
+  "end": 430.4
+ },
+ {
+  "word": "dysprosium",
+  "start": 430.4,
+  "end": 431.16
+ },
+ {
+  "word": "oxide",
+  "start": 431.16,
+  "end": 431.76
+ },
+ {
+  "word": "was",
+  "start": 431.88,
+  "end": 432.03
+ },
+ {
+  "word": "priced",
+  "start": 432.03,
+  "end": 432.49
+ },
+ {
+  "word": "at",
+  "start": 432.49,
+  "end": 432.58
+ },
+ {
+  "word": "about",
+  "start": 432.58,
+  "end": 432.89
+ },
+ {
+  "word": "two",
+  "start": 432.89,
+  "end": 433.18
+ },
+ {
+  "word": "thousand",
+  "start": 433.18,
+  "end": 433.67
+ },
+ {
+  "word": "three",
+  "start": 433.67,
+  "end": 434.08
+ },
+ {
+  "word": "hundred",
+  "start": 434.08,
+  "end": 434.52
+ },
+ {
+  "word": "dollars",
+  "start": 434.52,
+  "end": 434.9
+ },
+ {
+  "word": "a",
+  "start": 434.9,
+  "end": 434.94
+ },
+ {
+  "word": "kilogram",
+  "start": 434.94,
+  "end": 435.63
+ },
+ {
+  "word": "in",
+  "start": 435.63,
+  "end": 435.79
+ },
+ {
+  "word": "North",
+  "start": 435.79,
+  "end": 436.05
+ },
+ {
+  "word": "America",
+  "start": 436.05,
+  "end": 436.56
+ },
+ {
+  "word": "According",
+  "start": 436.78,
+  "end": 437.18
+ },
+ {
+  "word": "to",
+  "start": 437.18,
+  "end": 437.28
+ },
+ {
+  "word": "S",
+  "start": 437.28,
+  "end": 437.56
+ },
+ {
+  "word": "and",
+  "start": 437.56,
+  "end": 437.69
+ },
+ {
+  "word": "P",
+  "start": 437.69,
+  "end": 437.89
+ },
+ {
+  "word": "Global",
+  "start": 437.89,
+  "end": 438.51
+ },
+ {
+  "word": "China's",
+  "start": 438.51,
+  "end": 438.99
+ },
+ {
+  "word": "exports",
+  "start": 438.99,
+  "end": 439.53
+ },
+ {
+  "word": "of",
+  "start": 439.53,
+  "end": 439.69
+ },
+ {
+  "word": "rare",
+  "start": 439.69,
+  "end": 440.03
+ },
+ {
+  "word": "earths",
+  "start": 440.03,
+  "end": 440.31
+ },
+ {
+  "word": "and",
+  "start": 440.31,
+  "end": 440.46
+ },
+ {
+  "word": "magnets",
+  "start": 440.46,
+  "end": 441.02
+ },
+ {
+  "word": "fell",
+  "start": 441.02,
+  "end": 441.37
+ },
+ {
+  "word": "sharply",
+  "start": 441.37,
+  "end": 441.99
+ },
+ {
+  "word": "this",
+  "start": 441.99,
+  "end": 442.23
+ },
+ {
+  "word": "year",
+  "start": 442.23,
+  "end": 442.46
+ },
+ {
+  "word": "and",
+  "start": 442.46,
+  "end": 442.74
+ },
+ {
+  "word": "still",
+  "start": 442.74,
+  "end": 443.17
+ },
+ {
+  "word": "hadn't",
+  "start": 443.17,
+  "end": 443.43
+ },
+ {
+  "word": "recovered",
+  "start": 443.43,
+  "end": 443.93
+ },
+ {
+  "word": "by",
+  "start": 443.93,
+  "end": 444.12
+ },
+ {
+  "word": "July",
+  "start": 444.12,
+  "end": 444.68
+ },
+ {
+  "word": "These",
+  "start": 444.86,
+  "end": 445.11
+ },
+ {
+  "word": "metals",
+  "start": 445.11,
+  "end": 445.59
+ },
+ {
+  "word": "are",
+  "start": 445.59,
+  "end": 445.75
+ },
+ {
+  "word": "a",
+  "start": 445.75,
+  "end": 445.78
+ },
+ {
+  "word": "small",
+  "start": 445.78,
+  "end": 446.25
+ },
+ {
+  "word": "part",
+  "start": 446.25,
+  "end": 446.65
+ },
+ {
+  "word": "of",
+  "start": 446.65,
+  "end": 446.73
+ },
+ {
+  "word": "a",
+  "start": 446.73,
+  "end": 446.79
+ },
+ {
+  "word": "phone's",
+  "start": 446.79,
+  "end": 447.19
+ },
+ {
+  "word": "cost",
+  "start": 447.19,
+  "end": 447.69
+ },
+ {
+  "word": "But",
+  "start": 447.69,
+  "end": 447.89
+ },
+ {
+  "word": "when",
+  "start": 447.89,
+  "end": 448.08
+ },
+ {
+  "word": "supply",
+  "start": 448.08,
+  "end": 448.57
+ },
+ {
+  "word": "gets",
+  "start": 448.57,
+  "end": 448.79
+ },
+ {
+  "word": "shaky",
+  "start": 448.79,
+  "end": 449.5
+ },
+ {
+  "word": "everybody",
+  "start": 449.5,
+  "end": 450.11
+ },
+ {
+  "word": "pays",
+  "start": 450.11,
+  "end": 450.43
+ },
+ {
+  "word": "a",
+  "start": 450.43,
+  "end": 450.47
+ },
+ {
+  "word": "little",
+  "start": 450.47,
+  "end": 450.78
+ },
+ {
+  "word": "more",
+  "start": 450.78,
+  "end": 451.11
+ },
+ {
+  "word": "So",
+  "start": 451.33,
+  "end": 451.71
+ },
+ {
+  "word": "let's",
+  "start": 451.71,
+  "end": 452.02
+ },
+ {
+  "word": "add",
+  "start": 452.02,
+  "end": 452.24
+ },
+ {
+  "word": "it",
+  "start": 452.24,
+  "end": 452.38
+ },
+ {
+  "word": "up",
+  "start": 452.38,
+  "end": 452.63
+ },
+ {
+  "word": "Line",
+  "start": 452.84,
+  "end": 453.12
+ },
+ {
+  "word": "one",
+  "start": 453.12,
+  "end": 453.56
+ },
+ {
+  "word": "A",
+  "start": 453.68,
+  "end": 453.87
+ },
+ {
+  "word": "I",
+  "start": 453.87,
+  "end": 454.09
+ },
+ {
+  "word": "eating",
+  "start": 454.09,
+  "end": 454.55
+ },
+ {
+  "word": "the",
+  "start": 454.55,
+  "end": 454.63
+ },
+ {
+  "word": "memory",
+  "start": 454.63,
+  "end": 455.03
+ },
+ {
+  "word": "supply",
+  "start": 455.03,
+  "end": 455.69
+ },
+ {
+  "word": "is",
+  "start": 455.69,
+  "end": 455.85
+ },
+ {
+  "word": "the",
+  "start": 455.85,
+  "end": 455.95
+ },
+ {
+  "word": "biggest",
+  "start": 455.95,
+  "end": 456.67
+ },
+ {
+  "word": "Lines",
+  "start": 456.67,
+  "end": 457.07
+ },
+ {
+  "word": "two",
+  "start": 457.07,
+  "end": 457.53
+ },
+ {
+  "word": "three",
+  "start": 457.53,
+  "end": 457.96
+ },
+ {
+  "word": "and",
+  "start": 457.96,
+  "end": 458.1
+ },
+ {
+  "word": "four",
+  "start": 458.1,
+  "end": 458.55
+ },
+ {
+  "word": "the",
+  "start": 458.73,
+  "end": 458.83
+ },
+ {
+  "word": "chip",
+  "start": 458.83,
+  "end": 459.21
+ },
+ {
+  "word": "war",
+  "start": 459.21,
+  "end": 459.48
+ },
+ {
+  "word": "make",
+  "start": 459.65,
+  "end": 459.9
+ },
+ {
+  "word": "it",
+  "start": 459.9,
+  "end": 459.97
+ },
+ {
+  "word": "worse",
+  "start": 459.97,
+  "end": 460.59
+ },
+ {
+  "word": "and",
+  "start": 460.59,
+  "end": 460.78
+ },
+ {
+  "word": "less",
+  "start": 460.78,
+  "end": 461.1
+ },
+ {
+  "word": "predictable",
+  "start": 461.1,
+  "end": 461.77
+ },
+ {
+  "word": "Memory",
+  "start": 461.95,
+  "end": 462.44
+ },
+ {
+  "word": "is",
+  "start": 462.44,
+  "end": 462.57
+ },
+ {
+  "word": "getting",
+  "start": 462.57,
+  "end": 462.85
+ },
+ {
+  "word": "more",
+  "start": 462.85,
+  "end": 463.19
+ },
+ {
+  "word": "expensive",
+  "start": 463.19,
+  "end": 463.97
+ },
+ {
+  "word": "Shipments",
+  "start": 463.97,
+  "end": 464.62
+ },
+ {
+  "word": "are",
+  "start": 464.62,
+  "end": 464.65
+ },
+ {
+  "word": "getting",
+  "start": 464.65,
+  "end": 465.0
+ },
+ {
+  "word": "slower",
+  "start": 465.0,
+  "end": 465.54
+ },
+ {
+  "word": "Imports",
+  "start": 465.69,
+  "end": 466.31
+ },
+ {
+  "word": "are",
+  "start": 466.31,
+  "end": 466.38
+ },
+ {
+  "word": "getting",
+  "start": 466.38,
+  "end": 466.77
+ },
+ {
+  "word": "taxed",
+  "start": 466.77,
+  "end": 467.43
+ },
+ {
+  "word": "And",
+  "start": 467.43,
+  "end": 467.59
+ },
+ {
+  "word": "key",
+  "start": 467.59,
+  "end": 467.91
+ },
+ {
+  "word": "metals",
+  "start": 467.91,
+  "end": 468.42
+ },
+ {
+  "word": "are",
+  "start": 468.42,
+  "end": 468.45
+ },
+ {
+  "word": "getting",
+  "start": 468.45,
+  "end": 468.77
+ },
+ {
+  "word": "harder",
+  "start": 468.77,
+  "end": 469.18
+ },
+ {
+  "word": "to",
+  "start": 469.18,
+  "end": 469.31
+ },
+ {
+  "word": "buy",
+  "start": 469.31,
+  "end": 469.73
+ },
+ {
+  "word": "And",
+  "start": 469.89,
+  "end": 470.34
+ },
+ {
+  "word": "relief",
+  "start": 470.34,
+  "end": 470.9
+ },
+ {
+  "word": "Intel's",
+  "start": 471.04,
+  "end": 471.52
+ },
+ {
+  "word": "boss",
+  "start": 471.52,
+  "end": 471.9
+ },
+ {
+  "word": "reportedly",
+  "start": 471.9,
+  "end": 472.58
+ },
+ {
+  "word": "said",
+  "start": 472.58,
+  "end": 473.02
+ },
+ {
+  "word": "there's",
+  "start": 473.02,
+  "end": 473.21
+ },
+ {
+  "word": "no",
+  "start": 473.21,
+  "end": 473.56
+ },
+ {
+  "word": "relief",
+  "start": 473.56,
+  "end": 474.0
+ },
+ {
+  "word": "until",
+  "start": 474.0,
+  "end": 474.34
+ },
+ {
+  "word": "twenty",
+  "start": 474.34,
+  "end": 474.84
+ },
+ {
+  "word": "twenty-eight",
+  "start": 474.84,
+  "end": 475.78
+ },
+ {
+  "word": "Think",
+  "start": 475.78,
+  "end": 476.07
+ },
+ {
+  "word": "of",
+  "start": 476.07,
+  "end": 476.17
+ },
+ {
+  "word": "the",
+  "start": 476.17,
+  "end": 476.27
+ },
+ {
+  "word": "chip",
+  "start": 476.27,
+  "end": 476.6
+ },
+ {
+  "word": "war",
+  "start": 476.6,
+  "end": 476.86
+ },
+ {
+  "word": "like",
+  "start": 476.86,
+  "end": 477.12
+ },
+ {
+  "word": "fuel",
+  "start": 477.12,
+  "end": 477.66
+ },
+ {
+  "word": "on",
+  "start": 477.66,
+  "end": 477.78
+ },
+ {
+  "word": "a",
+  "start": 477.78,
+  "end": 477.83
+ },
+ {
+  "word": "fire",
+  "start": 477.83,
+  "end": 478.37
+ },
+ {
+  "word": "The",
+  "start": 478.58,
+  "end": 478.65
+ },
+ {
+  "word": "fire",
+  "start": 478.65,
+  "end": 479.02
+ },
+ {
+  "word": "was",
+  "start": 479.02,
+  "end": 479.17
+ },
+ {
+  "word": "started",
+  "start": 479.17,
+  "end": 479.78
+ },
+ {
+  "word": "by",
+  "start": 479.78,
+  "end": 479.98
+ },
+ {
+  "word": "A",
+  "start": 479.98,
+  "end": 480.26
+ },
+ {
+  "word": "I's",
+  "start": 480.26,
+  "end": 480.54
+ },
+ {
+  "word": "hunger",
+  "start": 480.54,
+  "end": 480.97
+ },
+ {
+  "word": "for",
+  "start": 480.97,
+  "end": 481.14
+ },
+ {
+  "word": "memory",
+  "start": 481.14,
+  "end": 481.63
+ },
+ {
+  "word": "The",
+  "start": 481.63,
+  "end": 481.83
+ },
+ {
+  "word": "chip",
+  "start": 481.83,
+  "end": 482.2
+ },
+ {
+  "word": "war",
+  "start": 482.2,
+  "end": 482.51
+ },
+ {
+  "word": "just",
+  "start": 482.51,
+  "end": 482.84
+ },
+ {
+  "word": "makes",
+  "start": 482.84,
+  "end": 483.11
+ },
+ {
+  "word": "it",
+  "start": 483.11,
+  "end": 483.21
+ },
+ {
+  "word": "burn",
+  "start": 483.21,
+  "end": 483.55
+ },
+ {
+  "word": "hotter",
+  "start": 483.55,
+  "end": 483.97
+ },
+ {
+  "word": "and",
+  "start": 483.97,
+  "end": 484.58
+ },
+ {
+  "word": "makes",
+  "start": 484.58,
+  "end": 484.84
+ },
+ {
+  "word": "it",
+  "start": 484.84,
+  "end": 484.93
+ },
+ {
+  "word": "much",
+  "start": 484.93,
+  "end": 485.34
+ },
+ {
+  "word": "harder",
+  "start": 485.34,
+  "end": 485.67
+ },
+ {
+  "word": "to",
+  "start": 485.67,
+  "end": 485.8
+ },
+ {
+  "word": "predict",
+  "start": 485.8,
+  "end": 486.44
+ },
+ {
+  "word": "So",
+  "start": 486.44,
+  "end": 486.95
+ },
+ {
+  "word": "should",
+  "start": 486.95,
+  "end": 487.18
+ },
+ {
+  "word": "you",
+  "start": 487.18,
+  "end": 487.29
+ },
+ {
+  "word": "panic",
+  "start": 487.29,
+  "end": 487.89
+ },
+ {
+  "word": "No",
+  "start": 487.89,
+  "end": 488.22
+ },
+ {
+  "word": "But",
+  "start": 488.22,
+  "end": 488.84
+ },
+ {
+  "word": "be",
+  "start": 488.84,
+  "end": 489.02
+ },
+ {
+  "word": "smart",
+  "start": 489.02,
+  "end": 489.72
+ },
+ {
+  "word": "If",
+  "start": 489.72,
+  "end": 489.86
+ },
+ {
+  "word": "you",
+  "start": 489.86,
+  "end": 489.97
+ },
+ {
+  "word": "need",
+  "start": 489.97,
+  "end": 490.25
+ },
+ {
+  "word": "a",
+  "start": 490.25,
+  "end": 490.28
+ },
+ {
+  "word": "device",
+  "start": 490.28,
+  "end": 490.93
+ },
+ {
+  "word": "last",
+  "start": 490.93,
+  "end": 491.28
+ },
+ {
+  "word": "year's",
+  "start": 491.28,
+  "end": 491.51
+ },
+ {
+  "word": "models",
+  "start": 491.51,
+  "end": 491.94
+ },
+ {
+  "word": "are",
+  "start": 491.94,
+  "end": 492.08
+ },
+ {
+  "word": "often",
+  "start": 492.08,
+  "end": 492.38
+ },
+ {
+  "word": "the",
+  "start": 492.38,
+  "end": 492.47
+ },
+ {
+  "word": "better",
+  "start": 492.47,
+  "end": 492.78
+ },
+ {
+  "word": "deal",
+  "start": 492.78,
+  "end": 493.2
+ },
+ {
+  "word": "Storage",
+  "start": 493.33,
+  "end": 493.87
+ },
+ {
+  "word": "upgrades",
+  "start": 493.87,
+  "end": 494.37
+ },
+ {
+  "word": "are",
+  "start": 494.37,
+  "end": 494.4
+ },
+ {
+  "word": "where",
+  "start": 494.4,
+  "end": 494.61
+ },
+ {
+  "word": "memory",
+  "start": 494.61,
+  "end": 494.97
+ },
+ {
+  "word": "costs",
+  "start": 494.97,
+  "end": 495.4
+ },
+ {
+  "word": "hit",
+  "start": 495.4,
+  "end": 495.59
+ },
+ {
+  "word": "hardest",
+  "start": 495.59,
+  "end": 496.3
+ },
+ {
+  "word": "so",
+  "start": 496.3,
+  "end": 496.6
+ },
+ {
+  "word": "pick",
+  "start": 496.6,
+  "end": 497.0
+ },
+ {
+  "word": "only",
+  "start": 497.0,
+  "end": 497.34
+ },
+ {
+  "word": "what",
+  "start": 497.34,
+  "end": 497.52
+ },
+ {
+  "word": "you'll",
+  "start": 497.52,
+  "end": 497.68
+ },
+ {
+  "word": "use",
+  "start": 497.68,
+  "end": 498.17
+ },
+ {
+  "word": "And",
+  "start": 498.3,
+  "end": 498.73
+ },
+ {
+  "word": "if",
+  "start": 498.73,
+  "end": 498.88
+ },
+ {
+  "word": "your",
+  "start": 498.88,
+  "end": 499.05
+ },
+ {
+  "word": "old",
+  "start": 499.05,
+  "end": 499.24
+ },
+ {
+  "word": "gadget",
+  "start": 499.24,
+  "end": 499.6
+ },
+ {
+  "word": "still",
+  "start": 499.6,
+  "end": 499.89
+ },
+ {
+  "word": "works",
+  "start": 499.89,
+  "end": 500.47
+ },
+ {
+  "word": "a",
+  "start": 500.47,
+  "end": 500.52
+ },
+ {
+  "word": "repair",
+  "start": 500.52,
+  "end": 501.06
+ },
+ {
+  "word": "can",
+  "start": 501.06,
+  "end": 501.3
+ },
+ {
+  "word": "beat",
+  "start": 501.3,
+  "end": 501.61
+ },
+ {
+  "word": "a",
+  "start": 501.61,
+  "end": 501.66
+ },
+ {
+  "word": "replacement",
+  "start": 501.66,
+  "end": 502.51
+ },
+ {
+  "word": "And",
+  "start": 502.51,
+  "end": 502.65
+ },
+ {
+  "word": "keep",
+  "start": 502.65,
+  "end": 502.97
+ },
+ {
+  "word": "an",
+  "start": 502.97,
+  "end": 503.09
+ },
+ {
+  "word": "eye",
+  "start": 503.09,
+  "end": 503.24
+ },
+ {
+  "word": "on",
+  "start": 503.24,
+  "end": 503.4
+ },
+ {
+  "word": "prices",
+  "start": 503.4,
+  "end": 503.97
+ },
+ {
+  "word": "for",
+  "start": 503.97,
+  "end": 504.12
+ },
+ {
+  "word": "a",
+  "start": 504.12,
+  "end": 504.15
+ },
+ {
+  "word": "few",
+  "start": 504.15,
+  "end": 504.5
+ },
+ {
+  "word": "weeks",
+  "start": 504.5,
+  "end": 504.82
+ },
+ {
+  "word": "before",
+  "start": 504.82,
+  "end": 505.27
+ },
+ {
+  "word": "you",
+  "start": 505.27,
+  "end": 505.42
+ },
+ {
+  "word": "buy",
+  "start": 505.42,
+  "end": 505.82
+ },
+ {
+  "word": "Memory",
+  "start": 506.0,
+  "end": 506.33
+ },
+ {
+  "word": "prices",
+  "start": 506.33,
+  "end": 506.82
+ },
+ {
+  "word": "move",
+  "start": 506.82,
+  "end": 507.08
+ },
+ {
+  "word": "every",
+  "start": 507.08,
+  "end": 507.52
+ },
+ {
+  "word": "quarter",
+  "start": 507.52,
+  "end": 508.14
+ },
+ {
+  "word": "and",
+  "start": 508.14,
+  "end": 508.26
+ },
+ {
+  "word": "shops",
+  "start": 508.26,
+  "end": 508.78
+ },
+ {
+  "word": "move",
+  "start": 508.78,
+  "end": 509.07
+ },
+ {
+  "word": "with",
+  "start": 509.07,
+  "end": 509.28
+ },
+ {
+  "word": "them",
+  "start": 509.28,
+  "end": 509.48
+ },
+ {
+  "word": "These",
+  "start": 509.63,
+  "end": 509.99
+ },
+ {
+  "word": "are",
+  "start": 509.99,
+  "end": 510.06
+ },
+ {
+  "word": "general",
+  "start": 510.06,
+  "end": 510.58
+ },
+ {
+  "word": "tips",
+  "start": 510.58,
+  "end": 511.11
+ },
+ {
+  "word": "not",
+  "start": 511.11,
+  "end": 511.41
+ },
+ {
+  "word": "financial",
+  "start": 511.41,
+  "end": 511.96
+ },
+ {
+  "word": "advice",
+  "start": 511.96,
+  "end": 512.48
+ },
+ {
+  "word": "The",
+  "start": 512.6,
+  "end": 512.69
+ },
+ {
+  "word": "chip",
+  "start": 512.69,
+  "end": 513.04
+ },
+ {
+  "word": "war",
+  "start": 513.04,
+  "end": 513.28
+ },
+ {
+  "word": "gets",
+  "start": 513.28,
+  "end": 513.6
+ },
+ {
+  "word": "the",
+  "start": 513.6,
+  "end": 513.69
+ },
+ {
+  "word": "headlines",
+  "start": 513.69,
+  "end": 514.38
+ },
+ {
+  "word": "But",
+  "start": 514.38,
+  "end": 514.58
+ },
+ {
+  "word": "the",
+  "start": 514.58,
+  "end": 514.67
+ },
+ {
+  "word": "hidden",
+  "start": 514.67,
+  "end": 515.04
+ },
+ {
+  "word": "cost",
+  "start": 515.04,
+  "end": 515.36
+ },
+ {
+  "word": "on",
+  "start": 515.36,
+  "end": 515.48
+ },
+ {
+  "word": "your",
+  "start": 515.48,
+  "end": 515.65
+ },
+ {
+  "word": "receipt",
+  "start": 515.65,
+  "end": 516.23
+ },
+ {
+  "word": "comes",
+  "start": 516.23,
+  "end": 516.56
+ },
+ {
+  "word": "from",
+  "start": 516.56,
+  "end": 516.7
+ },
+ {
+  "word": "a",
+  "start": 516.7,
+  "end": 516.75
+ },
+ {
+  "word": "world",
+  "start": 516.75,
+  "end": 517.16
+ },
+ {
+  "word": "that",
+  "start": 517.16,
+  "end": 517.31
+ },
+ {
+  "word": "suddenly",
+  "start": 517.31,
+  "end": 517.83
+ },
+ {
+  "word": "wants",
+  "start": 517.83,
+  "end": 518.17
+ },
+ {
+  "word": "every",
+  "start": 518.17,
+  "end": 518.66
+ },
+ {
+  "word": "memory",
+  "start": 518.66,
+  "end": 519.03
+ },
+ {
+  "word": "chip",
+  "start": 519.03,
+  "end": 519.3
+ },
+ {
+  "word": "for",
+  "start": 519.3,
+  "end": 519.49
+ },
+ {
+  "word": "A",
+  "start": 519.49,
+  "end": 519.73
+ },
+ {
+  "word": "I",
+  "start": 519.73,
+  "end": 520.04
+ },
+ {
+  "word": "So",
+  "start": 520.2,
+  "end": 520.54
+ },
+ {
+  "word": "will",
+  "start": 520.68,
+  "end": 520.79
+ },
+ {
+  "word": "you",
+  "start": 520.79,
+  "end": 520.93
+ },
+ {
+  "word": "buy",
+  "start": 520.93,
+  "end": 521.13
+ },
+ {
+  "word": "now",
+  "start": 521.13,
+  "end": 521.6
+ },
+ {
+  "word": "or",
+  "start": 521.6,
+  "end": 521.76
+ },
+ {
+  "word": "wait",
+  "start": 521.76,
+  "end": 522.33
+ },
+ {
+  "word": "Tell",
+  "start": 522.33,
+  "end": 522.54
+ },
+ {
+  "word": "me",
+  "start": 522.54,
+  "end": 522.65
+ },
+ {
+  "word": "in",
+  "start": 522.65,
+  "end": 522.75
+ },
+ {
+  "word": "the",
+  "start": 522.75,
+  "end": 522.84
+ },
+ {
+  "word": "comments",
+  "start": 522.84,
+  "end": 523.4
+ }
+]
