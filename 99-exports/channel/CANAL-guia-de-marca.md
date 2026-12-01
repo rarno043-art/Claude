@@ -165,3 +165,24 @@ tech news, tech explained, animated tech explainer, chip war, semiconductors, nv
 10. Is the AI Bubble About to Pop?
 
 **Ritmo sostenible:** 2 videos largos por semana más Shorts diarios. Si no puedes mantenerlo, mejor 1 por semana siempre el mismo día que 3 una semana y ninguno la siguiente.
+
+
+---
+
+## ACTUALIZACIÓN (2026-12-01): nombres con handle LIBRE en YouTube
+@SiliconSketch, @ChipCrunch, @DrawnTech, @ChipSketch y @DoodleTech **ya existen**.
+Comprobé uno por uno youtube.com/@handle: ninguno de estos tiene un canal ahora mismo (404).
+YouTube puede tener algún handle reservado, así que la confirmación final es al crearlo.
+
+| # | Nombre | Handle libre |
+|---|---|---|
+| ⭐ | Silicon Scribble | @SiliconScribble |
+| | Chip Story | @ChipStory |
+| | The Chip Sketch | @TheChipSketch |
+| | Tech Sketchbook | @TechSketchbook |
+| | Drawn Silicon | @DrawnSilicon |
+| | Silicon Ink | @SiliconInk |
+| | The Chip Desk | @TheChipDesk |
+| | Wafer Sketch | @WaferSketch |
+| | Priced In Silicon | @PricedInSilicon |
+| | Leo Explains Tech | @LeoExplainsTech |
