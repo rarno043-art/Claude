@@ -15,6 +15,7 @@ import { SsdMapPlate } from "./videos/ssd-prices/MapPlate";
 import { DUR as SSD_DUR } from "./videos/ssd-prices/kit";
 import { SsdQA } from "./videos/ssd-prices/QA";
 import { SsdThumb1, SsdThumb2, SsdThumb3 } from "./videos/ssd-prices/Thumbs";
+import { Banner, LogoChip, LogoLeo, Watermark } from "./channel/Brand";
 // VIDEO-REGISTRY: Claude adds per video: the video <Composition>, its plate compositions (1 frame, 2400x1400) and Thumb1..3 (1 frame, 1920x1080).
 export const Root: React.FC = () => <>
   <Composition id="SelfTest" component={SelfTest} width={1920} height={1080} fps={30} durationInFrames={120} />
@@ -36,4 +37,8 @@ export const Root: React.FC = () => <>
   <Composition id="SsdThumb1" component={SsdThumb1} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="SsdThumb2" component={SsdThumb2} width={1920} height={1080} fps={30} durationInFrames={1} />
   <Composition id="SsdThumb3" component={SsdThumb3} width={1920} height={1080} fps={30} durationInFrames={1} />
+  <Composition id="LogoChip" component={LogoChip} width={800} height={800} fps={30} durationInFrames={1} />
+  <Composition id="LogoLeo" component={LogoLeo} width={800} height={800} fps={30} durationInFrames={1} />
+  <Composition id="Banner" component={Banner} width={2560} height={1440} fps={30} durationInFrames={1} />
+  <Composition id="Watermark" component={Watermark} width={300} height={300} fps={30} durationInFrames={1} />
 </>;
