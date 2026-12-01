@@ -7,7 +7,7 @@ import { Character, P2 } from "../styles/stickstory/rig2";
 import { neon } from "../styles/stickstory/thumb";
 import { LEO } from "../videos/ssd-prices/kit";
 
-export const BRAND = { name: "SILICON SKETCH", a: "SILICON", b: "SKETCH", tagline: "Tech news, drawn simple.", sub: "CHIPS · AI · PRICES · BIG TECH", schedule: "NEW VIDEOS EVERY TUESDAY & FRIDAY" };
+export const BRAND = { name: "SILICON SCRIBBLE", a: "SILICON", b: "SCRIBBLE", tagline: "Tech news, drawn simple.", sub: "CHIPS · AI · PRICES · BIG TECH", schedule: "NEW VIDEOS EVERY TUESDAY & FRIDAY" };
 const GOLD = "#ffc23d", CYAN = "#47d7ff", INK = "#0a0f1e";
 
 /** gold chip with pencil-stroke "S" mark (scalable, centred at 0,0, size = chip width) */
@@ -51,7 +51,7 @@ export const Banner: React.FC = () => <AbsoluteFill style={{ background: INK }}>
     <g transform="translate(650,720)"><ChipMark w={200} /></g>
     <g transform="translate(1925,770)" style={neon(CYAN, 14)}><Character id="bnleo" x={0} y={0} R={84} L={LEO} pose={{ ...P2.idle, ls: 150, le: 10, lh: "open", dx: 0, dy: 0, lookX: -0.7 }} expr={{ e: "happy", at: -9 }} /></g>
   </svg>
-  <div style={{ position: "absolute", left: 0, right: 0, top: 560, textAlign: "center", fontFamily: "Anton, Impact, sans-serif", fontSize: 168, lineHeight: 1, letterSpacing: "0.02em", whiteSpace: "nowrap" }}>
+  <div style={{ position: "absolute", left: 0, right: 0, top: 568, textAlign: "center", fontFamily: "Anton, Impact, sans-serif", fontSize: 150, lineHeight: 1, letterSpacing: "0.02em", whiteSpace: "nowrap" }}>
     {[[BRAND.a, "#ffffff"], [BRAND.b, GOLD]].map(([t, c]) => <span key={t} style={{ color: c, WebkitTextStroke: "9px #000", paintOrder: "stroke fill", textShadow: Array.from({ length: 12 }, (_, i) => `${i + 1}px ${i + 1}px 0 #000`).join(", "), marginRight: 40 }}>{t}</span>)}
   </div>
   <div style={{ position: "absolute", left: 0, right: 0, top: 742, textAlign: "center", fontFamily: S.hand, fontWeight: 700, fontSize: 56, color: "#fff", textShadow: "0 4px 12px #000" }}>{BRAND.tagline}</div>

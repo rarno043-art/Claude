@@ -8,7 +8,7 @@
 
 | # | Nombre | Handle | Por qué funciona |
 |---|---|---|---|
-| ⭐ 1 | **Silicon Sketch** | @SiliconSketch | Dice el tema (chips/tecnología) y el formato (dibujado). Es fácil de recordar, suena bien en inglés y sirve para cualquier tema tech, no solo una crisis puntual. |
+| ~~1~~ | ~~Silicon Sketch~~ (ocupado) | ~~@SiliconSketch~~ | Dice el tema (chips/tecnología) y el formato (dibujado). Es fácil de recordar, suena bien en inglés y sirve para cualquier tema tech, no solo una crisis puntual. |
 | 2 | Chip Crunch | @ChipCrunch | Corto y con gancho, va justo con tu primera serie. Puede quedarse corto si un día hablas de IA o de CEOs. |
 | 3 | Drawn Tech | @DrawnTech | Muy claro, aunque más genérico. |
 | 4 | The Silicon Brief | @SiliconBrief | Suena serio, a "noticiero". Le falta personalidad. |
@@ -17,9 +17,9 @@
 | 7 | Tech Explained in Ink | @TechInInk | Describe bien el formato, pero es largo. |
 | 8 | Leo Explains Tech | @LeoExplainsTech | Centrado en la mascota. Funciona si Leo se vuelve icónico. |
 
-**Mi recomendación: Silicon Sketch.** En mi búsqueda no apareció ningún canal con ese nombre, y "Circuit Story" sí existe, así que lo descarté. **Antes de crear el canal, comprueba que el handle @SiliconSketch esté libre**: YouTube te lo dice al elegirlo. Si está ocupado, prueba @SiliconSketchTV o @SiliconSketchHQ.
+**ELEGIDO: Silicon Scribble (@SiliconScribble)**, comprobado libre el 2026-12-01 (ver la actualización al final). **Confírmalo al crear el canal**: YouTube te dice si el handle está libre. Si está ocupado, prueba @SiliconScribbleTV.
 
-Todos los recursos de abajo están hechos para Silicon Sketch. Si eliges otro nombre, los vuelvo a generar en un minuto.
+Todos los recursos de abajo están hechos para Silicon Scribble. Si eliges otro nombre, los vuelvo a generar en un minuto.
 
 ---
 
@@ -77,7 +77,7 @@ Business: [your email]
 
 **Palabras clave del canal** (Configuración → Canal → Palabras clave):
 ```
-tech news, tech explained, animated tech explainer, chip war, semiconductors, nvidia, tsmc, ai news, ai data centers, ram prices, ssd prices, gadget prices, pc building, us china tech war, big tech, tech stocks, memory shortage, silicon sketch, cartoon explainer, technology documentary
+tech news, tech explained, animated tech explainer, chip war, semiconductors, nvidia, tsmc, ai news, ai data centers, ram prices, ssd prices, gadget prices, pc building, us china tech war, big tech, tech stocks, memory shortage, silicon scribble, cartoon explainer, technology documentary
 ```
 
 **Configuración básica:**
@@ -99,7 +99,7 @@ tech news, tech explained, animated tech explainer, chip war, semiconductors, nv
 
 #TechNews #ChipWar #TechExplained
 ```
-**Etiquetas por defecto:** `tech news, tech explained, silicon sketch, animated explainer`
+**Etiquetas por defecto:** `tech news, tech explained, silicon scribble, animated explainer`
 
 ---
 

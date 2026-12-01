@@ -38,7 +38,7 @@ const EndCard: React.FC = () => { const { s, f } = useSec(); const pop = (t: num
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 55% 45% at 50% 45%, rgba(255,194,61,0.25), rgba(0,0,0,0) 70%)" }} />
     <svg width={1920} height={1080} style={{ position: "absolute" }}>
       <g transform={`translate(960,250) scale(${pop(0.1)})`}><ChipMark w={200} /></g>
-      <g transform={`translate(1580,${780 + (1 - prog(s, 2.2, 0.5)) * 400})`} style={neon(CYAN, 16)}><Character id="trleo" x={0} y={0} R={120} L={LEO} pose={{ ...P2.idle, ls: 150 + Math.sin(s * 8) * 15, le: 10, lh: "open", dx: 0, dy: 0, lookX: -0.7 }} expr={{ e: "happy", at: -9 }} /></g>
+      <g transform={`translate(1700,${800 + (1 - prog(s, 2.2, 0.5)) * 400})`} style={neon(CYAN, 16)}><Character id="trleo" x={0} y={0} R={120} L={LEO} pose={{ ...P2.idle, ls: 150 + Math.sin(s * 8) * 15, le: 10, lh: "open", dx: 0, dy: 0, lookX: -0.7 }} expr={{ e: "happy", at: -9 }} /></g>
     </svg>
     <div style={{ position: "absolute", left: 0, right: 0, top: 380, textAlign: "center", fontFamily: "Anton, Impact, sans-serif", fontSize: 170, whiteSpace: "nowrap", transform: `scale(${pop(0.45)})` }}>
       {[[BRAND.a, "#fff"], [BRAND.b, GOLD]].map(([t, c]) => <span key={t} style={{ color: c, WebkitTextStroke: "9px #000", paintOrder: "stroke fill", textShadow: Array.from({ length: 12 }, (_, i) => `${i + 1}px ${i + 1}px 0 #000`).join(", "), marginRight: 36 }}>{t}</span>)}</div>
