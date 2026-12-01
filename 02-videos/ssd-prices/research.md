@@ -69,3 +69,10 @@ Samsung Pyeongtaek 127.11, 36.99 · SK hynix Icheon 127.44, 37.27 · Kioxia/Sand
 - https://www.trendforce.com/research/download/RP261116WI
 - https://ordinarytech.ca/blogs/news/ram-ssd-prices-black-friday-2026
 - https://www.tomshardware.com/pc-components/ssds/pc-hardware-vendor-pny-suspends-black-friday-storage-deals-cites-rising-nand-costs-and-says-no-new-deals-are-being-put-in-place
+
+## Added for the script (Stage 5)
+- 2023 crash: Samsung + SK hynix chip businesses lost >21 trillion won (~$16.1B) in the first three quarters of 2023 (Korea JoongAng Daily, Dec 2023); SK hynix first to cut output, Samsung cut in April 2023 (The Register; KED Global).
+- Giant AI drives: Kioxia LC9 245.76 TB, QLC, 218-layer BiCS8 (StorageReview, Notebookcheck); "can store 52,000 DVD movies" (TechRadar). Sandisk 256 TB in 2026, 512 TB in 2027 (TechRadar). Solidigm: 61TB/122TB drives "customer favorites", 245TB+ before end of 2026.
+- AI inference: KV cache ("the chatbot's short-term memory") offloaded to SSDs by NVIDIA Dynamo; NVIDIA claim: local NVMe for KV cache = 14x the throughput of networked DRAM (TechTarget). Vera Rubin: 16 TB of NAND per Rubin GPU (Huang keynote via TechTarget). NVL72 + STX cabinet with 1,152 TB SSD (Creative Strategies).
+- Analyst: in 2026 data centres consume more than half of global NAND output (Creative Strategies, analyst estimate).
+Sources: https://www.koreajoongangdaily.com/business/industry/Samsung-SK-hynix-suffer-16-billion-loss-in-chip-business-rewind-2023/10953071 · https://www.theregister.com/2023/04/27/samsung_sk_hynix_losses/ · https://www.storagereview.com/news/245tb-kioxia-lc9-ssd-sets-new-ssd-density-record · https://www.techradar.com/pro/kioxia-unveils-246tb-ssd-behemoth-the-lc-9-is-the-largest-ssd-ever-launched-and-can-store-52-000-dvd-movies · https://www.techradar.com/pro/solidigm-confirms-245-tb-ssds-set-to-launch-before-end-of-2026 · https://www.techtarget.com/searchstorage/news/366637161/Nvidias-new-KV-cache-makes-waves-in-enterprise-storage · https://creativestrategies.com/?p=10468

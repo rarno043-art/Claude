@@ -1,0 +1,223 @@
+Two years ago, this two-terabyte S.S.D. cost one hundred forty-nine dollars.
+
+This Black Friday, the same drive was proudly "on sale"... for three hundred eighty-five.
+
+Same box. Same speed. Same two terabytes.
+
+So who took your cheap storage?
+
+It wasn't the store. It wasn't inflation. And it wasn't some new feature.
+
+The answer is hiding inside the drive. And it involves the biggest buyers on Earth.
+
+Open up any S.S.D. and you find two things.
+
+A small controller chip, the brain. And a few black chips called nand flash. That's where your files live.
+
+Inside each nand chip are billions of tiny cells. Each cell traps a little electric charge. Charge, or no charge. One, or zero.
+
+To fit more, engineers got clever. Store three bits in one cell. Then four.
+
+Three bits per cell is called T.L.C.. Four is Q.L.C.. More bits means more storage from the same slice of silicon, a little slower, but much cheaper.
+
+Remember Q.L.C.. It comes back later in this story.
+
+And stack the cells into towers, more than two hundred layers tall. Like a skyscraper smaller than a fingernail.
+
+Here's the important part. Almost all of the world's nand comes from just a handful of companies.
+
+A single modern chip factory costs many billions of dollars and takes years to build. So very few companies can play this game.
+
+Samsung and S.K. hynix in Korea. Kioxia and its partner Sandisk in Japan. Micron in the U.S.. And Y.M.T.C. in China.
+
+When those few factories change their plans, every S.S.D. on Earth feels it.
+
+And there's one more thing you need to know: how a chip gets its price.
+
+Big buyers, like phone makers, laptop brands and cloud companies, sign contracts with the chip makers every few months. That's the contract price.
+
+Everyone else buys whatever is left over, on the spot market.
+
+Brands like Kingston, Sandisk or P.N.Y. buy nand, put it in a box, and sell it to you.
+
+So when the contract price jumps, your store price follows a few months later. Like thunder after lightning.
+
+To understand today's prices, rewind to twenty twenty-three.
+
+The pandemic buying spree was over. Nobody needed a new laptop. Warehouses were stuffed with memory chips.
+
+Prices collapsed.
+
+In just nine months, Samsung and S.K. hynix lost more than sixteen billion dollars on chips.
+
+So they did what memory makers always do. They cut production.
+
+S.K. hynix cut first. In April, Samsung joined in. Fewer wafers, fewer chips, slowly emptying the warehouses.
+
+For us, that crash was a gift.
+
+By November twenty twenty-four, that two-terabyte Samsung S.S.D. was down to one hundred forty-nine dollars. One of the best deals P.C. builders had ever seen.
+
+Then, in early twenty twenty-five, prices slid again. Another glut. Another round of cuts.
+
+After years of whiplash, the makers had learned one lesson. Don't build new factories too fast.
+
+Because if you build too much, you crash the price again. Boom. Bust. Billions lost.
+
+But that's not the worst part. Because right then, a new customer walked in.
+
+That customer was artificial intelligence.
+
+You probably think A.I. runs on graphics chips. It does. But every A.I. system also needs a mountain of storage.
+
+Training data. Saved checkpoints. Copies of copies.
+
+And now, something new. When you chat with an A.I., it keeps a short-term memory of the conversation. Engineers call it the K.V. cache.
+
+For long chats, and for A.I. agents that work for hours, that memory gets huge. Too big for the expensive chip memory.
+
+So it spills onto S.S.D.s.
+
+En-vidia says local S.S.D.s can serve that memory fourteen times faster than memory over the network.
+
+And its next platform, Vera Rubin, plans sixteen terabytes of nand for every single G.P.U..
+
+One rack can sit next to a storage cabinet with more than a thousand terabytes of S.S.D..
+
+To feed this, drives got absurd. Kioxia built an S.S.D. that holds two hundred forty-five terabytes. That's about fifty-two thousand D.V.D. movies. In one drive.
+
+And guess which kind of nand it uses? Q.L.C.. The same cheap, dense chips that used to make budget S.S.D.s affordable for us.
+
+Your laptop S.S.D. holds one terabyte. That one drive is two hundred forty-five of yours.
+
+And it's not just Kioxia. Sandisk says it will ship a two-hundred-fifty-six-terabyte drive this year, and a five-hundred-twelve-terabyte drive next year.
+
+Solidigm says its giant drives became customer favourites almost the moment they launched.
+
+Every one of those monsters swallows thousands of the same nand chips that would have gone into hundreds of gaming S.S.D.s.
+
+Some analysts now estimate that this year, data centres will use more than half of all the nand made on the planet.
+
+For the first time, the biggest buyer of your S.S.D.'s chips isn't you. And it isn't your phone. It's a server you'll never see.
+
+And then the hard drives ran out too.
+
+Western Digital and Seagate said their twenty twenty-six production was already sold.
+
+Some big drive orders now wait more than a year.
+
+Western Digital even has long-term deals reaching all the way to twenty twenty-nine.
+
+So data centres started buying S.S.D.s even for cold storage, the files almost nobody opens.
+
+Think old photos, backups, logs from years ago. For decades that was the job of cheap spinning hard drives. Now, flash is taking it over.
+
+Every one of those drives is made from the same nand as yours.
+
+So now flash wasn't just competing with A.I.. It was replacing the hard drives A.I. had already bought out. Two shortages, feeding one another.
+
+And that's when the squeeze really began.
+
+Now picture the factory owner.
+
+On one side, a gamer who wants a cheap one-terabyte S.S.D.. On the other, a cloud giant ordering millions of terabytes, years in advance.
+
+Who do you sell to?
+
+Exactly.
+
+And the cloud giants don't just buy more. They buy earlier. Some storage customers are now signing supply deals that run five years.
+
+When the biggest buyers reserve the factories for years, whatever is left gets auctioned off to everybody else.
+
+Kingston said the nand it buys cost two hundred forty-six percent more than at the start of twenty twenty-five.
+
+Phison, the company that makes the brain chip in many S.S.D.s, said nand prices had more than doubled. And all of its twenty twenty-six supply was sold out.
+
+Kioxia put it bluntly: the era of the cheap one-terabyte S.S.D. is over.
+
+Brands started pulling back. Last Black Friday, P.N.Y. suspended its storage deals because of rising nand costs.
+
+A company cancelling its own Black Friday sale. That almost never happens.
+
+Then Micron announced it would shut down Crucial, its consumer brand, to focus on data centres.
+
+And Sandisk raised some S.S.D. prices up to two point eight times.
+
+Its eight-terabyte W.D. Black went from about a thousand dollars to around two thousand five hundred seventy. More than a high-end gaming P.C..
+
+At the factory level, the price of a small two-hundred-fifty-six-gigabyte S.S.D. went from thirty-three dollars to one hundred thirty-four in a single year. About four times.
+
+And reports in Korea said Samsung and S.K. hynix were even trimming nand output again, chasing more profitable memory.
+
+Which brings us back to Black Friday.
+
+Adobe expected electronics discounts this season to peak around thirty percent, about the same as last year.
+
+On paper, everything looked normal. Big red banners. Countdown timers. Thirty percent off.
+
+But look closer at the storage aisle.
+
+That "two hundred fifty-five dollars off" was taken from a list price of six hundred forty.
+
+The discount is real. But it starts from a price that only exists because of the shortage.
+
+Just before Black Friday, the cheapest two-terabyte drives started around two hundred eighty dollars.
+
+That's not a sale. That's the new normal.
+
+Console players got hit too. Sandisk launched an eight-terabyte S.S.D. for the PlayStation five, and Engadget pointed out it costs more than three times as much as the P S five Pro itself.
+
+Think about that. The storage now costs more than the machine.
+
+And it isn't just P.C. builders. Game consoles, laptops and phones all use the same chips. Some laptops quietly shipped with less storage at the same price.
+
+So, when do prices come back down?
+
+Let's be fair to the chip makers for a second. After losing billions, they're finally making money again. And from their side, A.I. is the best customer they've ever had.
+
+But that's not much comfort if you're the one paying.
+
+Here, the experts disagree.
+
+TrendForce now says relief could start in the second quarter of twenty twenty-seven. Chinese cloud companies are cutting next year's orders for big S.S.D.s.
+
+Why? They're short on G.P.U.s, sitting on high inventory, and not yet making enough money from A.I. to justify buying more storage.
+
+If that spreads to American cloud giants, nand could flip from shortage back to glut.
+
+But Phison's chief warned that supply might not catch up for about four years.
+
+His point: new factories take years, and the makers are still scared of building too much.
+
+Both are forecasts. Nobody really knows.
+
+And for now, factory prices are still climbing, up another fifteen to twenty percent this quarter.
+
+Remember the crash of twenty twenty-three? Memory runs in cycles. Boom, then bust.
+
+The same cycle that made your S.S.D. cheap could do it again. If A.I. spending cools, those factories will need customers like you.
+
+Until then, here's how to stop overpaying.
+
+One. Ignore the crossed-out price. Check a price-history tracker and see what the drive really sold for.
+
+Two. Buy the size you need, not the size you want. One terabyte filled is cheaper than two terabytes empty.
+
+Three. For most games, a mid-range drive is plenty. You rarely feel the difference in real play.
+
+Four. Your old drive isn't trash. Put it in a cheap external case and keep it as extra storage.
+
+And five. If you don't need it now, wait. Watch for those orders from the cloud giants to slow down. That's the signal.
+
+So, your S.S.D. doesn't cost two and a half times more because it got better.
+
+It costs more because the chips inside it found a richer customer.
+
+Same factories. Same chips. Just a different buyer at the front of the line.
+
+Next time you see a huge discount, ask one question. Discount from what?
+
+Because the best deal this year might be the drive you already own.
+
+Tell me in the comments: what did you pay for your last S.S.D.? And what would you pay today?
