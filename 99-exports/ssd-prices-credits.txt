@@ -1,0 +1,25 @@
+Why Your SSD Now Costs 2.5x More (Stick Story, 2026-12-01)
+
+Narration: viewer's own voiceover. Background art (room, data centre, warehouse, fab, store, boardroom): supplied by the viewer (AI-generated).
+All characters are fictional (Leo, the executive, the trader, two analysts). Brand and company names are shown as plain text only; no logos.
+Map data: historical country borders basemap (world_2010.geojson). Charts marked "illustrative" show shape only; labelled numbers are sourced.
+
+Sources:
+- Samsung 990 PRO 2TB $149 (Nov 2024): Tom's Hardware. $384.99, "was $639.99" (Black Friday 2026): Yahoo/Engadget deals roundup.
+- Cheapest 2TB SSD ~$279.99 (Nov 20 2026): TechFuel.
+- 2023 losses (Samsung + SK hynix chip units, >21 trillion won ≈ $16B, first 9 months): Korea JoongAng Daily. Production cuts (2023): The Register, KED Global.
+- 2025 NAND glut and cuts: The Register (Feb 2025); TrendForce (makers hesitant to expand).
+- NAND wafer +246% vs Q1 2025: Kingston via PC Gamer. NAND prices more than doubled, 2026 sold out: Phison CEO via Tom's Hardware.
+- "Era of the cheap 1TB SSD is over": Kioxia via Tom's Hardware.
+- PNY suspended Black Friday storage deals (Nov 2025): Tom's Hardware, TechRadar. Micron exits Crucial (Dec 2025): TechRadar.
+- Sandisk price rises up to 2.8x; WD Black SN8100 8TB $999.99 → ~$2,573: Tom's Hardware, ixbt.games.
+- 256GB SSD contract price $33.30 → $134.20 (Q3 2025 → Q3 2026): Notebookcheck.
+- Reported NAND output cuts (Samsung -4.5%, SK hynix -10.5%): Chosun Biz via Notebookcheck (press report).
+- HDDs sold out for 2026: The Register (Feb 2026). Lead times 52+ weeks: TrendForce via Yahoo. Long-term deals to 2029: TweakTown.
+- KV cache on SSDs, 14x (NVIDIA claim); 16 TB NAND per Rubin GPU: TechTarget. 1,152 TB storage cabinet; data centres >50% of NAND (estimate): Creative Strategies.
+- Kioxia LC9 245.76 TB (QLC), "52,000 DVDs": StorageReview, TechRadar. Sandisk 256 TB (2026), 512 TB (2027): TechRadar. Solidigm demand: Tom's Hardware.
+- Sandisk 8TB PS5 SSD costs >3x the PS5 Pro: Engadget.
+- Adobe Black Friday 2026 forecast (~30% peak electronics discount): Adobe (forecast).
+- Q4 2026 NAND contract +15-20%: TrendForce (forecast). Relief from Q2 2027 as Chinese cloud firms cut orders: TrendForce/Evertiq (forecast, Nov 19 2026). ~4 years to catch up: Phison CEO via PC Gamer (forecast).
+
+No satire. Forecasts and vendor claims are labelled as such on screen.
