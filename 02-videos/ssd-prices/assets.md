@@ -26,3 +26,8 @@ price-tag wall, console/laptop/phone x-ray, crystal balls, checklist, end card, 
 - bg_boardroom.jpg:
   `Modern glass-walled corporate boardroom high above a night city, long dark table, single chair at the head, cool lighting, cartoon illustration style, rich painted detail, depth of field, no people, no text, 16:9`
 Zip name: ssd-prices.zip (all optional).
+
+## Received (2026-12-01) → in/
+All 6 optional backgrounds, 2576x1438 (above 1920, sharp under camera push) ✅
+- bg_room.jpg: desk, monitor (screen usable as live UI), open PC case, chair, rainy window. Leo sits in the chair area (right) or in front of the desk.
+- bg_datacenter.jpg ✅ · bg_warehouse.jpg ✅ (chip boxes, forklift) · bg_fab.jpg ✅ · bg_store.jpg ✅ (SSD shelves, red banners) · bg_boardroom.jpg ✅ (single chair at head: the executive)
