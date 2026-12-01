@@ -1,6 +1,6 @@
 # STATUS (project-level; per-video status goes in 02-videos/<slug>/STATUS.md)
-- Current stage: **Stage 8: Video** delivered for ssd-prices
-- Next: Stage 9: thumbnails
+- Current stage: **Stage 9: Thumbnails** for ssd-prices
+- Next: Stage 10: revisions
 - Video slug: ssd-prices (video 2); video 1 = china-metals done
 - Setup: SETUP OK on 2026-11-29 (4 cores, no GPU, ~0.1 s/frame simple, ~0.2 s/frame rich). Kokoro TTS OK. pocketsphinx OK. Web search OK.
 - Stage outputs: 02-videos/_stage1-categories-v2.md, 02-videos/_stage2-topics-v2.md
