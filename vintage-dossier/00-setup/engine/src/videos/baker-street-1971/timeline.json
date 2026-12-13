@@ -1,0 +1,720 @@
+{
+ "duration": 56.2,
+ "T": {
+  "radio_land": 2.96,
+  "whipA": 3.86,
+  "carA": 8.15,
+  "redRings": 9.74,
+  "plan": 11.11,
+  "route": 13.17,
+  "xsec": 14.15,
+  "dig0": 15.3,
+  "dig1": 16.89,
+  "sac": 17.91,
+  "chk": 19.18,
+  "bank": 20.28,
+  "roof": 21.95,
+  "wt": 24.24,
+  "bus": 22.4,
+  "desk6": 25.04,
+  "log": 25.8,
+  "strike": 27.14,
+  "rec": 29.14,
+  "london": 29.68,
+  "clock0": 29.83,
+  "clock1": 31.26,
+  "pins0": 31.29,
+  "whipC": 33.86,
+  "carIn": 34.11,
+  "try": 34.53,
+  "locked": 36.87,
+  "away": 37.58,
+  "vault": 38.39,
+  "flip0": 40.72,
+  "flip1": 42.91,
+  "money": 43.21,
+  "folder": 45.67,
+  "string": 46.58,
+  "stamp": 47.82,
+  "end": 48.71,
+  "heard": 49.6,
+  "lockedEnd": 51.1,
+  "truth": 54.17
+ },
+ "ev": {
+  "L_d1": {
+   "kind": "type",
+   "t": 0.05,
+   "cps": 12,
+   "text": "SATURDAY"
+  },
+  "L_d2": {
+   "kind": "type",
+   "t": 1.17,
+   "cps": 12,
+   "text": "11 SEPTEMBER"
+  },
+  "L_d3": {
+   "kind": "type",
+   "t": 2.61,
+   "cps": 8,
+   "text": "1971"
+  },
+  "L_wim": {
+   "kind": "type",
+   "t": 4.77,
+   "cps": 22,
+   "text": "WIMPOLE STREET \u00b7 LONDON"
+  },
+  "L_ro": {
+   "kind": "type",
+   "t": 6.59,
+   "cps": 24,
+   "text": "R. ROWLANDS \u00b7 5TH FLOOR"
+  },
+  "L_pv": {
+   "kind": "type",
+   "t": 12.46,
+   "cps": 22,
+   "text": "LLOYDS BANK"
+  },
+  "L_pw": {
+   "kind": "type",
+   "t": 11.79,
+   "cps": 22,
+   "text": "WIMPOLE ST"
+  },
+  "R_dist": {
+   "kind": "roll",
+   "t": 13.17,
+   "t2": 14.09,
+   "from": 0,
+   "to": 800
+  },
+  "L_x1": {
+   "kind": "type",
+   "t": 15.1,
+   "cps": 30,
+   "text": "SECTION A-A \u00b7 LOOKING NORTH"
+  },
+  "R_ft": {
+   "kind": "roll",
+   "t": 15.68,
+   "t2": 16.64,
+   "from": 0,
+   "to": 40
+  },
+  "L_bank": {
+   "kind": "type",
+   "t": 20.28,
+   "cps": 26,
+   "text": "LLOYDS BANK \u00b7 VAULT"
+  },
+  "L_addr": {
+   "kind": "type",
+   "t": 21.35,
+   "cps": 28,
+   "text": "BAKER STREET \u00b7 MARYLEBONE"
+  },
+  "L_look": {
+   "kind": "type",
+   "t": 22.3,
+   "cps": 22,
+   "text": "LOOKOUT \u00b7 ROOFTOP"
+  },
+  "L_wt": {
+   "kind": "type",
+   "t": 24.24,
+   "cps": 24,
+   "text": "WALKIE-TALKIE"
+  },
+  "L_rr": {
+   "kind": "type",
+   "t": 25.44,
+   "cps": 30,
+   "text": "ROBERT ROWLANDS \u00b7 RADIO AMATEUR"
+  },
+  "L_log": {
+   "kind": "type",
+   "t": 26.05,
+   "cps": 30,
+   "text": "REPORT: BANK RAID HEARD ON RADIO"
+  },
+  "L_nb": {
+   "kind": "type",
+   "t": 27.43,
+   "cps": 20,
+   "text": "NOT BELIEVED"
+  },
+  "L_rec": {
+   "kind": "type",
+   "t": 29.29,
+   "cps": 20,
+   "text": "RECORDING"
+  },
+  "L_bk": {
+   "kind": "type",
+   "t": 31.59,
+   "cps": 22,
+   "text": "BANKS CHECKED"
+  },
+  "R_banks": {
+   "kind": "roll",
+   "t": 31.99,
+   "t2": 33.66,
+   "from": 0,
+   "to": 750
+  },
+  "L_c": {
+   "kind": "type",
+   "t": 34.16,
+   "cps": 26,
+   "text": "185 BAKER STREET \u00b7 NIGHT"
+  },
+  "L_lock": {
+   "kind": "type",
+   "t": 36.87,
+   "cps": 14,
+   "text": "LOCKED"
+  },
+  "L_v": {
+   "kind": "type",
+   "t": 38.77,
+   "cps": 24,
+   "text": "SAFE-DEPOSIT VAULT"
+  },
+  "R_box": {
+   "kind": "roll",
+   "t": 40.72,
+   "t2": 42.25,
+   "from": 0,
+   "to": 268
+  },
+  "L_taken": {
+   "kind": "type",
+   "t": 43.46,
+   "cps": 30,
+   "text": "TAKEN: \u00a31.25M - \u00a33M (EST.)"
+  },
+  "L_found": {
+   "kind": "type",
+   "t": 44.54,
+   "cps": 28,
+   "text": "RECOVERED: \u00a3231,000"
+  },
+  "L_file": {
+   "kind": "type",
+   "t": 45.87,
+   "cps": 26,
+   "text": "BAKER STREET \u00b7 1971"
+  }
+ },
+ "flips": {
+  "ff": {
+   "t0": 0,
+   "t1": 0
+  }
+ },
+ "sfx": [
+  {
+   "name": "tick",
+   "t": 0.25,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 0.39,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 0.53,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 0.67,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 0.81,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 0.95,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 1.09,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 1.23,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 1.37,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 1.51,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 1.65,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 1.79,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 1.93,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 2.07,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 2.21,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 2.35,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 2.49,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 2.63,
+   "gain": -22
+  },
+  {
+   "name": "tick",
+   "t": 2.77,
+   "gain": -22
+  },
+  {
+   "name": "pin",
+   "t": 2.96,
+   "gain": -18
+  },
+  {
+   "name": "pen",
+   "t": 7.89,
+   "gain": -22
+  },
+  {
+   "name": "car",
+   "t": 8.15,
+   "gain": -22
+  },
+  {
+   "name": "pen",
+   "t": 9.74,
+   "gain": -20
+  },
+  {
+   "name": "paper",
+   "t": 11.16,
+   "gain": -22
+  },
+  {
+   "name": "pen",
+   "t": 11.26,
+   "gain": -20
+  },
+  {
+   "name": "pin",
+   "t": 11.79,
+   "gain": -18
+  },
+  {
+   "name": "pen",
+   "t": 11.86,
+   "gain": -21
+  },
+  {
+   "name": "pin",
+   "t": 12.46,
+   "gain": -18
+  },
+  {
+   "name": "pen",
+   "t": 13.17,
+   "gain": -19
+  },
+  {
+   "name": "paper",
+   "t": 14.15,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 14.4,
+   "gain": -21
+  },
+  {
+   "name": "pen",
+   "t": 15.3,
+   "gain": -19
+  },
+  {
+   "name": "pen",
+   "t": 16.1,
+   "gain": -21
+  },
+  {
+   "name": "pen",
+   "t": 17.96,
+   "gain": -21
+  },
+  {
+   "name": "pen",
+   "t": 19.23,
+   "gain": -21
+  },
+  {
+   "name": "ink",
+   "t": 20.38,
+   "gain": -18
+  },
+  {
+   "name": "car",
+   "t": 22.4,
+   "gain": -24
+  },
+  {
+   "name": "pen",
+   "t": 24.24,
+   "gain": -21
+  },
+  {
+   "name": "paper",
+   "t": 25.04,
+   "gain": -20
+  },
+  {
+   "name": "paper",
+   "t": 25.8,
+   "gain": -21
+  },
+  {
+   "name": "pen",
+   "t": 27.14,
+   "gain": -18
+  },
+  {
+   "name": "pin",
+   "t": 29.14,
+   "gain": -16
+  },
+  {
+   "name": "pen",
+   "t": 29.24,
+   "gain": -20
+  },
+  {
+   "name": "clock",
+   "t": 29.83,
+   "gain": -22
+  },
+  {
+   "name": "clock",
+   "t": 30.03,
+   "gain": -22
+  },
+  {
+   "name": "clock",
+   "t": 30.23,
+   "gain": -22
+  },
+  {
+   "name": "clock",
+   "t": 30.43,
+   "gain": -22
+  },
+  {
+   "name": "clock",
+   "t": 30.63,
+   "gain": -22
+  },
+  {
+   "name": "clock",
+   "t": 30.83,
+   "gain": -22
+  },
+  {
+   "name": "clock",
+   "t": 31.03,
+   "gain": -22
+  },
+  {
+   "name": "clock",
+   "t": 31.23,
+   "gain": -22
+  },
+  {
+   "name": "pin",
+   "t": 31.29,
+   "gain": -26
+  },
+  {
+   "name": "pin",
+   "t": 31.45,
+   "gain": -25
+  },
+  {
+   "name": "pin",
+   "t": 31.61,
+   "gain": -24
+  },
+  {
+   "name": "pin",
+   "t": 31.77,
+   "gain": -26
+  },
+  {
+   "name": "pin",
+   "t": 31.93,
+   "gain": -25
+  },
+  {
+   "name": "pin",
+   "t": 32.09,
+   "gain": -24
+  },
+  {
+   "name": "pin",
+   "t": 32.25,
+   "gain": -26
+  },
+  {
+   "name": "pin",
+   "t": 32.41,
+   "gain": -25
+  },
+  {
+   "name": "pin",
+   "t": 32.57,
+   "gain": -24
+  },
+  {
+   "name": "pin",
+   "t": 32.73,
+   "gain": -26
+  },
+  {
+   "name": "pin",
+   "t": 32.89,
+   "gain": -25
+  },
+  {
+   "name": "pin",
+   "t": 33.05,
+   "gain": -24
+  },
+  {
+   "name": "pin",
+   "t": 33.21,
+   "gain": -26
+  },
+  {
+   "name": "pin",
+   "t": 33.37,
+   "gain": -25
+  },
+  {
+   "name": "car",
+   "t": 33.51,
+   "gain": -18
+  },
+  {
+   "name": "pin",
+   "t": 33.53,
+   "gain": -24
+  },
+  {
+   "name": "latch",
+   "t": 34.73,
+   "gain": -16
+  },
+  {
+   "name": "car2",
+   "t": 37.48,
+   "gain": -18
+  },
+  {
+   "name": "flap0",
+   "t": 40.72,
+   "gain": -22
+  },
+  {
+   "name": "flap1",
+   "t": 40.82,
+   "gain": -22
+  },
+  {
+   "name": "flap2",
+   "t": 40.92,
+   "gain": -22
+  },
+  {
+   "name": "flap0",
+   "t": 41.02,
+   "gain": -22
+  },
+  {
+   "name": "flap1",
+   "t": 41.12,
+   "gain": -22
+  },
+  {
+   "name": "flap2",
+   "t": 41.22,
+   "gain": -22
+  },
+  {
+   "name": "flap0",
+   "t": 41.32,
+   "gain": -22
+  },
+  {
+   "name": "flap1",
+   "t": 41.42,
+   "gain": -22
+  },
+  {
+   "name": "flap2",
+   "t": 41.52,
+   "gain": -22
+  },
+  {
+   "name": "flap0",
+   "t": 41.62,
+   "gain": -22
+  },
+  {
+   "name": "flap1",
+   "t": 41.72,
+   "gain": -22
+  },
+  {
+   "name": "flap2",
+   "t": 41.82,
+   "gain": -22
+  },
+  {
+   "name": "flap0",
+   "t": 41.92,
+   "gain": -22
+  },
+  {
+   "name": "flap1",
+   "t": 42.02,
+   "gain": -22
+  },
+  {
+   "name": "flap2",
+   "t": 42.12,
+   "gain": -22
+  },
+  {
+   "name": "flap0",
+   "t": 42.22,
+   "gain": -22
+  },
+  {
+   "name": "flap1",
+   "t": 42.32,
+   "gain": -22
+  },
+  {
+   "name": "flap2",
+   "t": 42.42,
+   "gain": -22
+  },
+  {
+   "name": "flap0",
+   "t": 42.52,
+   "gain": -22
+  },
+  {
+   "name": "flap1",
+   "t": 42.62,
+   "gain": -22
+  },
+  {
+   "name": "flap2",
+   "t": 42.72,
+   "gain": -22
+  },
+  {
+   "name": "flap0",
+   "t": 42.82,
+   "gain": -22
+  },
+  {
+   "name": "paper",
+   "t": 43.21,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 44.01,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 45.09,
+   "gain": -19
+  },
+  {
+   "name": "paper",
+   "t": 45.67,
+   "gain": -19
+  },
+  {
+   "name": "string",
+   "t": 46.58,
+   "gain": -18
+  },
+  {
+   "name": "stamp",
+   "t": 47.82,
+   "gain": -14
+  },
+  {
+   "name": "sub",
+   "t": 47.82,
+   "gain": -16
+  },
+  {
+   "name": "pen",
+   "t": 49.6,
+   "gain": -20
+  },
+  {
+   "name": "pen",
+   "t": 51.1,
+   "gain": -18
+  }
+ ]
+}

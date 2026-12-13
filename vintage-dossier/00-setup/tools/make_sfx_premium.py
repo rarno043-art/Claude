@@ -401,5 +401,36 @@ def gull():
 
 save('gull', gull(), 1.3)
 
+
+# ---------- added for baker-street-1971: car arriving / leaving, door latch rattle ----------
+def car(arrive=True):
+    n = n_(3.0); t = np.arange(n) / SR
+    rpm = np.interp(t, [0, 1.2, 1.6, 3.0], [32, 26, 18, 18]) if arrive else np.interp(t, [0, 0.4, 1.6, 3.0], [16, 26, 38, 40])
+    ph = 2 * np.pi * np.cumsum(rpm) / SR
+    eng = sum(np.sin(k * ph + rng.random()) / k for k in (1, 2, 3, 4, 6)) * 0.6       # 4-cyl engine: firing harmonics
+    eng = sat(lp(eng, 900) * (1 + 0.3 * np.sin(ph * 0.5)), 1.4)
+    tyre = lp(noise(n), 1400) * 0.35                                                    # tyres on wet road
+    hiss = bp(noise(n), 400, 2500) * 0.25                                               # wet spray
+    env = np.interp(t, [0, 0.3, 1.5, 2.2, 3.0], [0, 0.9, 1, 0.5, 0.2]) if arrive else np.interp(t, [0, 0.4, 1.4, 3.0], [0.4, 1, 0.8, 0])
+    x = (eng + tyre + hiss * env) * env
+    path = np.linspace(-120, 0, 30) if arrive else np.linspace(0, 160, 30)
+    st = doppler(x, path, dist=12)
+    return mic(space(st, OUTSIDE, 0.25), warmth=2.5, air_cut=-5)
+
+save('car', car(True), 2.9)
+save('car2', car(False), 2.9)
+
+def latch():
+    n = n_(0.8); x = np.zeros(n)
+    # brass handle tried 3 times: lever click + door rattling in its frame against the lock bolt
+    for k, tk in enumerate([0.02, 0.24, 0.47]):
+        p = n_(tk); g = 1 - 0.15 * k
+        x[p:] += modal(n - p, [(1350 + 60 * k, 0.012, 1), (2650, 0.006, 0.35), (520, 0.03, 0.5)], click(0.001, 5000)) * 0.45 * g
+        q = p + n_(0.05); x[q:] += modal(n - q, [(160, 0.05, 1), (300, 0.04, 0.6), (780, 0.015, 0.3)], np.hanning(n_(0.006))) * 0.25 * g
+    return mic(space(x, OFFICE, 0.25), warmth=2.0)
+
+save('latch', latch(), 0.8)
+print('extra:', 'car car2 latch')
+
 print('premium foley library built:', len(made), 'files ->', OUT)
 print(' '.join(made))

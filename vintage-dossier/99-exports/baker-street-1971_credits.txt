@@ -1,0 +1,18 @@
+THE BAKER STREET TUNNEL (1971) - credits and sources
+Voiceover: the viewer's own recording (trimmed and word-aligned by Claude).
+Photo of Robert Rowlands: supplied by the viewer (usage rights are the viewer's responsibility).
+Visuals: all drawn in code by Claude (Remotion/SVG): street plan, cross-section, living illustrations, desk props.
+  The Marylebone street plan and the cross-section are schematic, not to scale. No Natural Earth or other map data used.
+Sound effects: "Premium Foley" library generated procedurally in Python (numpy/scipy) by Claude - no AI sound tools, no samples.
+Desk/paper textures: generated in code (make_textures_pro.py, seed 1971).
+Research sources:
+ - https://en.wikipedia.org/wiki/Baker_Street_robbery
+ - https://api.parliament.uk/historic-hansard/written-answers/1971/oct/28/london-stores-robberies
+ - https://discovery.nationalarchives.gov.uk/details/r/C12737947
+ - https://www.camdennewjournal.co.uk/article/policeman-tells-memories-of-the-1971-baker-street-bank-burglary
+ - https://www.history.co.uk/articles/the-baker-street-robbery
+ - https://www.crimemagazine.com/baker-street-bank-heist
+ - https://flashbak.com/the-extraordinary-baker-street-bank-heist-in-1971-419724/
+ - https://spyscape.com/article/did-mi5-spies-mastermind-britains-1-5m-baker-street-bank-robbery
+ - https://timeout.com/london/news/3-of-londons-biggest-and-most-elaborate-heists-061918
+ - https://archonnews.com/the-baker-street-bank-heist-a-daring-1971-robbery-and-its-lingering-mysteries/

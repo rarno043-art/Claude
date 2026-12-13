@@ -8,7 +8,7 @@ import sys, os, re, subprocess, numpy as np, soundfile as sf
 from scipy import signal
 src, dst = sys.argv[1:3]; os.makedirs(dst, exist_ok=True); SR = 48000
 NAMES = ['key0', 'key1', 'key2', 'key3', 'carriage', 'flap0', 'flap1', 'flap2', 'paper', 'pen', 'string', 'stamp', 'pin', 'tick',
-         'clock', 'ink', 'burst', 'sub', 'impact', 'boom', 'jet', 'missile', 'rotor', 'horn', 'gull', 'whoosh', 'whip', 'riser', 'flash']
+         'clock', 'ink', 'burst', 'sub', 'impact', 'boom', 'jet', 'missile', 'rotor', 'horn', 'gull', 'whoosh', 'whip', 'riser', 'flash', 'car', 'latch']
 done = []
 for f in sorted(os.listdir(src)):
     stem = os.path.splitext(f)[0].lower(); name = next((n for n in sorted(NAMES, key=len, reverse=True) if stem.startswith(n)), None)

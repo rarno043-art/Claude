@@ -24,3 +24,14 @@ Video slug: `baker-street-1971` (viewer picked "The Baker Street Tunnel").
 All material ready. Next: viewer types "start" -> Stage 8 build (no stops).
 Viewer rules for this video: STEP mode; viewer chooses topic and length; script in chat as plain paragraphs; new theme / map style
 / opener / living illustrations vs ledger; sounds only on animations; ASK before the voiceover; material check after voiceover; build on "start".
+
+## Stage 8 build (viewer typed "start")
+| step | done by | result |
+|---|---|---|
+| Timeline from words.json (`make_timeline.py`) | Claude | engine `timeline.json`: 56.2 s, 27 labels, 100 sfx cues (animation sounds only) |
+| Code: World/Scenes/Objects.tsx, Root.tsx registration | Claude | `BakerStreet1971`; typecheck passes |
+| QA stills, 3 rounds | Claude | fixed plate overlap, rings off-plate, cross-section label collisions, letterbox hiding cutaway, ledger stray line |
+| Studio mix (`mix_studio.py`) | Claude | voice -14.0 LUFS, FX 12 LU under voice, master -14.0 LUFS, true peak -1.5 dBFS; beds stem silent; camera sounds 0 |
+| Credits | Claude | `99-exports/baker-street-1971_credits.txt` |
+| Ledger | Claude | video row + 11 section rows added to `02-videos/_ledger.md` |
+| Muted render | Claude | IN PROGRESS |

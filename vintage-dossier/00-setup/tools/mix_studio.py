@@ -12,7 +12,7 @@ tl, vo, sd, od = sys.argv[1:5]; os.makedirs(f'{od}/stems', exist_ok=True)
 T = json.load(open(tl)); SR = 48000; DUR = T['duration']; N = int(DUR * SR)
 TARGET = {'key': -36.5, 'carriage': -34, 'flap': -34.5, 'paper': -29, 'pen': -32.5, 'stamp': -27, 'pin': -36, 'clock': -33, 'tick': -38, 'beep': -37, 'string': -35,
           'whoosh': -29, 'whip': -30.5, 'sub': -27.5, 'riser': -29, 'flash': -32, 'impact': -24, 'boom': -24, 'burst': -28, 'ink': -33,
-          'jet': -24, 'missile': -24, 'rotor': -30, 'horn': -26, 'gull': -33, 'sea': -29, 'drone': -34.5, 'projector': -43}
+          'jet': -24, 'missile': -24, 'rotor': -30, 'horn': -26, 'gull': -33, 'car': -30, 'latch': -34, 'sea': -29, 'drone': -34.5, 'projector': -43}
 BEDS = {'sea', 'drone', 'projector'}; BIG = {'impact', 'boom', 'stamp', 'sub', 'jet', 'missile'}
 CAMERA = {'whoosh', 'whip', 'riser', 'flash'}  # camera glides/zooms/cuts stay SILENT unless an event sets "diegetic": true
 MUTED = {'projector', 'drone', 'sea', 'beep'}  # NO continuous/background sounds and no 'tung' beeps (viewer feedback):
