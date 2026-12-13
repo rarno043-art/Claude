@@ -18,7 +18,8 @@ Video slug: `baker-street-1971` (viewer picked "The Baker Street Tunnel").
 | Stage 5 Storyboard + VO handoff | Claude | `storyboard.md` (theme noirSteel, street-plan map, radio-dial opener, 3 new living illustrations), `recording_instructions.md` |
 | Voiceover | viewer (own recording, `voice/vo_01.mp3`, 62.35 s, 44.1 kHz mono) | received - NOT made by Claude |
 | Stage 6 voice prep | Claude | checked (-27.6 LUFS, peak -6.8 dBFS, no clipping, clean floor); `trim.py` -> `voiceover-trimmed.wav/.mp3` 55.10 s (pauses > 0.2 s shortened); `align.py` with `spoken.json` (4 overrides) -> `words.json`, 156/156 words aligned, last end 55.1 s; 170 wpm |
+| Stage 7 material list | Claude | 1 photo requested: `01_rowlands.jpg` (Robert Rowlands), skip allowed -> name card; waiting for zip or "skip" |
 
-Next: Stage 7 material check (real-people photos).
+Next: viewer sends the photo zip or "skip" -> checklist -> "start" -> Stage 8 build.
 Viewer rules for this video: STEP mode; viewer chooses topic and length; script in chat as plain paragraphs; new theme / map style
 / opener / living illustrations vs ledger; sounds only on animations; ASK before the voiceover; material check after voiceover; build on "start".
