@@ -13,7 +13,7 @@ Video slug: `baker-street-1971` (viewer picked "The Baker Street Tunnel").
 
 | Stage 3 Length menu | Claude | menu + render estimates sent (~21 s render per video second) |
 | Length choice | viewer | option 2: 1 minute (~150 words) |
-| Stage 4 Script | Claude | `script.md` + `script_spoken.txt` (158 spoken words, ~1:03 at 150 wpm); shown in chat; waiting for approval/changes |
+| Stage 4 Script | Claude | `script.md` + `script_spoken.txt` (156 spoken words, ~1:02 at 150 wpm); shown in chat; waiting for approval/changes |
 
 Next: viewer approves script -> Stage 5 storyboard + voiceover handoff.
 Viewer rules for this video: STEP mode; viewer chooses topic and length; script in chat as plain paragraphs; new theme / map style
