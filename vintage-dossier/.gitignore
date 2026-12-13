@@ -1,0 +1,9 @@
+node_modules/
+01-assets/maps/
+00-setup/engine/public/sfx/
+00-setup/SETUP-OK
+99-exports/*.mp4
+99-exports/.chunks_*/
+02-videos/*/voice/*.wav
+00-setup/engine/public/*/mix.wav
+00-setup/engine/public/*/vo.wav
