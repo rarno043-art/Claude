@@ -167,7 +167,8 @@ def S_text(img, d, t, ctx):
 def S_counter(img, d, t, ctx):
     p = e_out(seg(t, d['t0'], d['t0'] + d.get('dur', 1.0))); a = sm(d['t0'] - .0, d['t0'] + .25, t) * (1 - sm(d.get('t1', 1e9) - .3, d.get('t1', 1e9), t))
     if a <= 0: return
-    val = d.get('from', 0) + (d['to'] - d.get('from', 0)) * p; txt = f"{d.get('prefix', '')}{val:,.{d.get('decimals', 0)}f}{d.get('suffix', '')}"; x, y = d['pos'][0] * W, d['pos'][1] * H; col = tuple(d.get('color', [120, 255, 130]))
+    val = d.get('from', 0) + (d['to'] - d.get('from', 0)) * p; txt = f"{d.get('prefix', '')}{val:,.{d.get('decimals', 0)}f}{d.get('suffix', '')}"
+    if d.get('sep') == '.': txt = txt.replace(',', '.'); x, y = d['pos'][0] * W, d['pos'][1] * H; col = tuple(d.get('color', [120, 255, 130]))
     put_text(img, txt, x, y, a, 1.0, 0, wt='ExtraBold', size=d.get('size', 150), fill=col); lay = np.zeros((H, W, 3), np.float32); put_text(lay, txt, x, y, 1.0, 1.0, 0, wt='ExtraBold', size=d.get('size', 150), fill=col, shad=False); img += cv2.GaussianBlur(lay, (0, 0), 22) * .9 * a
 def _stamp_spr(txt, color, size):
     k = ('stamp', txt, tuple(color), size)
@@ -247,7 +248,7 @@ def L_measure(img, cam, mp, d, t, ctx):
     a = np.array(cam.proj(*mp.px(d['a']))); b = np.array(cam.proj(*mp.px(d['b']))); mid = (a + b) / 2; v = b - a; Ln = np.linalg.norm(v); u = v / max(Ln, 1e-6); n = np.array([-u[1], u[0]]); a2 = mid - u * Ln / 2 * pr; b2 = mid + u * Ln / 2 * pr
     lay = np.zeros((H, W, 3), np.float32); L_ = line_layer(np.array([a2, b2], np.float32), (246, 241, 232), max(2, int(3 * W / 1080)), dashed=int(16 * W / 1080)); lay += L_
     for q in (a2, b2): cv2.circle(lay, (int(q[0]), int(q[1])), int(7 * W / 1080), (255, 255, 255), -1, cv2.LINE_AA)
-    add_layer(img, lay, .6, 1.0, 5); off = n * 70 * (W / 1080) * (1 if n[1] < 0 else -1); put_chip(img, d['text'], mid[0] + off[0], mid[1] + off[1], pr, 1.0, 0, size=d.get('size', 40), wt='serif_bold', color=C.IVORY)
+    add_layer(img, lay, .6, 1.0, 5); off = n * 70 * (W / 1080) * (1 if n[1] < 0 else -1); put_chip(img, d['text'], mid[0] + off[0], mid[1] + off[1], pr, 1.0, 0, size=d.get('size', 40), wt=d.get('weight', 'serif_bold'), color=C.IVORY)
 def S_text(img, d, t, ctx):
     p = e_back(seg(t, d['t0'], d['t0'] + .35)) * (1 - sm(d.get('t1', 1e9) - .35, d.get('t1', 1e9), t))
     if p > 0: put_chip(img, d['text'], d['pos'][0] * W, d['pos'][1] * H + (1 - clamp(p)) * 12, clamp(p), min(1.03, p), d.get('rot', 0), size=d.get('size', 40), wt=d.get('weight', 'ui'), color=tuple(d.get('color', C.IVORY)), sub=d.get('sub'))
@@ -258,6 +259,7 @@ def S_stat(img, d, t, ctx):
     p = e_out(seg(t, d['t0'], d['t0'] + d.get('dur', 1.2))); a = sm(d['t0'] - .0, d['t0'] + .3, t) * (1 - sm(d.get('t1', 1e9) - .35, d.get('t1', 1e9), t))
     if a <= 0: return
     val = d.get('from', 0) + (d['to'] - d.get('from', 0)) * p; txt = f"{d.get('prefix', '')}{val:,.{d.get('decimals', 0)}f}{d.get('suffix', '')}"
+    if d.get('sep') == '.': txt = txt.replace(',', '.')
     put_chip(img, txt, d['pos'][0] * W, d['pos'][1] * H + (1 - a) * 14, a, 1.0, 0, size=d.get('size', 78), wt=d.get('weight', 'serif_bold'), color=tuple(d.get('color', C.IVORY)), sub=d.get('label'))
 def S_dots(img, d, t, ctx):
     n = d['n']; x0, y0, x1, y1 = d['box'][0] * W, d['box'][1] * H, d['box'][2] * W, d['box'][3] * H; w, h = x1 - x0, y1 - y0
@@ -269,7 +271,7 @@ def S_dots(img, d, t, ctx):
         cx_ = ox + (i % cols + .5) * cell; cy_ = oy + (i // cols + .5) * cell
         if i + 1 <= fill: hot = max(0.0, 1 - (fill - i) / 6.0); cv2.circle(img, (int(cx_), int(cy_)), int(r * (1 + .5 * hot)), tuple(float(c) * (.82 + .18 * (1 - hot)) + 255 * hot * .3 for c in col), -1, cv2.LINE_AA)
         else: cv2.circle(img, (int(cx_), int(cy_)), int(r * .55), (255, 255, 255), -1, cv2.LINE_AA) if False else cv2.circle(img, (int(cx_), int(cy_)), max(1, int(r * .45)), (120, 135, 155), -1, cv2.LINE_AA)
-    cnt = int(min(n, math.floor(fill + .0001))); put_chip(img, f"{cnt:,}", x0 + w / 2, y0 - 84 * (W / 1080), a, 1.0, 0, size=d.get('size', 62), wt='serif_bold', color=tuple(d.get('text_color', C.IVORY)), sub=d.get('label'))
+    cnt = int(min(n, math.floor(fill + .0001))); put_chip(img, d.get("prefix", "") + (f"{cnt * d.get('unit', 1):,}".replace(",", ".") if d.get("sep") == "." else f"{cnt * d.get('unit', 1):,}"), x0 + w / 2, y0 - 84 * (W / 1080), a, 1.0, 0, size=d.get('size', 62), wt=d.get('weight', 'serif_bold'), color=tuple(d.get('text_color', C.IVORY)), sub=d.get('label'))
 def S_bubble(img, d, t, ctx):
     p = e_back(seg(t, d['t0'], d['t0'] + .4)) * (1 - sm(d.get('t1', 1e9) - .3, d.get('t1', 1e9), t))
     if p <= .02: return
@@ -324,6 +326,17 @@ def S_bubble(img, d, t, ctx):
         cv2.rectangle(img, (int(x - 54 * sc), int(y - 40 * sc)), (int(x + 54 * sc), int(y + 42 * sc)), (92, 124, 176), -1, cv2.LINE_AA)
         cv2.rectangle(img, (int(x - 46 * sc), int(y - 34 * sc)), (int(x - 4 * sc), int(y + 36 * sc)), (246, 240, 224), -1, cv2.LINE_AA); cv2.rectangle(img, (int(x + 4 * sc), int(y - 34 * sc)), (int(x + 46 * sc), int(y + 36 * sc)), (246, 240, 224), -1, cv2.LINE_AA)
         for k_ in range(4): cv2.line(img, (int(x - 38 * sc), int(y - 20 * sc + k_ * 14 * sc)), (int(x - 12 * sc), int(y - 20 * sc + k_ * 14 * sc)), (150, 140, 120), max(2, int(3 * sc)), cv2.LINE_AA); cv2.line(img, (int(x + 12 * sc), int(y - 20 * sc + k_ * 14 * sc)), (int(x + 38 * sc), int(y - 20 * sc + k_ * 14 * sc)), (150, 140, 120), max(2, int(3 * sc)), cv2.LINE_AA)
+    elif ic == 'key':
+        col_ = (206, 164, 62); cv2.circle(img, (int(x - 26 * sc), int(y)), int(28 * sc), col_, max(4, int(12 * sc)), cv2.LINE_AA); cv2.line(img, (int(x + 2 * sc), int(y)), (int(x + 60 * sc), int(y)), col_, max(4, int(12 * sc)), cv2.LINE_AA)
+        for dx_ in (36, 54): cv2.line(img, (int(x + dx_ * sc), int(y)), (int(x + dx_ * sc), int(y + 22 * sc)), col_, max(3, int(9 * sc)), cv2.LINE_AA)
+    elif ic == 'clock':
+        cv2.circle(img, (int(x), int(y)), int(54 * sc), (244, 240, 230), -1, cv2.LINE_AA); cv2.circle(img, (int(x), int(y)), int(54 * sc), (92, 104, 130), max(3, int(7 * sc)), cv2.LINE_AA)
+        for k_ in range(12): a_ = k_ * math.pi / 6; cv2.line(img, (int(x + math.cos(a_) * 44 * sc), int(y + math.sin(a_) * 44 * sc)), (int(x + math.cos(a_) * 50 * sc), int(y + math.sin(a_) * 50 * sc)), (92, 104, 130), max(2, int(4 * sc)), cv2.LINE_AA)
+        cv2.line(img, (int(x), int(y)), (int(x), int(y - 40 * sc)), (60, 66, 84), max(3, int(8 * sc)), cv2.LINE_AA); cv2.line(img, (int(x), int(y)), (int(x + 3 * sc), int(y - 30 * sc)), (190, 70, 70), max(2, int(5 * sc)), cv2.LINE_AA)
+    elif ic == 'sun':
+        col_ = (250, 186, 70)
+        for k_ in range(10): a_ = k_ * math.pi / 5 + t; cv2.line(img, (int(x + math.cos(a_) * 40 * sc), int(y + math.sin(a_) * 40 * sc)), (int(x + math.cos(a_) * 58 * sc), int(y + math.sin(a_) * 58 * sc)), col_, max(3, int(7 * sc)), cv2.LINE_AA)
+        cv2.circle(img, (int(x), int(y)), int(30 * sc), col_, -1, cv2.LINE_AA)
     elif ic.startswith('asset:'):
         spr = load_sprite(os.path.join(ctx['ws'].assets, ic[6:] + '.png'), 1.0, crop=True); f = (R * 1.35) / max(spr.shape[:2]); blit(img, spr, x, y, f, f, 0, clamp(p))
     elif ic.startswith('flag:'): MX.draw_flag(img, x - 14 * sc, y + 62 * sc, 130 * sc, ic[5:], 1.0, t)

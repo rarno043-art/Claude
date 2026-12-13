@@ -69,7 +69,7 @@ def px_per_km(cam, mp, x, y): return cam.local_scale(x, y) / mp.meta.km_per_px()
 # ---------------------------------------------------------------- flags
 _FL = {}
 def flag_canvas(design, w=300, h=190):
-    """RGB flag cloth (the render pipeline is RGB). Designs: uk, ar, sc, ie, is, dk, fo, su, white."""
+    """RGB flag cloth (the render pipeline is RGB). Designs: uk, ar, sc, ie, is, dk, fo, su, pl, fr, co, pa, us, white."""
     k = (design, w, h)
     if k in _FL: return _FL[k]
     c = np.zeros((h, w, 3), np.uint8); WH = (255, 255, 255); LA = cv2.LINE_AA
@@ -89,6 +89,18 @@ def flag_canvas(design, w=300, h=190):
     elif design == 'su':
         c[:] = (204, 0, 0); G = (255, 217, 0); pts = [(int(w * .22 + math.cos(-math.pi / 2 + i * 4 * math.pi / 5) * h * .13), int(h * .27 + math.sin(-math.pi / 2 + i * 4 * math.pi / 5) * h * .13)) for i in range(5)]; cv2.fillPoly(c, [np.array(pts, np.int32)], G, LA)
         cv2.ellipse(c, (int(w * .22), int(h * .56)), (int(h * .13), int(h * .13)), 0, 20, 300, G, 5, LA); cv2.line(c, (int(w * .12), int(h * .72)), (int(w * .33), int(h * .46)), G, 6, LA); cv2.rectangle(c, (int(w * .26), int(h * .42)), (int(w * .34), int(h * .5)), G, -1)
+    elif design == 'fr': c[:, :w // 3] = (0, 85, 164); c[:, w // 3:2 * w // 3] = WH; c[:, 2 * w // 3:] = (239, 65, 53)
+    elif design == 'co': c[:h // 2] = (252, 209, 22); c[h // 2:3 * h // 4] = (0, 56, 147); c[3 * h // 4:] = (206, 17, 38)
+    elif design == 'pa':
+        BL, RD = (0, 82, 147), (210, 16, 52); c[:] = WH; c[:h // 2, w // 2:] = RD; c[h // 2:, :w // 2] = BL
+        for (cx_, cy_, col_) in ((w // 4, h // 4, BL), (3 * w // 4, 3 * h // 4, RD)):
+            pts = [(int(cx_ + math.cos(-math.pi / 2 + i * 4 * math.pi / 5) * h * .15), int(cy_ + math.sin(-math.pi / 2 + i * 4 * math.pi / 5) * h * .15)) for i in range(5)]; cv2.fillPoly(c, [np.array(pts, np.int32)], col_, LA)
+    elif design == 'us':
+        RD, BL = (178, 34, 52), (60, 59, 110); sh_ = h / 13.0
+        for i in range(13): c[int(i * sh_):int((i + 1) * sh_)] = RD if i % 2 == 0 else WH
+        cw, ch_ = int(w * .4), int(sh_ * 7); c[:ch_, :cw] = BL
+        for r_ in range(5):
+            for k_ in range(6): cv2.circle(c, (int(cw * (k_ + .5) / 6), int(ch_ * (r_ + .5) / 5)), max(1, h // 60), WH, -1, LA)
     else: c[:] = (250, 250, 250)
     c = cv2.copyMakeBorder(c, 3, 3, 3, 3, cv2.BORDER_CONSTANT, value=(30, 30, 30)); _FL[k] = c.astype(np.float32); return _FL[k]
 def draw_flag(img, x, y, hpx, design, rise, t, ph=0.0):
