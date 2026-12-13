@@ -34,4 +34,9 @@ Viewer rules for this video: STEP mode; viewer chooses topic and length; script 
 | Studio mix (`mix_studio.py`) | Claude | voice -14.0 LUFS, FX 12 LU under voice, master -14.0 LUFS, true peak -1.5 dBFS; beds stem silent; camera sounds 0 |
 | Credits | Claude | `99-exports/baker-street-1971_credits.txt` |
 | Ledger | Claude | video row + 11 section rows added to `02-videos/_ledger.md` |
-| Muted render | Claude | IN PROGRESS |
+| Muted render | Claude | done, 1686 frames (56.2 s) |
+| Mux (`mux.sh`) | Claude | `99-exports/baker-street-1971.mp4` (master) + `_share.mp4`; measured -14.0 LUFS, peak -1.5 dBFS |
+| Contact sheet QA (0.5 fps) | Claude | viewed; all 11 sections show motion and readable labels |
+| Delivery | Claude | sent `baker-street-1971_send.mp4` (1080p, 44 MB light copy); voice mp3, stems (voice/sfx), credits in `99-exports/` |
+
+VIDEO FINAL (pending viewer revisions).

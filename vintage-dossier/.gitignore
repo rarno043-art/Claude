@@ -7,3 +7,4 @@ node_modules/
 02-videos/*/voice/*.wav
 00-setup/engine/public/*/mix.wav
 00-setup/engine/public/*/vo.wav
+99-exports/*_stems/
