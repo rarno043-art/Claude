@@ -1,0 +1,782 @@
+[
+ {
+  "word": "Saturday",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "word": "night",
+  "start": 0.56,
+  "end": 1.04
+ },
+ {
+  "word": "the",
+  "start": 1.04,
+  "end": 1.17
+ },
+ {
+  "word": "eleventh",
+  "start": 1.17,
+  "end": 1.61
+ },
+ {
+  "word": "of",
+  "start": 1.61,
+  "end": 1.68
+ },
+ {
+  "word": "September",
+  "start": 1.68,
+  "end": 2.51
+ },
+ {
+  "word": "nineteen",
+  "start": 2.51,
+  "end": 3.01
+ },
+ {
+  "word": "seventy-one",
+  "start": 3.01,
+  "end": 3.86
+ },
+ {
+  "word": "In",
+  "start": 4.01,
+  "end": 4.14
+ },
+ {
+  "word": "a",
+  "start": 4.14,
+  "end": 4.2
+ },
+ {
+  "word": "flat",
+  "start": 4.2,
+  "end": 4.65
+ },
+ {
+  "word": "on",
+  "start": 4.65,
+  "end": 4.77
+ },
+ {
+  "word": "Wimpole",
+  "start": 4.77,
+  "end": 5.28
+ },
+ {
+  "word": "Street",
+  "start": 5.28,
+  "end": 5.74
+ },
+ {
+  "word": "London",
+  "start": 5.74,
+  "end": 6.23
+ },
+ {
+  "word": "Robert",
+  "start": 6.39,
+  "end": 6.66
+ },
+ {
+  "word": "Rowlands",
+  "start": 6.66,
+  "end": 7.24
+ },
+ {
+  "word": "tunes",
+  "start": 7.24,
+  "end": 7.68
+ },
+ {
+  "word": "his",
+  "start": 7.68,
+  "end": 7.84
+ },
+ {
+  "word": "radio",
+  "start": 7.84,
+  "end": 8.33
+ },
+ {
+  "word": "Instead",
+  "start": 8.55,
+  "end": 8.88
+ },
+ {
+  "word": "of",
+  "start": 8.88,
+  "end": 8.99
+ },
+ {
+  "word": "music",
+  "start": 8.99,
+  "end": 9.54
+ },
+ {
+  "word": "he",
+  "start": 9.54,
+  "end": 9.74
+ },
+ {
+  "word": "hears",
+  "start": 9.74,
+  "end": 10.08
+ },
+ {
+  "word": "men",
+  "start": 10.08,
+  "end": 10.45
+ },
+ {
+  "word": "talking",
+  "start": 10.45,
+  "end": 11.02
+ },
+ {
+  "word": "They",
+  "start": 11.19,
+  "end": 11.38
+ },
+ {
+  "word": "are",
+  "start": 11.38,
+  "end": 11.41
+ },
+ {
+  "word": "inside",
+  "start": 11.41,
+  "end": 12.12
+ },
+ {
+  "word": "a",
+  "start": 12.12,
+  "end": 12.19
+ },
+ {
+  "word": "bank",
+  "start": 12.19,
+  "end": 12.61
+ },
+ {
+  "word": "vault",
+  "start": 12.61,
+  "end": 13.03
+ },
+ {
+  "word": "Half",
+  "start": 13.17,
+  "end": 13.45
+ },
+ {
+  "word": "a",
+  "start": 13.45,
+  "end": 13.51
+ },
+ {
+  "word": "mile",
+  "start": 13.51,
+  "end": 13.79
+ },
+ {
+  "word": "away",
+  "start": 13.79,
+  "end": 14.12
+ },
+ {
+  "word": "a",
+  "start": 14.32,
+  "end": 14.4
+ },
+ {
+  "word": "gang",
+  "start": 14.4,
+  "end": 14.82
+ },
+ {
+  "word": "had",
+  "start": 14.82,
+  "end": 15.02
+ },
+ {
+  "word": "dug",
+  "start": 15.02,
+  "end": 15.26
+ },
+ {
+  "word": "a",
+  "start": 15.26,
+  "end": 15.3
+ },
+ {
+  "word": "tunnel",
+  "start": 15.3,
+  "end": 15.68
+ },
+ {
+  "word": "forty",
+  "start": 15.68,
+  "end": 16.25
+ },
+ {
+  "word": "feet",
+  "start": 16.25,
+  "end": 16.64
+ },
+ {
+  "word": "long",
+  "start": 16.64,
+  "end": 17.04
+ },
+ {
+  "word": "It",
+  "start": 17.17,
+  "end": 17.31
+ },
+ {
+  "word": "ran",
+  "start": 17.31,
+  "end": 17.67
+ },
+ {
+  "word": "from",
+  "start": 17.67,
+  "end": 17.87
+ },
+ {
+  "word": "a",
+  "start": 17.87,
+  "end": 17.91
+ },
+ {
+  "word": "leather",
+  "start": 17.91,
+  "end": 18.22
+ },
+ {
+  "word": "shop",
+  "start": 18.22,
+  "end": 18.84
+ },
+ {
+  "word": "under",
+  "start": 18.84,
+  "end": 19.15
+ },
+ {
+  "word": "a",
+  "start": 19.15,
+  "end": 19.18
+ },
+ {
+  "word": "chicken",
+  "start": 19.18,
+  "end": 19.55
+ },
+ {
+  "word": "restaurant",
+  "start": 19.55,
+  "end": 20.13
+ },
+ {
+  "word": "to",
+  "start": 20.13,
+  "end": 20.28
+ },
+ {
+  "word": "Lloyds",
+  "start": 20.28,
+  "end": 20.74
+ },
+ {
+  "word": "Bank",
+  "start": 20.74,
+  "end": 21.12
+ },
+ {
+  "word": "on",
+  "start": 21.12,
+  "end": 21.35
+ },
+ {
+  "word": "Baker",
+  "start": 21.35,
+  "end": 21.68
+ },
+ {
+  "word": "Street",
+  "start": 21.68,
+  "end": 22.25
+ },
+ {
+  "word": "A",
+  "start": 22.25,
+  "end": 22.3
+ },
+ {
+  "word": "lookout",
+  "start": 22.3,
+  "end": 22.83
+ },
+ {
+  "word": "on",
+  "start": 22.83,
+  "end": 22.92
+ },
+ {
+  "word": "a",
+  "start": 22.92,
+  "end": 22.96
+ },
+ {
+  "word": "roof",
+  "start": 22.96,
+  "end": 23.37
+ },
+ {
+  "word": "kept",
+  "start": 23.37,
+  "end": 23.68
+ },
+ {
+  "word": "watch",
+  "start": 23.68,
+  "end": 24.09
+ },
+ {
+  "word": "by",
+  "start": 24.09,
+  "end": 24.24
+ },
+ {
+  "word": "walkie-talkie",
+  "start": 24.24,
+  "end": 25.07
+ },
+ {
+  "word": "Rowlands",
+  "start": 25.29,
+  "end": 25.79
+ },
+ {
+  "word": "called",
+  "start": 25.79,
+  "end": 26.08
+ },
+ {
+  "word": "the",
+  "start": 26.08,
+  "end": 26.15
+ },
+ {
+  "word": "police",
+  "start": 26.15,
+  "end": 26.73
+ },
+ {
+  "word": "They",
+  "start": 26.88,
+  "end": 26.99
+ },
+ {
+  "word": "did",
+  "start": 26.99,
+  "end": 27.14
+ },
+ {
+  "word": "not",
+  "start": 27.14,
+  "end": 27.38
+ },
+ {
+  "word": "believe",
+  "start": 27.38,
+  "end": 27.8
+ },
+ {
+  "word": "him",
+  "start": 27.8,
+  "end": 28.03
+ },
+ {
+  "word": "So",
+  "start": 28.21,
+  "end": 28.59
+ },
+ {
+  "word": "he",
+  "start": 28.59,
+  "end": 28.8
+ },
+ {
+  "word": "pressed",
+  "start": 28.8,
+  "end": 29.14
+ },
+ {
+  "word": "record",
+  "start": 29.14,
+  "end": 29.67
+ },
+ {
+  "word": "Within",
+  "start": 29.83,
+  "end": 30.12
+ },
+ {
+  "word": "hours",
+  "start": 30.12,
+  "end": 30.76
+ },
+ {
+  "word": "officers",
+  "start": 30.76,
+  "end": 31.22
+ },
+ {
+  "word": "began",
+  "start": 31.22,
+  "end": 31.59
+ },
+ {
+  "word": "checking",
+  "start": 31.59,
+  "end": 31.99
+ },
+ {
+  "word": "seven",
+  "start": 31.99,
+  "end": 32.45
+ },
+ {
+  "word": "hundred",
+  "start": 32.45,
+  "end": 32.83
+ },
+ {
+  "word": "and",
+  "start": 32.83,
+  "end": 32.94
+ },
+ {
+  "word": "fifty",
+  "start": 32.94,
+  "end": 33.46
+ },
+ {
+  "word": "banks",
+  "start": 33.46,
+  "end": 33.96
+ },
+ {
+  "word": "They",
+  "start": 34.11,
+  "end": 34.23
+ },
+ {
+  "word": "even",
+  "start": 34.23,
+  "end": 34.53
+ },
+ {
+  "word": "tried",
+  "start": 34.53,
+  "end": 34.84
+ },
+ {
+  "word": "the",
+  "start": 34.84,
+  "end": 34.91
+ },
+ {
+  "word": "vault",
+  "start": 34.91,
+  "end": 35.26
+ },
+ {
+  "word": "door",
+  "start": 35.26,
+  "end": 35.57
+ },
+ {
+  "word": "on",
+  "start": 35.57,
+  "end": 35.69
+ },
+ {
+  "word": "Baker",
+  "start": 35.69,
+  "end": 36.01
+ },
+ {
+  "word": "Street",
+  "start": 36.01,
+  "end": 36.6
+ },
+ {
+  "word": "It",
+  "start": 36.6,
+  "end": 36.7
+ },
+ {
+  "word": "was",
+  "start": 36.7,
+  "end": 36.87
+ },
+ {
+  "word": "locked",
+  "start": 36.87,
+  "end": 37.45
+ },
+ {
+  "word": "They",
+  "start": 37.45,
+  "end": 37.58
+ },
+ {
+  "word": "walked",
+  "start": 37.58,
+  "end": 37.92
+ },
+ {
+  "word": "away",
+  "start": 37.92,
+  "end": 38.34
+ },
+ {
+  "word": "Behind",
+  "start": 38.47,
+  "end": 38.88
+ },
+ {
+  "word": "it",
+  "start": 38.88,
+  "end": 39.13
+ },
+ {
+  "word": "the",
+  "start": 39.13,
+  "end": 39.28
+ },
+ {
+  "word": "gang",
+  "start": 39.28,
+  "end": 39.73
+ },
+ {
+  "word": "kept",
+  "start": 39.73,
+  "end": 40.06
+ },
+ {
+  "word": "working",
+  "start": 40.06,
+  "end": 40.56
+ },
+ {
+  "word": "Two",
+  "start": 40.72,
+  "end": 41.02
+ },
+ {
+  "word": "hundred",
+  "start": 41.02,
+  "end": 41.36
+ },
+ {
+  "word": "and",
+  "start": 41.36,
+  "end": 41.45
+ },
+ {
+  "word": "sixty-eight",
+  "start": 41.45,
+  "end": 42.15
+ },
+ {
+  "word": "boxes",
+  "start": 42.15,
+  "end": 42.66
+ },
+ {
+  "word": "were",
+  "start": 42.66,
+  "end": 42.81
+ },
+ {
+  "word": "emptied",
+  "start": 42.81,
+  "end": 43.3
+ },
+ {
+  "word": "Most",
+  "start": 43.41,
+  "end": 43.72
+ },
+ {
+  "word": "of",
+  "start": 43.72,
+  "end": 43.81
+ },
+ {
+  "word": "the",
+  "start": 43.81,
+  "end": 43.89
+ },
+ {
+  "word": "money",
+  "start": 43.89,
+  "end": 44.27
+ },
+ {
+  "word": "was",
+  "start": 44.27,
+  "end": 44.49
+ },
+ {
+  "word": "never",
+  "start": 44.49,
+  "end": 44.84
+ },
+ {
+  "word": "found",
+  "start": 44.84,
+  "end": 45.49
+ },
+ {
+  "word": "Many",
+  "start": 45.49,
+  "end": 45.77
+ },
+ {
+  "word": "files",
+  "start": 45.77,
+  "end": 46.25
+ },
+ {
+  "word": "stay",
+  "start": 46.25,
+  "end": 46.58
+ },
+ {
+  "word": "sealed",
+  "start": 46.58,
+  "end": 47.06
+ },
+ {
+  "word": "until",
+  "start": 47.06,
+  "end": 47.35
+ },
+ {
+  "word": "twenty",
+  "start": 47.35,
+  "end": 47.82
+ },
+ {
+  "word": "seventy-one",
+  "start": 47.82,
+  "end": 48.7
+ },
+ {
+  "word": "One",
+  "start": 48.91,
+  "end": 49.12
+ },
+ {
+  "word": "man",
+  "start": 49.12,
+  "end": 49.6
+ },
+ {
+  "word": "heard",
+  "start": 49.6,
+  "end": 49.96
+ },
+ {
+  "word": "every",
+  "start": 49.96,
+  "end": 50.33
+ },
+ {
+  "word": "word",
+  "start": 50.33,
+  "end": 50.81
+ },
+ {
+  "word": "But",
+  "start": 50.91,
+  "end": 51.05
+ },
+ {
+  "word": "a",
+  "start": 51.05,
+  "end": 51.1
+ },
+ {
+  "word": "locked",
+  "start": 51.1,
+  "end": 51.48
+ },
+ {
+  "word": "door",
+  "start": 51.48,
+  "end": 51.84
+ },
+ {
+  "word": "kept",
+  "start": 51.84,
+  "end": 52.09
+ },
+ {
+  "word": "the",
+  "start": 52.09,
+  "end": 52.18
+ },
+ {
+  "word": "police",
+  "start": 52.18,
+  "end": 52.62
+ },
+ {
+  "word": "out",
+  "start": 52.62,
+  "end": 53.13
+ },
+ {
+  "word": "and",
+  "start": 53.13,
+  "end": 53.26
+ },
+ {
+  "word": "it",
+  "start": 53.26,
+  "end": 53.36
+ },
+ {
+  "word": "still",
+  "start": 53.36,
+  "end": 53.76
+ },
+ {
+  "word": "keeps",
+  "start": 53.76,
+  "end": 54.07
+ },
+ {
+  "word": "the",
+  "start": 54.07,
+  "end": 54.17
+ },
+ {
+  "word": "truth",
+  "start": 54.17,
+  "end": 54.71
+ },
+ {
+  "word": "in",
+  "start": 54.71,
+  "end": 55.1
+ }
+]
