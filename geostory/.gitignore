@@ -1,0 +1,6 @@
+setup.log
+GeoStory-Pack/setup/node_modules/
+GeoStory-Pack/engine/geo/data/
+GeoStory-Pack/workspace/
+__pycache__/
+*.pyc
