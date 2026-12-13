@@ -11,6 +11,8 @@ Video slug: `baker-street-1971` (viewer picked "The Baker Street Tunnel").
 | Topic choice | viewer | #6 The Baker Street Tunnel |
 | Stage 2 Research | Claude | `research.md` (7 web searches; Wikipedia blocked here, used via search quotes; VERIFY marks kept) |
 
-Next: Stage 3 - viewer chooses the length.
+| Stage 3 Length menu | Claude | menu + render estimates sent (0.35 s/frame x2 x30 = ~21 s render per video second); waiting for viewer's choice |
+
+Next: viewer picks length -> Stage 4 script.
 Viewer rules for this video: STEP mode; viewer chooses topic and length; script in chat as plain paragraphs; new theme / map style
 / opener / living illustrations vs ledger; sounds only on animations; ASK before the voiceover; material check after voiceover; build on "start".
